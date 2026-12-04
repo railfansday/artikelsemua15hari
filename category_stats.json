@@ -1,0 +1,22 @@
+{
+  "generated_at": "2026-12-04T09:29:31.788031",
+  "total_articles": 373,
+  "by_category": {
+    "Business & Policy": 27,
+    "General": 117,
+    "Hardware & Chips": 43,
+    "AI & Tech": 147,
+    "EV & Auto": 29,
+    "Gadgets": 10
+  },
+  "top_sources": {
+    "Bing": 350,
+    "TechCrunch": 10,
+    "The Verge": 8,
+    "Cbc": 1,
+    "Note": 1,
+    "Rollcall": 1,
+    "Foxnews": 1,
+    "Cbsnews": 1
+  }
+}
