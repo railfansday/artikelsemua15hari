@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breaking: Execution Speed and Development Speed: How to Choose a Programming Language Considering &quot;Python is Slow&quot;</title>
+    <meta name="description" content="I sometimes hear the opinion that &quot;Python is slow in execution speed, so you should use C++, Go, or Rust.&quot;. Certainly, when writing CPU-intensive processin">
+    <meta name="keywords" content="execution, speed, development, choose, programming, language">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua15hari/artikel/breaking-execution-speed-and-development-speed-how-to-choose-a-pr-879.html">
+    <meta property="og:title" content="Breaking: Execution Speed and Development Speed: How to Choose a Programming Language Considering &quot;Python is Slow&quot;">
+    <meta property="og:description" content="I sometimes hear the opinion that &quot;Python is slow in execution speed, so you should use C++, Go, or Rust.&quot;. Certainly, when writing CPU-intensive processin">
+    <meta property="og:image" content="https://assets.st-note.com/production/uploads/images/344833169/rectangle_large_type_2_b7774980573deac528c1aa607ce1738f.png?fit=bounds&quality=85&width=1280">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua15hari/artikel/breaking-execution-speed-and-development-speed-how-to-choose-a-pr-879.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Breaking: Execution Speed and Development Speed: How to Choose a Programming Language Considering \"Python is S", "image": ["https://assets.st-note.com/production/uploads/images/344833169/rectangle_large_type_2_b7774980573deac528c1aa607ce1738f.png?fit=bounds&quality=85&width=1280"], "datePublished": "2026-12-04T17:39:00", "dateModified": "2026-12-05T01:39:27.861199", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua15hari/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua15hari/artikel/breaking-execution-speed-and-development-speed-how-to-choose-a-pr-879.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua15hari/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://railfansday.github.io/artikelsemua15hari/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Breaking: Execution Speed and Development Speed: How to Choose a Programming Language Considering \"Python is S", "item": "https://railfansday.github.io/artikelsemua15hari/artikel/breaking-execution-speed-and-development-speed-how-to-choose-a-pr-879.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Breaking: Execution Speed and Development Speed: How to Choose a Programming Lan?", "acceptedAnswer": {"@type": "Answer", "text": "I sometimes hear the opinion that \"Python is slow in execution speed, so you should use C++, Go, or Rust.\"."}}, {"@type": "Question", "name": "What are the key details about Breaking: Execution Speed and Development Speed: How to Choose a Programming Lan?", "acceptedAnswer": {"@type": "Answer", "text": "Certainly, when writing CPU-intensive processing directly in Python code, it can sometimes run faster if implemented in these other languages."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-04T17:39:00">
+    <meta property="article:modified_time" content="2026-12-05T01:39:27.861199">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Breaking: Execution Speed and Development Speed: How to Choose a Programming Language Considering &quot;Python is Slow&quot;">
+    <meta name="twitter:description" content="I sometimes hear the opinion that &quot;Python is slow in execution speed, so you should use C++, Go, or Rust.&quot;. Certainly, when writing CPU-intensive processin">
+    <meta name="twitter:image" content="https://assets.st-note.com/production/uploads/images/344833169/rectangle_large_type_2_b7774980573deac528c1aa607ce1738f.png?fit=bounds&quality=85&width=1280">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Breaking: Execution Speed and Development Speed: How to Choose a Programming Language Considering "Python is Slow"</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 04 Dec 2026 &bull; ⏱️ 8 min read (1558 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Breaking: Execution Speed and Development Speed: How to Choose a Programming Language Considering &quot;Python is Slow&quot;%20https://railfansday.github.io/artikelsemua15hari/artikel/breaking-execution-speed-and-development-speed-how-to-choose-a-pr-879.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Breaking: Execution Speed and Development Speed: How to Choose a Programming Language Considering &quot;Python is Slow&quot;&url=https://railfansday.github.io/artikelsemua15hari/artikel/breaking-execution-speed-and-development-speed-how-to-choose-a-pr-879.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>I sometimes hear the opinion that "Python is slow in execution speed, so you should use C++, Go, or Rust.".</li><li style='margin-bottom:6px;'>Certainly, when writing CPU-intensive processing directly in Python code, it can sometimes run faster if implemented in these other languages.</li><li style='margin-bottom:6px;'>According to recent reports, of course, the reason for choosing a programming language is not just execution speed.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-879"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-879"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-879"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Breaking: Execution Speed and Development Speed: How to Choose a Programming Language Considering " is="" loading="lazy" python="" slow""="" src="https://assets.st-note.com/production/uploads/images/344833169/rectangle_large_type_2_b7774980573deac528c1aa607ce1738f.png?fit=bounds&amp;quality=85&amp;width=1280" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-879">I sometimes hear the opinion that "Python is slow in execution speed, so you should use C++, Go, or Rust.".</p>
+<p>Certainly, when writing CPU-intensive processing directly in Python code, it can sometimes run faster if implemented in these other languages.</p>
+<p>According to recent reports, of course, the reason for choosing a programming language is not just execution speed. Ease of maintenance due to static typing, ease of handling concurrent processing, and ease of distribution to execution environments are also factors in the decision.</p>
+<p>In this article, I would like to consider the relationship between execution speed and development speed.</p>
+<p>In actual system development, the time it takes for people to write code, verify its operation, and respond to specification changes can be a much greater cost than the program's execution time.</p>
+<p>For example, suppose you are developing an in-house tool that reads multiple CSV files, aggregates sales data, and outputs a report in Excel format.</p>
+<p>It has been revealed that as an illustrative example, let's assume that implementing it in Python takes 10 seconds to process, while implementing it in another language finishes in 1 second. The actual processing speed will also vary depending on the time it takes to read and write files and the libraries used.</p>
+<p>In a recent development, there is a 10-fold difference in execution speed, but if it is a tool that is only run once a day, the processing time that can be saved is 9 seconds per day. Even if used for 250 days a year, it only amounts to about 38 minutes.</p>
+<p>On the other hand, if you use Python, you might be able to implement CSV reading, data aggregation, and Excel file output with relatively little code by utilizing existing libraries.</p>
+<p>If you can reduce development man-hours and subsequent maintenance man-hours, there is sufficient rationality in adopting the 10-second Python version.</p>
+<p>Industry observers note that if the same tool is used repeatedly by many employees, or if it is a system that executes processing tens of thousands of times a day, the judgment changes. This is because the difference in processing time affects user wait times and server operating costs.</p>
+<p>Once you start using the sales aggregation tool mentioned earlier, users might come up with requests like the following:.</p>
+<p>I want to aggregate not only by store but also by product category.</p>
+<p>I want to add a comparison with the same month of the previous year.</p>
+<p>I want to extract data that meets specific conditions.</p>
+<p>I want to output the aggregation results as a graph.</p>
+<p>Recent findings suggest that it is not always the case that all requirements are clear from the beginning. Sometimes users only realize the features they need after seeing something that actually works.</p>
+<p>In such development, there is value in having a short period between implementing, having the user check it, and making corrections based on their feedback.</p>
+<p>The same applies to the development of latest services.</p>
+<p>At a stage where the features required by users are not yet known, providing a service quickly, checking usage, and making improvements can sometimes lead to greater business benefits than pursuing processing speed.</p>
+<p>Python, with its rich library ecosystem and ability to describe processes relatively concisely, becomes a strong candidate for such purposes.</p>
+<p>However, development efficiency is not determined solely by language characteristics. Depending on existing code, the development environment, and the team's proficiency, choosing Go, C#, or TypeScript might lead to faster development.</p>
+<p>For systems that will be operated over a long period, it is also necessary to consider whether you can secure engineers who can handle development and maintenance in the future.</p>
+<p>In the case of web applications, the majority of processing time is sometimes occupied by database access or waiting for responses from external APIs.</p>
+<p>For example, suppose an API response takes 500 milliseconds, and the breakdown of the processing time is as follows:.</p>
+<p>Database access: 450 milliseconds.</p>
+<p>Internal application calculation processing: 50 milliseconds.</p>
+<p>If database access and calculation processing are executed sequentially, even if you rewrite the calculation processing in another language and make it 10 times faster, the total response time is 455 milliseconds.</p>
+<p>The calculation processing became 10 times faster, but the overall API response time was only reduced by 9%.</p>
+<p>In this example, greater improvements might be obtained by reviewing SQL or reducing the number of database accesses.</p>
+<p>On the other hand, even if there is no problem with the response time for a single request, CPU usage or memory consumption can become an glitch when processing a large number of requests simultaneously.</p>
+<p>If performance issues arise, I recommend first using profilers, logs, and load testing to investigate which processes are taking time and how much CPU or memory is being consumed.</p>
+<p>Some libraries used from Python have their main processing implemented in C, C++, or Rust.</p>
+<p>For example, NumPy, which is used for numerical calculations, executes many array operations with compiled code. Also, Polars, which is used for data aggregation and processing, is equipped with a processing engine implemented in Rust.</p>
+<p>There can be a significant difference in processing speed between adding a large number of numerical values one by one using a Python for-loop and adding them all at once using NumPy array operations.</p>
+<p>Just because you are using Python does not mean that all processing is executed in Python code.</p>
+<p>Also, standard CPython has a GIL (Global Interpreter Lock), which acts as a constraint when executing CPU-intensive Python code in parallel across multiple threads.</p>
+<p>In Python 3.13, a free-threaded version that allows the GIL to be disabled was introduced experimentally, and it became officially supported in 3.14.</p>
+<p>In a recent development, however, the build with the GIL enabled is used by default. In the free-threaded version, single-threaded execution speed may decrease or memory usage may increase, so it is necessary to check the compatibility of the libraries you use.</p>
+<p>Since Python itself is also becoming faster, results measured in previous versions do not necessarily apply to the current execution environment.</p>
+<p id="sec-mid-879">There is no need to develop the entire system in a single programming language.</p>
+<p>For example, the following configuration can be considered:.</p>
+<p>Implement business logic and data input/output in Python.</p>
+<p>Implement parts that repeat large amounts of calculations in C++ or Rust.</p>
+<p>Call the accelerated processing from Python.</p>
+<p>In a recent development, python has a mechanism for creating extension modules in C or C++. You can also create modules that can be called from Python by using tools like PyO3 in Rust.</p>
+<p>Alternatively, there is a method of offloading high-load processing parts to separate services or workers implemented in Go or Rust, and coordinating them via APIs or message queues.</p>
+<p>The idea is to keep business logic that undergoes frequent specification changes in Python, and implement only the parts that require processing speed in another language.</p>
+<p>Sources indicate that however, combining multiple languages increases the burden of setting up build environments, testing, debugging, distribution, and maintenance. It is also necessary to secure engineers who can handle both languages as a team.</p>
+<p>According to recent reports, if extension modules are called repeatedly in small units, data type conversion and passing can take time. If offloaded to a separate service, the burden of communication and failure handling also increases.</p>
+<p>It is best to first review algorithms and data structures, check if they can be replaced by existing high-speed libraries, and then consider partial rewrites.</p>
+<p>Of course, this does not mean that every system should be started in Python.</p>
+<p>For game engine rendering, embedded systems that require real-time performance, or servers that handle a large volume of requests, it is necessary to consider processing speed and memory usage from the beginning of development.</p>
+<p>In large-scale systems, the number of required servers changes depending on CPU and memory usage. Since this also affects power consumption and cloud usage fees, there are cases where it is worth spending development effort to speed it up.</p>
+<p>Furthermore, for parts that are difficult to replace with another language after development, initial technology selection becomes important.</p>
+<p>When choosing a programming language, you should check the following points.</p>
+<p>Required processing speed and expected number of processing tasks.</p>
+<p>CPU/memory usage and startup time.</p>
+<p>Development period and development man-hours.</p>
+<p>Frequency of specification changes.</p>
+<p>Available libraries and frameworks.</p>
+<p>Skills of engineers responsible for development and maintenance, and ease of securing them.</p>
+<p>Ease of maintenance within a team, such as type safety.</p>
+<p>Ease of distribution and construction of execution environments.</p>
+<p>Operational costs such as servers.</p>
+<p>Ease of future performance improvements.</p>
+<p>Which of these to prioritize depends on the purpose of the system, the scale of the business, and the development stage.</p>
+<p>When selecting technology, I would like to compare not only the time it takes for the program to execute, but also the costs involved from development to operation and maintenance.</p>
+<p>How much development effort should be spent on improving processing speed is also one of the things that engineers should discuss with the business side.</p>
+<p>Python Official Documentation: Profilers (Python 3.14).</p>
+<p>Python Official Documentation: Profilers (Python 3.15).</p>
+<p>Python Official Documentation: Free-threading support.</p>
+<p>PEP 779: Official Support for Free-Threaded Python.</p>
+<p>Python Official Documentation: Extending and Embedding the Python Interpreter.</p>
+<p>I also post about IT/game development, technology selection, hiring, training, and management on X, Bluesky, and Facebook.</p>
+<p>X: https://x.com/itchie_tatsumi.</p>
+<p>Bluesky: https://bsky.app/profile/itchie-tatsumi.bsky.social.</p>
+<p>Facebook: https://www.facebook.com/ichino.souta.</p>
+<p>Tatsumi Electronics Industry SS Division.</p>
+<p id="sec-end-879">https://www.tatsu-mi-systemsolution.jp/.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="university-of-phoenix-white-paper-examines-connections-between-ai-898.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">University of Phoenix white paper examines connections between AI skills development and career opportunity</a></li><li><a href="nvidia-expands-us-manufacturing-and-workforce-development-642.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">NVIDIA expands U.S. manufacturing and workforce development</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b136b4ef61f43f4ada952477a51ea74&amp;url=https%3a%2f%2fnote.com%2fitchie_tatsumi%2fn%2fna4d3bab07be7%3fhl%3den&amp;c=5074869327232632246&amp;mkt=en-ca" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="tech-report-best-excel-and-data-analysis-courses-2026-udemy-onlin-880.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #880. Tech Report: Best Excel and Data Analysis Courses (2026</a></div>
+        <div><a href="experts-warn-hackers-can-crack-linux-firewalls-using-a-21-year-ol-878.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #878. Experts warn hackers can crack Linux firewalls using a  &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="university-of-phoenix-white-paper-examines-connections-between-ai-898.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #898. University of Phoenix white paper examines connections between AI skills development and career opportunity
+        </a>
+        
+        <a href="anthropic-and-openai-float-intends-to-slow-the-frontier-ai-race-853.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #853. Anthropic and OpenAI float intends to slow the frontier AI race
+        </a>
+        
+        <a href="tech-report-global-low-speed-electric-vehicle-market-report-to-20-722.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #722. Tech Report: Global Low Speed Electric Vehicle Market Report to 2035: Size, Trends, Forecast, and Competitive Analysis | Market to Reach $24 Billion as Fleet Electrification Accelerates
+        </a>
+        
+        <a href="amazon-ergo-vs-chatgpt-for-coding-how-they-fix-the-same-python-bu-657.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #657. Amazon Ergo vs ChatGPT for Coding: How They Fix the Same Python Bug
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="what-spotify-wrapped-2026-reveals-about-the-state-of-modern-music-1042.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1042. What Spotify Wrapped 2026 Reveals About the State of Modern Music (and Why We Keep Going Back to the Past)</a></li><li style="margin-bottom:5px;"><a href="trump-media-custody-disclosures-face-scrutiny-after-anchorage-den-1041.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1041. Trump Media custody disclosures face scrutiny after Anchorage denial</a></li><li style="margin-bottom:5px;"><a href="trump-media-covers-blockchaincom-margin-call-with-25-million-tran-1040.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1040. Trump Media covers Blockchain.com margin call with $25 million transfer</a></li><li style="margin-bottom:5px;"><a href="trump-media-faces-bitcoin-liquidation-risk-on-200-million-loan-as-1039.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1039. Trump Media faces Bitcoin liquidation risk on $200 million loan as BTC nears $50K</a></li><li style="margin-bottom:5px;"><a href="trump-media-reportedly-hit-with-margin-call-on-200-million-loan-a-1038.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1038. Trump Media Reportedly Hit With Margin Call On $200 Million Loan As Bitcoin Price Plummets</a></li><li style="margin-bottom:5px;"><a href="industry-news-next-shares-hold-firm-after-supplier-cyber-incident-1037.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1037. Industry News: Next shares hold firm after supplier cyber incident as incoming boss continues stake sale</a></li><li style="margin-bottom:5px;"><a href="kde-connect-ties-my-android-phone-to-my-linux-pc-better-than-phon-1036.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1036. KDE Connect ties my Android phone to my Linux PC better than Phone Link ever managed on Windows</a></li><li style="margin-bottom:5px;"><a href="latest-update-amd-stock-falls-9-as-openai-revenue-shortfall-threa-1035.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1035. Latest Update: AMD stock falls 9% as OpenAI revenue shortfall threatens AI chip demand</a></li><li style="margin-bottom:5px;"><a href="number-of-billionaires-grows-at-highest-rate-for-five-years-amid--1034.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1034. Number of billionaires grows at highest rate for five years amid AI boom, banking giant says</a></li><li style="margin-bottom:5px;"><a href="openai-partners-with-gsa-to-bring-ai-tools-to-federal-and-local-g-1033.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1033. OpenAI partners with GSA to bring AI tools to federal and local government workers</a></li><li style="margin-bottom:5px;"><a href="spacex-spcx-stock-slips-below-ipo-price-as-openai-revenue-stalls-1032.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1032. SpaceX (SPCX) Stock Slips Below IPO Price as OpenAI Revenue Stalls</a></li><li style="margin-bottom:5px;"><a href="unconfirmed-claim-claims-openai-proved-pbqp-what-it-would-mean-fo-1031.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1031. Unconfirmed claim claims OpenAI proved P=BQP: what it would mean for quantum computing and modern cryptography</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
