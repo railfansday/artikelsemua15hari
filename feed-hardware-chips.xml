@@ -4,99 +4,97 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/artikelsemua15hari/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Sat, 05 Dec 2026 04:36:28 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 18:44:53 -0000</lastBuildDate>
     
             <item>
-                <title>Industry News: Nvidia CEO Jensen Huang lost U.S. security clearance, energy secretary says</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/industry-news-nvidia-ceo-jensen-huang-lost-us-security-clearance--1017.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/industry-news-nvidia-ceo-jensen-huang-lost-us-security-clearance--1017.html</guid>
-                <description>Nvidia Chief Executive Jensen Huang lost his U.S. government security clearance after resigning from the company last month, U.S. Energy Secretary Chris Wright noted on Friday. Wright told NBC News that there were no aims to restore Huang’s security clearance, despite his return ...</description>
+                <title>Cerebras Is Up 12% in a Week. Is Its Nvidia Deal Really That Good?</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/cerebras-is-up-12-in-a-week-is-its-nvidia-deal-really-that-good-1182.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/cerebras-is-up-12-in-a-week-is-its-nvidia-deal-really-that-good-1182.html</guid>
+                <description>Cerebras is up 12% in the past week after a multiyear inference partnership with Nvidia, despite an almost 18% drop on Friday. OpenAI made up 34% of Cerebras's third-quarter revenue, so a report that it's behind its revenue strategy hit Cerebras, and Oracle too. Nvidia's endorsem...</description>
             </item>
             <item>
-                <title>Breaking: Nvidia CEO Huang stated he did not know or could not recall more than 200 times in private interview</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/breaking-nvidia-ceo-huang-stated-he-did-not-know-or-could-not-rec-1016.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/breaking-nvidia-ceo-huang-stated-he-did-not-know-or-could-not-rec-1016.html</guid>
-                <description>WASHINGTON — Nvidia CEO Jensen Huang testified that he did not know or could not recall more than 200 times during a lengthy private interview with two House committees investigating the national security risks of his tech giant’s operations and his affair with a suspected spy fr...</description>
+                <title>Tile GPU Kernels Now Call FFT, Solver and Cross-GPU Libraries Inline in NVIDIA CUDA 13.5 Preview</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/tile-gpu-kernels-now-call-fft-solver-and-cross-gpu-libraries-inli-1180.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/tile-gpu-kernels-now-call-fft-solver-and-cross-gpu-libraries-inli-1180.html</guid>
+                <description>A single GPU kernel written in NVIDIA's tile programming model can now run a Fourier transform, a matrix factorization or a transfer to another GPU without ending and restarting, because CUDA 13.5 added a public preview that lets tile code call library functions built for convent...</description>
             </item>
             <item>
-                <title>Breaking: Nvidia Stock (NVDA) Dives over 7% Despite Praise from Goldman Sachs</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/breaking-nvidia-stock-nvda-dives-over-7-despite-praise-from-goldm-1015.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/breaking-nvidia-stock-nvda-dives-over-7-despite-praise-from-goldm-1015.html</guid>
-                <description>Nvidia (NVDA) stock was down 7.6% on Friday, despite praise from a top Wall Street analyst. Goldman Sachs analyst James Schneider reiterated his support for Nvidia in a note to clients today. That included a restated Buy rating and $220 price target for the tech giant's shares. T...</description>
+                <title>Vibe Coded Nvidia Driver Unlocks VRAM Performance, Extra Features</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/vibe-coded-nvidia-driver-unlocks-vram-performance-extra-features-1179.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/vibe-coded-nvidia-driver-unlocks-vram-performance-extra-features-1179.html</guid>
+                <description>Recent findings suggest that A vibe-coder has put together a fresh portion of the Nvidia Linux driver, adding 26% more VRAM performance to Tesla V100 cards and unlocking several features. Although the focus is primarily on enhancing professional cards for now, consumer compatibil...</description>
             </item>
             <item>
-                <title>Can a gaming laptop double as your everyday office laptop? 5 things I'd check before buying one</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/can-a-gaming-laptop-double-as-your-everyday-office-laptop-5-thing-969.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/can-a-gaming-laptop-double-as-your-everyday-office-laptop-5-thing-969.html</guid>
-                <description>Every product we recommend is chosen through a combination of Primary Research and Secondary Research. Industry observers note that shweta Ganjoo is a Chief Content Producer at HT Tech. She has over 10 years of experience covering technology, during which time she has focused on ...</description>
+                <title>A solo dev gave my aging RTX GPU the DLSS features NVIDIA refuses to offer</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/a-solo-dev-gave-my-aging-rtx-gpu-the-dlss-features-nvidia-refuses-1178.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/a-solo-dev-gave-my-aging-rtx-gpu-the-dlss-features-nvidia-refuses-1178.html</guid>
+                <description>NVIDIA has spent the past few years trying to convince us all that the future of PC graphics belongs to generated frames and neural rendering, so I wasn't expecting a solo developer to stroll in and try building an alternative. Sources indicate that and yet, that's exactly what A...</description>
             </item>
             <item>
-                <title>Roblox by the Numbers: Examining its Position in the Global Gaming Market, Corporate Management, and the Turnover of Popular Games</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/roblox-by-the-numbers-examining-its-position-in-the-global-gaming-967.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/roblox-by-the-numbers-examining-its-position-in-the-global-gaming-967.html</guid>
-                <description>More than half of new games on Roblox disappear from the rankings in less than three weeks. Even so, about a quarter of the time spent playing is on new games that are less than two months old. In a recent development, hello. I am one of the people behind the scenes at the Roblox...</description>
+                <title>Latest Update: “It’s Hard to Be Nvidia Shareholders”: Jim Cramer’s Club May Trim Nvidia Stock</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-its-hard-to-be-nvidia-shareholders-jim-cramers-club-1176.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-its-hard-to-be-nvidia-shareholders-jim-cramers-club-1176.html</guid>
+                <description>This post may contain links from our sponsors and affiliates, and Flywheel Publishing may receive compensation for actions taken through them. In a recent development, NVIDIA (NASDAQ:NVDA | NVDA Price Prediction) closed Friday at $138.81 after a 7.81% drop, which was its third st...</description>
             </item>
             <item>
-                <title>Breaking: Nvidia is investigating Jensen Huang over conflicts of interest</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/breaking-nvidia-is-investigating-jensen-huang-over-conflicts-of-i-957.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/breaking-nvidia-is-investigating-jensen-huang-over-conflicts-of-i-957.html</guid>
-                <description>By Lisa Eadicicco, Allison Morrow, Ramishah Maruf, CNN. (CNN) — Nvidia noted Friday it is investigating CEO Jensen Huang over potential conflicts of interest. In a filing with the Securities and Exchange Commission the company also said it is delaying a key quarterly financial re...</description>
+                <title>Open-source NVIDIA GPU driver in Rust is now in development for Windows</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/open-source-nvidia-gpu-driver-in-rust-is-now-in-development-for-w-1172.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/open-source-nvidia-gpu-driver-in-rust-is-now-in-development-for-w-1172.html</guid>
+                <description>Sources indicate that earlier this week, we covered NVDRIVER, an open-source NVIDIA Linux driver written in Rust with the help of AI. The developers have now officially started working on a Windows version under a separate project called NVDRIVER-Windows. Some earlier media cover...</description>
             </item>
             <item>
-                <title>Under fire in Washington, Nvidia's Huang finds sympathy in China</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/under-fire-in-washington-nvidias-huang-finds-sympathy-in-china-955.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/under-fire-in-washington-nvidias-huang-finds-sympathy-in-china-955.html</guid>
-                <description>BEIJING — Nvidia CEO Jensen Huang's grilling from US lawmakers on Thursday (Dec 3) drew sympathy from spectators in China who see him as an American technology titan being punished for his willingness to do business with their country. Many viewed Huang's harsh questioning as pol...</description>
+                <title>NVIDIA expands Isaac robotics platform with new humanoid reference design at GTC Berlin</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/nvidia-expands-isaac-robotics-platform-with-new-humanoid-referenc-1160.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/nvidia-expands-isaac-robotics-platform-with-new-humanoid-referenc-1160.html</guid>
+                <description>NVIDIA has expanded its Isaac robotics development platform with a new reference humanoid design, expanded datasets and simulation tools aimed at pulling more industrial robot makers into a single software stack. The tech giant unveiled the update on October 21, 2026, at GTC Berl...</description>
             </item>
             <item>
-                <title>Dow Jones Top Markets Headlines at 3 PM ET: Job Market Stalled in November, With U.S. Losing 6,000 Jobs | Nvidia ...</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/dow-jones-top-markets-headlines-at-3-pm-et-job-market-stalled-in--945.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/dow-jones-top-markets-headlines-at-3-pm-et-job-market-stalled-in--945.html</guid>
-                <description>Job Market Stalled in November, With U.S. Losing 6,000 Jobs. The Labor Department numbers were far below forecasts. But the unemployment rate slipped to 4%, while economists had said it would stay steady at 4.1%. Nvidia Shares Lead Renewed Slide in Tech Shares. It has been reveal...</description>
+                <title>Latest Update: PS5 Pro vs Gaming PC at Rs. 1.5 Lakh: Which Gives You Better Value for GTA 6?</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-ps5-pro-vs-gaming-pc-at-rs-15-lakh-which-gives-you--1143.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-ps5-pro-vs-gaming-pc-at-rs-15-lakh-which-gives-you--1143.html</guid>
+                <description>It has been revealed that GTA 6 runs only on PS5 and Xbox consoles today. Rockstar has not confirmed a PC release, which makes a console the only way to play it now. Both PS5 and PS5 Pro target 30 FPS in GTA 6. The Pro adds sharper visuals and steadier performance, not extra spee...</description>
             </item>
             <item>
-                <title>Nvidia Stock Falls 10% On Prospects of Fresh Market Shock</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/nvidia-stock-falls-10-on-prospects-of-fresh-market-shock-944.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/nvidia-stock-falls-10-on-prospects-of-fresh-market-shock-944.html</guid>
-                <description>Nvidia (NVDA) stock fell over 9% to $138.14 on Friday after Semafor reported the chipmaker will likely miss today's deadline for its quarterly report to the Securities and Exchange Commission (SEC). The report cuts against CFO Colette Kress, who remarked on Tuesday investors woul...</description>
+                <title>Tech Report: Even Scott Galloway Claims Nvidia’s “Underlying Business Is as Strong as It’s Ever Been.” It Trades Near 10x Earnings</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-even-scott-galloway-claims-nvidias-underlying-busines-1138.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-even-scott-galloway-claims-nvidias-underlying-busines-1138.html</guid>
+                <description>Scott Galloway, one of the Nvidia board's harshest critics, said its underlying business is as strong as it's ever been. Nvidia trades at about 10x forward earnings, less than a third of its five-year average, while analysts expect its EPS to rise about 72% in the year ending Jan...</description>
             </item>
             <item>
-                <title>Breaking: NVDA Stock Drops After-Hours: Nvidia’s Jensen Huang On Another Capitol Hill Hot Seat Next Week</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/breaking-nvda-stock-drops-after-hours-nvidias-jensen-huang-on-ano-934.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/breaking-nvda-stock-drops-after-hours-nvidias-jensen-huang-on-ano-934.html</guid>
-                <description>Committee Chairman Rep. Rick Crawford said the classified setting will help lawmakers examine serious national security concerns. The upcoming session follows scrutiny over reports that Huang had an affair with a suspected Chinese spy. Crawford had pulled his panel out of a close...</description>
+                <title>The Nvidia Bump Is Mostly Gone for Cerebras Stock</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/the-nvidia-bump-is-mostly-gone-for-cerebras-stock-1098.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/the-nvidia-bump-is-mostly-gone-for-cerebras-stock-1098.html</guid>
+                <description>This post may contain links from our sponsors and affiliates, and Flywheel Publishing may receive compensation for actions taken through them. Industry observers note that cerebras Systems (NASDAQ:CBRS) closed at $105.36 on Friday, December 4, 2026, down 17.71%, or $22.67 a share...</description>
             </item>
             <item>
-                <title>Why Nvidia Stock Just Dropped Again</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/why-nvidia-stock-just-dropped-again-933.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/why-nvidia-stock-just-dropped-again-933.html</guid>
-                <description>By Johnny Rice – Dec 4, 2026 at 12:25PM EST. 10 stocks we like better than Nvidia ›. Nvidia Corporation (NVDA -7.81%) stock is down 8% as of 12:15 p.m. ET on Friday, Dec. 4, in a rough morning for AI stocks, after a report that the chipmaker could miss today's deadline for its qu...</description>
+                <title>What Could Trigger Trump Impeachment As Nvidia Scandal Speculation Grows</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/what-could-trigger-trump-impeachment-as-nvidia-scandal-speculatio-1097.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/what-could-trigger-trump-impeachment-as-nvidia-scandal-speculatio-1097.html</guid>
+                <description>The scandal surrounding Jensen Huang's return to Nvidia has drawn scrutiny toward the administration and Donald Trump, sparking speculation about another impeachment effort against the president. In a recent development, during Huang’s appearances before lawmakers this week, the ...</description>
             </item>
             <item>
-                <title>Amazon’s Ergo 1.1T MoE model gets put through its paces on an 8x Nvidia GB10 cluster</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/amazons-ergo-11t-moe-model-gets-put-through-its-paces-on-an-8x-nv-922.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/amazons-ergo-11t-moe-model-gets-put-through-its-paces-on-an-8x-nv-922.html</guid>
-                <description>Amazon's first open-weights frontier model packs 1.1 trillion parameters, and ServeTheHome tested it on an eight-unit Nvidia GB10 cluster. Fri 4 Dec 2026 · 14:12 EST
-·
-                            4 min read. In                                 AI. It has been revealed that amazon ...</description>
+                <title>Tech Report: Is Nvidia Too Substantial To Fail?</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-is-nvidia-too-substantial-to-fail-1096.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-is-nvidia-too-substantial-to-fail-1096.html</guid>
+                <description>Click below to continue reading this story, discover more Technology stories from over 25 years of RealClear archives, or follow this topic to stay in the know. Sources indicate that the D.C. Council wisely rejected online casinos, sparing families and communities the harms of ga...</description>
             </item>
             <item>
-                <title>Breaking: Musk Says Tesla’s AI5 Chip “Hopefully Reaches Volume Production in Q2 Next Year.” Optimus Gets It First</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/breaking-musk-says-teslas-ai5-chip-hopefully-reaches-volume-produ-841.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/breaking-musk-says-teslas-ai5-chip-hopefully-reaches-volume-produ-841.html</guid>
-                <description>Elon Musk mentioned Tesla's AI5 chip should reach volume production in the second quarter of 2027, and Optimus robots will get it first. Taiwan Semiconductor Manufacturing and Samsung Electronics are both building AI5, so the chip is the most believable part of Musk's timeline. T...</description>
+                <title>Is Nvidia the Next Enron? Stock Crashes After First Filing Miss in 20 Years</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/is-nvidia-the-next-enron-stock-crashes-after-first-filing-miss-in-1095.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/is-nvidia-the-next-enron-stock-crashes-after-first-filing-miss-in-1095.html</guid>
+                <description>Every US public manufacturer owes investors a detailed report card four times a year. On Friday, Nvidia missed its quarterly filing deadline for the first time since 2006. The company also admitted its financial controls had failed. Nvidia states none of its past numbers were wro...</description>
             </item>
             <item>
-                <title>Tech Report: Nvidia CEO Huang stated he did not know or could not recall more than 200 times in House interview</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-nvidia-ceo-huang-stated-he-did-not-know-or-could-not--839.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-nvidia-ceo-huang-stated-he-did-not-know-or-could-not--839.html</guid>
-                <description>This is read by an automated voice. Please report any issues or inconsistencies here. WASHINGTON — Nvidia Chief Executive Jensen Huang testified that he did not know or could not recall more than 200 times during a lengthy private interview with two House committees investigating...</description>
+                <title>Nvidia Delays Its 10-Q and Says Past Internal-Control Sign-Offs “Should No Longer Be Relied Upon”</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/nvidia-delays-its-10-q-and-says-past-internal-control-sign-offs-s-1094.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/nvidia-delays-its-10-q-and-says-past-internal-control-sign-offs-s-1094.html</guid>
+                <description>Nvidia (NVDA) delayed its 10-Q and withdrew three internal-control sign-offs, including PricewaterhouseCoopers' audit opinion, saying they "should no longer be relied upon.". Nvidia says senior management "failed to set an appropriate tone at the top," and a board probe is review...</description>
             </item>
             <item>
-                <title>Latest Update: Nvidia CEO Huang noted he did not know or could not recall more than 200 times in private interview</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-nvidia-ceo-huang-noted-he-did-not-know-or-could-not-833.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-nvidia-ceo-huang-noted-he-did-not-know-or-could-not-833.html</guid>
-                <description>By LISA MASCARO and ERIC TUCKER. WASHINGTON (AP) — Nvidia CEO Jensen Huang testified that he did not know or could not recall more than 200 times during a lengthy private interview with two House committees investigating the national security risks of his company’s operations and...</description>
+                <title>Nvidia Stock Is Down More Than 40%. Is It Time to Load Up?</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/nvidia-stock-is-down-more-than-40-is-it-time-to-load-up-1057.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/nvidia-stock-is-down-more-than-40-is-it-time-to-load-up-1057.html</guid>
+                <description>A decline of more than 40% in Nvidia (NASDAQ:NVDA) stock would have been difficult to imagine when the artificial intelligence boom was in full swing. Yet that's where investors find themselves today. After reaching a record closing price of $239.24 in October, Nvidia shares were...</description>
             </item>
 </channel>
 </rss>
