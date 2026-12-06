@@ -5,32 +5,109 @@
   "feed_url": "https://railfansday.github.io/artikelsemua15hari/feed.json",
   "items": [
     {
-      "id": "1332",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/retail-investors-dump-stocks-as-ai-buying-surges-1332.html",
-      "title": "Retail investors dump stocks as AI buying surges",
-      "content_text": "Individual investors are dumping stocks at the fastest pace in nearly a decade, even as they pour billions of dollars into artificial intelligence favorites Nvidia and Anthropic, upcoming data show. Excluding those two companies, retail investors sold a net $1.53 billion in individual stocks in November, their biggest monthly selloff since 2017 and third-largest since 2012, according to Vanda Research. Sources indicate that the pullback marks a shift for everyday investors, who have become a pow",
-      "image": "https://s.yimg.com/lo/mysterio/api/49ba767aa56ccf95c327801e3bbf9eced4653090d8a35133ad232bb7837ef16d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_money_325%2F2f4c99ec5fb8703601bdf20698f88abf.jpg",
-      "date_published": "2026-12-05T08:22:00",
+      "id": "1427",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/8-cars-with-wholesale-prices-falling-faster-than-retail-1427.html",
+      "title": "8 Cars With Wholesale Prices Falling Faster Than Retail",
+      "content_text": "Sources indicate that A used car’s wholesale value can fall before shoppers see the same decline on dealership lots. Auction prices often react rapidly to weaker demand, rising supply, or changing incentives, while retail prices adjust more slowly because dealers must account for acquisition costs, reconditioning, overhead, and desired margins. Sources indicate that this difference can give buyers a misleading impression of a vehicle’s value. A car may still command a relatively high asking pric",
+      "image": "https://daxstreet.com/wp-content/uploads/2026/12/Green-Ford-Escape-parked-beside-a-wooded-landscape-in-bright-sunshine.jpg",
+      "date_published": "2026-12-06T03:45:48+08:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1426",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/from-drugmakers-to-ivf-clinics-cyberattacks-put-sensitive-patient-1426.html",
+      "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+      "content_text": "From drugmakers to IVF clinics, healthcare companies hold some of the most sensitive information people share, from medical diagnoses to treatment records. A growing list of breaches this year shows how often those records can end up in hackers' hands, even when clinics stay open and medicines keep shipping. That risk came into focus Friday as Swiss drugmaker Roche stated it was investigating a possible cybersecurity incident and a major Australian fertility firm, Monash IVF, said patients' heal",
+      "image": "https://image.cnbcfm.com/api/v1/image/106576205-1591994034788tempuslab_2018.jpg?v=1776442423&w=1920&h=1080",
+      "date_published": "2026-12-06T06:00:01+0000",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1425",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/openai-and-anthropic-confirm-ai-found-flaws-in-internet-encryptio-1425.html",
+      "title": "OpenAI and Anthropic confirm AI found flaws in internet encryption",
+      "content_text": "Sources indicate that openAI and Anthropic confirmed on December 5 that researchers at both companies, while testing unreleased models, separately found weaknesses in some of the cryptography that protects the internet. According to their joint statement, the weaknesses \"are in the underlying mathematics and have always existed.\" The companies say the findings \"aren't an immediate threat to the public.\" They are also unrelated to the lattice cryptography papers Anthropic published on December 1.",
+      "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/openai-anthropic-verschluesselung-teaser.jpg",
+      "date_published": "2026-12-05T11:34:00",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "1331",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-anthropic-and-openai-speed-up-looks-for-latest-secu-1331.html",
-      "title": "Latest Update: Anthropic and OpenAI speed up looks for latest security to 2027 ‘from several years out’ while restricting access to cryptographic research",
-      "content_text": "It has been revealed that the top U.S. AI companies said in a rare joint statement on Saturday that they are \"aggressively\" moving up aims to enhance security after discovering weaknesses in the cryptography used across the internet. Anthropic and OpenAI, working separately, ran into weaknesses in some of the cryptography while testing models that hadn't been released yet. While the weaknesses don't pose an immediate threat to the public, the companies confirmed that they shared their findings w",
-      "image": "https://s.yimg.com/lo/mysterio/api/2b0d7dac039406fd5f1b3434f5c21a41ac363d0d4ece56185dcadbbf076b1cd3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffortune_175%2Ff294c53b1034a06a3831dd04d391b2da.jpg",
-      "date_published": "2026-12-05T15:17:00",
+      "id": "1424",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-openai-and-anthropic-accelerate-security-upgrades-a-1424.html",
+      "title": "Latest Update: OpenAI and Anthropic accelerate security upgrades after discovering encryption weaknesses",
+      "content_text": "Artificial intelligence companies OpenAI and Anthropic have announced looks to accelerate security measures after discovering weaknesses in encryption technology used to protect sensitive information online. In a joint statement on Saturday, the companies said they were strengthening safeguards on both publicly available and internal AI models to prevent their misuse in attacks on cryptographic systems. The announcement follows recent research that identified potential weaknesses in existing enc",
+      "image": "https://www.thenews.com.pk/assets/uploads/2026-12-06/1426528_084915_updates.jpg",
+      "date_published": "2026-12-06T08:49:01+05:00",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "1330",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/microsoft-msft-deepens-ai-tie-with-multiyear-azure-commitment-1330.html",
-      "title": "Microsoft (MSFT) Deepens AI Tie With Multiyear Azure Commitment",
-      "content_text": "Microsoft (NasdaqGS:MSFT) and Snowflake announced a deepened AI partnership that includes a multi billion dollar commitment to Azure infrastructure. The multi year agreement expands interoperability between Snowflake data and Microsoft's Copilot and Foundry AI tools. Both companies plan broader go to market coordination aimed at joint AI and data customers across industries. Industry observers note that the Azure infrastructure commitment and tighter Copilot integration are only one part of the ",
+      "id": "1423",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/tesla-stock-climbed-about-23-from-nov-20-to-dec-3-heres-the-price-1423.html",
+      "title": "Tesla Stock Climbed About 23% From Nov. 20 to Dec. 3. Here's the Price at Which I Think It's a Buy.",
+      "content_text": "In a recent development, tesla (NASDAQ:TSLA) stock closed at $424.76 on Dec. 3, after climbing around 23% from $345.82 on Nov. 20. The run-up put shares around 13% under their record close of $489.88, set on Dec. 16, 2025. The same day, at Tesla's annual meeting, board chair Robyn Denholm noted the company hasn't reached a merger agreement with SpaceX (NASDAQ:SPCX), and she wouldn't promise it will. So for now, Tesla stock has to stand on Tesla's own earnings. CEO Invests $2.6 Billion In One Sto",
+      "image": "https://s.yimg.com/lo/mysterio/api/7d5e415adf0e8f8bcb0dd1b386c0a447777e275020a2a40735744ec575df60af/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F80385b6d319b4fc0d4316cd377bcc8c4.jpg",
+      "date_published": "2026-12-05T16:01:00",
+      "tags": [
+        "EV & Auto"
+      ]
+    },
+    {
+      "id": "1422",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/i-wouldnt-sell-vanguards-tech-etf-now-heres-what-would-change-my--1422.html",
+      "title": "I Wouldn't Sell Vanguard's Tech ETF Now. Here's What Would Change My Mind.",
+      "content_text": "By Daniel Sparks – Dec 5, 2026 at 10:07PM EST. 10 stocks we like better than Vanguard Information Technology ETF ›. According to recent reports, the Vanguard Information Technology ETF (VGT -3.43%) has had a rocky 2026. The fund closed at $109.04 on Dec. 3, up almost 16% this year. But it sits around 16% below its all-time high close of $129.80 on Oct. 6. Swings like these make it worth deciding beforehand what would justify selling. A lower price alone wouldn't cut it for me. The sign I'd act o",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F8d2d297bafc6e3fd25e80a489e6266a890290a9b-1290x860.png&w=1200&op=resize",
+      "date_published": "2026-12-06T03:07:02Z",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1421",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/ocbc-blocks-metas-ai-agent-from-banking-platform-but-muse-still-r-1421.html",
+      "title": "OCBC Blocks Meta's AI Agent From Banking Platform, But Muse Still Reaches Its Login Page",
+      "content_text": "OCBC Bank has blocked third-party AI agents, including Meta's Muse, from accessing its banking platform, joining JPMorgan Chase, Morgan Stanley, and other global lenders in restricting autonomous artificial intelligence tools. However, it was found that Meta's AI agent eventually reached OCBC's login page despite initially being denied access. Sources indicate that meta introduced Muse in Singapore in October, marketing it as the first AI personal agent designed for mainstream consumers. Fronted",
+      "image": "https://cdn.data.ibtimes.sg/en/full/100598/ocbc-has-blocked-metas-muse-other-ai-agents-its-banking-platform-test-found-muse-eventually.jpg?w=1200&h=630?q=60",
+      "date_published": "2026-12-06T15:09:14+08:00",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "1420",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-meta-wants-to-take-on-iphones-using-apples-own-tale-1420.html",
+      "title": "Latest Update: Meta Wants to Take On iPhones Using Apple’s Own Talent",
+      "content_text": "Meta is exploring the possibility of developing an AI-powered smartphone-like device, more than a decade after its unsuccessful attempt to enter the smartphone market. This time, the manufacturer has a different strategy, built around artificial intelligence and backed by former Apple designers who helped shape some of the iPhone maker’s most recognizable products. In April 2013, Facebook partnered with HTC and AT&T to launch the HTC First, a smartphone built around its Facebook Home software. T",
+      "image": "https://propakistani.pk/wp-content/uploads/2026/12/Meta-Phone.jpg",
+      "date_published": "2026-12-05T13:05:36+00:00",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "1419",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/meta-ai-error-could-have-caused-blockage-of-fadhlinas-social-medi-1419.html",
+      "title": "Meta AI error could have caused blockage of Fadhlina's social media accounts - Teo",
+      "content_text": "Education Minister Fadhlina Sidekâs Instagram and Threads accounts are believed to have been restricted due to a technical error on Metaâs part, remarked Deputy Communications Minister Teo Nie Ching. She stated the move could have resulted from an error in the artificial intelligence (AI) system used by the platforms to detect content that violates their community guidelines. Education Minister Fadhlina Sidekâs Instagram and Threads accounts are believed to have been restricted due to a te",
+      "image": "https://i.newscdn.net/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2022/06/909694ab49fa247f61bf3cb989a99877.jpg",
+      "date_published": "2026-12-06 12:18:06",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "1418",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-microsoft-msft-deepens-ai-tie-with-multiyear-azure-co-1418.html",
+      "title": "Tech Report: Microsoft (MSFT) Deepens AI Tie With Multiyear Azure Commitment",
+      "content_text": "Microsoft (NasdaqGS:MSFT) and Snowflake announced a deepened AI partnership that includes a multi billion dollar commitment to Azure infrastructure. The multi year agreement expands interoperability between Snowflake data and Microsoft's Copilot and Foundry AI tools. Both companies plan broader go to market coordination aimed at joint AI and data customers across industries. It has been revealed that the Azure infrastructure commitment and tighter Copilot integration are only one part of the Mic",
       "image": "https://s.yimg.com/lo/mysterio/api/4205389b03e9daf5966a72f44d3be0f854ed1910ad971c2406adc619eb0ee5e9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F2fb89ed01f3911d46e18d848163ce4ef.jpg",
       "date_published": "2026-12-05T13:08:00",
       "tags": [
@@ -38,298 +115,221 @@
       ]
     },
     {
-      "id": "1329",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/industry-news-how-to-transfer-everything-from-your-old-iphone-to--1329.html",
-      "title": "Industry News: How to Transfer Everything From Your Old iPhone to a Latest iPhone",
-      "content_text": "Moving to a new iPhone should be the easy part of an upgrade, and most of the time it is. But the method you pick decides how long you wait, what comes across, and whether anything gets left behind. A few apps also need attention before you start, because they don’t move cleanly on their own. This guide compares the three ways Apple lets you move everything from an old iPhone to a latest one, walks through each, and lists the apps to prepare before you hit transfer. Quick answer: The simplest me",
-      "image": "https://thetechhacker.com/wp-content/uploads/2026/12/Feat-iPhone-To-iPhone-Transfer.webp",
-      "date_published": "2026-12-05T22:00:45.000Z",
+      "id": "1417",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/pillowfort-how-to-5-steps-to-create-games-with-googles-free-ai-us-1417.html",
+      "title": "[Pillowfort How-to] 5 steps to create games with Google's free AI. Use cases for work",
+      "content_text": "According to recent reports, hello. Today, I will summarize how to use \"Pillowfort\", a tool for creating games with AI that Google released on December 3rd (US time). Sources indicate that you can create games that run in your browser simply by describing the game you want to make in words or by uploading hand-drawn sketches. No programming knowledge is required. It is available from Japan and is currently in a free preview version. This article organizes how to get started and what to be carefu",
+      "image": "https://assets.st-note.com/production/uploads/images/345495755/rectangle_large_type_2_9ecb8f9063562ba6f2324dfd6a36eb13.png?fit=bounds&quality=85&width=1280",
+      "date_published": "2026-12-06T00:34:00",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "1416",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/breaking-2-artificial-intelligence-ai-chip-stocks-that-could-help-1416.html",
+      "title": "Breaking: 2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life",
+      "content_text": "By Patrick Sanders – Dec 6, 2026 at 3:30AM EST. 10 stocks we like better than Broadcom ›. As bullish as I am on Nvidia's (NVDA -7.81%) long-term prospects, it would be folly to believe that anyone should rely exclusively on the world's leading semiconductor firm to build wealth from artificial intelligence (AI). Recent findings suggest that nvidia CEO Jensen Huang's return to the tech giant doesn't end the congressional scrutiny and investigations into his conduct. I wouldn't be surprised to see",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F62fe5ad403ac7cdc09a9fe81c28aa73b8fabe4bc-1290x860.jpg&w=1200&op=resize",
+      "date_published": "2026-12-06T08:30:02Z",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "1415",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/industry-news-drake-makes-multiple-appearances-in-apple-musics-ye-1415.html",
+      "title": "Industry News: Drake Makes Multiple Appearances in Apple Music's Year-End Charts for 2026",
+      "content_text": "The end-of-the-year rush is now in full swing, and Apple Music is kickstarting the conversation with the launch of the platform's Replay feature, which has been given a significant overhaul for its 2026 edition. In tandem with the Replay rollout, Apple Music has also shared its year-end charts, revealing, as expected, a sizable presence from Drake. On the Top Songs of 2026: Global chart, based on plays between Jan. 1 and Nov. 11, the ICEMAN artist makes nine total appearances, as does Morgan Wal",
+      "image": "https://s.yimg.com/lo/mysterio/api/0ea854d8ee2c28ea939da5de7b84fb6287ffe1b0f783ff7830d846b198146ae4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2F6c45e3ee621ba29933c89628c8539c27.jpg",
+      "date_published": "2026-12-05T08:52:00",
       "tags": [
         "Gadgets"
       ]
     },
     {
-      "id": "1328",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/intel-lost-39-in-three-months-its-data-center-sales-just-grew-78-1328.html",
-      "title": "Intel Lost 39% in Three Months. Its Data Center Sales Just Grew 78%",
-      "content_text": "Intel fell 7.2% on Friday as a Wall Street Journal report on OpenAI's revenue shortfall hit chip stocks, extending a 38.9% slide over three months. Data center and AI revenue jumped 78% to $7.3 billion in the third quarter, while client computing revenue fell 5%. Intel guided fourth-quarter non-GAAP gross margin to 38%, down from 44.1%, and its CFO expects the PC slowdown to last into next year. The fourth-quarter report, expected in late January, will show whether data center strength can offse",
-      "image": "https://s.yimg.com/lo/mysterio/api/7c95494b44ea85f8216fba6e88342b5639ebb05b93f06eef6ab3c5c770b81f7f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fd64d2718ad76ef3629442f1c69ccdf74",
-      "date_published": "2026-12-05T12:21:00",
-      "tags": [
-        "Hardware & Chips"
-      ]
-    },
-    {
-      "id": "1327",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-salesforce-and-openai-bring-enterprise-crm-into-cha-1327.html",
-      "title": "Latest Update: Salesforce and OpenAI bring enterprise CRM into ChatGPT",
-      "content_text": "The development also raises a broader question for the enterprise software industry: as conversational AI becomes the interface through which employees access business applications, how will traditional software platforms evolve to retain their relevance? The enhanced Salesforce plugin for ChatGPT connects the two platforms through Salesforce's new Model Context Protocol (MCP) server, allowing employees to access customer information and execute business workflows without leaving a conversation.",
-      "image": "https://img-cdn.publive.online/fit-in/1200x675/dq/media/media_files/2026/12/05/img_6682-2026-12-05-22-47-19.png",
-      "date_published": "2026-12-05T22:48:42+05:30",
+      "id": "1414",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/openai-ordered-to-disclose-tumbler-ridge-shooters-chatgpt-records-1414.html",
+      "title": "OpenAI ordered to disclose Tumbler Ridge shooter's ChatGPT records in California lawsuits",
+      "content_text": "A US federal judge has rejected OpenAI's attempt to keep ChatGPT conversations linked to the deadly Tumbler Ridge school shooting confidential, ordering the release of records with most redactions removed. The ruling comes ten months after the February shooting in British Columbia that left eight victims dead and 27 people injured. The court rejected OpenAI's arguments for sealing the records, including its claim that federal communications privacy law applied to the accounts used by shooter Jes",
+      "image": "https://www.thenews.com.pk/assets/uploads/2026-12-06/1426551_123152_updates.jpg",
+      "date_published": "2026-12-06T12:31:16+05:00",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "1326",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/openai-and-anthropic-say-their-discovery-prompted-us-encryption-w-1326.html",
-      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
-      "content_text": "OpenAI and Anthropic have stated they were responsible for discoveries that prompted US National Security Agency (NSA) to issue a warning about encryption. The two firms said in a joint statement that they separately identified weaknesses in some of the systems that protect sensitive data, which the NSA said on Wednesday could pose \"a significant threat\" to online security. Eight major tech firms urged other organisations to update their security systems \"as soon as possible\" - though the NSA st",
-      "image": "https://s.yimg.com/lo/mysterio/api/490cb0315d927da66ce275a58bd3268bda4d334db05341f1d1160769d45982cb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F9e72018e7250871fa5d11221eb5dc82c.jpg_up.jpg",
-      "date_published": "2026-12-05T12:56:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "1325",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/126-todays-4-aillm-news-items-anthropic-and-openai-glitch-joint-s-1325.html",
-      "title": "[12/6] Today's 4 AI/LLM News Items: Anthropic and OpenAI Glitch Joint Statement on 'Cryptographic Weaknesses,' Accelerate Transition to Post-Quantum Cryptography",
-      "content_text": "Recent findings suggest that 1. Anthropic and OpenAI problem joint statement that unreleased models discovered weaknesses in existing cryptographyOn December 5, both companies announced that during testing of unreleased models, they each independently discovered mathematical weaknesses in some of the cryptography that protects the internet. They stated that NIST's Post-Quantum Cryptography (PQC) standards are not affected and that this is unrelated to the lattice-based cryptography paper previou",
-      "image": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/ff277d13eb2556cad5e824f2cbed0ba844587562.png",
-      "date_published": "2026-12-05T16:01:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "1324",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/the-blind-spot-in-cryptographic-mathematics-identified-by-frontie-1324.html",
-      "title": "The Blind Spot in Cryptographic Mathematics Identified by Frontier AI: The Anthropic-OpenAI Joint Statement and the Reality of PQC Migration",
-      "content_text": "Anthropic and OpenAI independently discovered mathematical weaknesses in traditional cryptography that underpins internet infrastructure during safety evaluations of unreleased models, and they issued a joint statement in coordination with the U.S. government. The discovered weaknesses do not affect the Post-Quantum Cryptography (PQC) standards established by NIST, and they are officially unrelated to the lattice-based cryptography paper published by Anthropic at the end of November. Both compan",
-      "image": "https://assets.st-note.com/production/uploads/images/345342808/rectangle_large_type_2_c1bd0f0b9b3a2c12ba73e86a788c8cae.png?fit=bounds&quality=85&width=1280",
-      "date_published": "2026-12-05T19:02:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "1323",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/anthropic-openai-vow-to-speed-up-encryption-shift-on-cyber-risk-1323.html",
-      "title": "Anthropic, OpenAI vow to speed up encryption shift on cyber risk",
-      "content_text": "Anthropic PBC and OpenAI said Saturday they will accelerate their systems’ migration to post-quantum cryptography standards by the end of the first half of 2027 in response to newly discovered vulnerabilities in current internet security standards. The companies, in a joint statement, remarked their researchers in recent months discovered “weaknesses” in the cryptography that protects the internet. While those vulnerabilities don’t pose an immediate threat to the public, the companies said they ",
-      "image": "https://images.moneycontrol.com/static-mcnews/2026/11/20261124170724_OpenAI-Anthropic.jpg",
-      "date_published": "2026-12-05T18:47:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "1322",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/tesla-remarked-little-about-a-spacex-merger-bettors-still-give-it-1322.html",
-      "title": "Tesla Remarked Little About a SpaceX Merger. Bettors Still Give It 90% Odds, Gene Munster Notes",
-      "content_text": "Benzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below. Elon Musk says Optimus robots could eventually generate 80% of Tesla's revenue, with Cybercabs contributing another 15%—a radical shift from the company's car business. Analyst Gene Munster called Tesla's shareholder meeting a \"non-event,\" but pointed to a rapid expansion in robotaxi operations, including more than 1,000 Cybercabs across Texas. Not every investment has to depend on the next big t",
-      "image": "https://s.yimg.com/lo/mysterio/api/de8a9287d23c78bb9904e7608012ee7fb879319b0af455b80f790e0c989f9e04/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbenzinga_79%2F59c276ab3370d886d58906a4d9f9aff2.jpg",
-      "date_published": "2026-12-05T16:01:00",
-      "tags": [
-        "EV & Auto"
-      ]
-    },
-    {
-      "id": "1321",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/elon-musks-tesla-stake-has-lost-55-billion-since-last-december-pl-1321.html",
-      "title": "Elon Musk’s Tesla Stake Has Lost $55 Billion Since Last December. Pledged Shares Fell to 207 Million From 236 Million",
-      "content_text": "Recent findings suggest that elon Musk's Tesla stake was worth $287.28 billion at the Nov. 27 close. That's $55.43 billion less than at its highest close of the past year, on Dec. 16, 2025. Tesla's latest proxy shows Musk's pledged shares fell by 28.5 million in a year, to about 207 million. Industry observers note that the bigger matter is the business. It has a 2.6% GAAP operating margin and about $20 billion of 2026 capital spending, and its Robotaxi and Optimus dates have moved to 2027. Mean",
-      "image": "https://s.yimg.com/lo/mysterio/api/e77feae378e6a7aedf763d37706bee27041a587b5a9405bc5fbfbeda85d21e93/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F3219ae484a93816ce66d534ce68b1ead",
-      "date_published": "2026-12-05T16:01:00",
-      "tags": [
-        "EV & Auto"
-      ]
-    },
-    {
-      "id": "1320",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/tesla-and-2-other-insider-owned-growth-stocks-to-watch-1320.html",
-      "title": "Tesla And 2 Other Insider Owned Growth Stocks To Watch",
-      "content_text": "According to recent reports, the Federal Reserve has flagged another likely rate hike in December, which keeps money expensive and unforgiving for weak balance sheets. Growth stories that rely heavily on debt feel that pressure first. Companies that are already expanding their businesses and have management with real skin in the game can look different. This piece highlights three fast growing, high insider ownership stocks from the US market that fit that profile. The three stocks highlighted h",
-      "image": "https://s.yimg.com/lo/mysterio/api/b24405a001b22558a7773c10099fcc1e6ff4da7045a8027d013dc2f7c7d33d0c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Ff1bd86af8d23c0cf0576ac0995e70122.jpg",
-      "date_published": "2026-12-05T16:01:00",
-      "tags": [
-        "EV & Auto"
-      ]
-    },
-    {
-      "id": "1319",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/elon-musk-told-tesla-shareholders-money-is-so-necessary-today-but-1319.html",
-      "title": "Elon Musk Told Tesla Shareholders ‘Money Is So Necessary Today’ but Said 10 Years From Now, Currency in the Conventional Sense ‘Most Likely Will Not’ Be Relevant",
-      "content_text": "Market Pulse desk. Editor: AJ Tiarsmith, PhD. This post may contain links from our sponsors and affiliates, and Flywheel Publishing may receive compensation for actions taken through them. A Tesla shareholder at the firm’s annual meeting at Giga Texas in Austin on Thursday, Dec. 3, asked Elon Musk about money. “You’ve publicly said that money won’t really matter by 2036,” the shareholder said. If that is true, the shareholder asked, “how do we think about Tesla stock,” and how should people thin",
-      "image": "https://247wallst.com/wp-content/uploads/2026/08/shutterstock_2318800315.jpg",
-      "date_published": "2026-12-05T22:16:37+00:00",
-      "tags": [
-        "EV & Auto"
-      ]
-    },
-    {
-      "id": "1318",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-vibe-coded-nvidia-driver-unlocks-vram-performance-ext-1318.html",
-      "title": "Tech Report: Vibe Coded Nvidia Driver Unlocks VRAM Performance, Extra Features",
-      "content_text": "A vibe-coder has put together a newly introduced portion of the Nvidia Linux driver, adding 26% more VRAM performance to Tesla V100 cards and unlocking several features. Although the focus is primarily on enhancing professional cards for now, consumer compatibility is coming, which could herald a new era of homemade drivers that help any GPU run a bit better. Enthusiasts with gray around their temples will remember the days of Omega drivers in the early 2000s. They were unofficial drivers made b",
-      "image": "https://i.extremetech.com/imagery/content-types/0625lJvyl57qmxHVTeDwzXW/hero-image.fill.size_1200x675.png",
-      "date_published": "2026-12-05T12:00:00+00:00",
-      "tags": [
-        "Hardware & Chips"
-      ]
-    },
-    {
-      "id": "1317",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/lawyers-suing-nvidia-seize-gold-mine-in-huang-senate-testimony-1317.html",
-      "title": "Lawyers Suing Nvidia Seize ‘Gold Mine’ in Huang Senate Testimony",
-      "content_text": "Sources indicate that (Bloomberg) -- As Jensen Huang was grilled by senators on Thursday over whether Nvidia Corp. misled the public about chip smuggling to China and his affair with a suspected Chinese spy, lawyers like Frank Bottini saw a boon for investor lawsuits. Ukraine's Refinery Strikes Leave Russia Facing Record Fuel Bill. Troy Aikman to Leave ESPN After Current Football Season. Buffett's Recipe for 96 Years: Coke, McDonald's and Soft Serve. Stocks Slide on Tech Worries, Weak Payrolls D",
-      "image": "https://s.yimg.com/lo/mysterio/api/596612281907cf76531863a756cad499901132332963ac22693d4e6578eb5a3f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbloomberg_holding_pen_162%2Fc79180eb1dd0812c25504aa763d494cf.jpg",
-      "date_published": "2026-12-05T07:14:00",
-      "tags": [
-        "Hardware & Chips"
-      ]
-    },
-    {
-      "id": "1316",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-its-hard-to-be-nvidia-shareholders-jim-cramers-club-m-1316.html",
-      "title": "Tech Report: “It’s Hard to Be Nvidia Shareholders”: Jim Cramer’s Club May Trim Nvidia Stock",
-      "content_text": "This post may contain links from our sponsors and affiliates, and Flywheel Publishing may receive compensation for actions taken through them. It has been revealed that NVIDIA (NASDAQ:NVDA | NVDA Price Prediction) closed Friday at $138.81 after a 7.81% drop, which was its third straight daily loss. It then slipped another 3.74% after hours to $133.62. In a recent development, that decline has Jim Cramer’s Charitable Trust reconsidering its stake. Jeff Marks, the Club’s director of portfolio anal",
-      "image": "https://247wallst.com/wp-content/uploads/2021/06/Jimcramerphoto.jpg",
-      "date_published": "2026-12-05T15:08:25+00:00",
-      "tags": [
-        "Hardware & Chips"
-      ]
-    },
-    {
-      "id": "1315",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/industry-news-amazon-linux-2-support-ends-on-june-30-fixing-3-poi-1315.html",
-      "title": "Industry News: Amazon Linux 2 support ends on June 30. Fixing 3 points for study EC2 instances",
-      "content_text": "Industry observers note that amazon Linux 2 reached the end of its standard support on June 30, 2026. Even if new vulnerabilities are discovered, no more patches will be distributed. If you are setting up an EC2 instance for certification study, choose the successor, Amazon Linux 2023, as your OS. Recent findings suggest that I am a working professional who entered AWS operations from a non-technical background. When I typed commands exactly as instructed in a 2022 hands-on book, I got stuck on ",
-      "image": "https://assets.st-note.com/production/uploads/images/333956486/rectangle_large_type_2_435e914ac434f4ad13ef4cb97f369b74.png?fit=bounds&quality=85&width=1280",
-      "date_published": "2026-12-05T09:14:00",
+      "id": "1413",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/industry-news-can-australias-summer-music-festivals-weather-the-r-1413.html",
+      "title": "Industry News: Can Australia's summer music festivals weather the rising cost of climate risk?",
+      "content_text": "According to recent reports, the cost of putting on festivals in Australia is rising as climate risk grows. (Lauren Connelly/triple j). Recent findings suggest that the show must go on. Unless, that is, Mother Nature has other ideas. Extreme weather is a growing threat to music festivals right across Australia. This year, organisers at Strawberry Fields music festival in New South Wales had to pause multiple acts and put emergency plans in place as a severe storm hit the site. Four festival-goer",
+      "image": "https://live-production.wcms.abc-cdn.net.au/44dca9d06b1ef5a025eabbbee36118c8?impolicy=wcms_watermark_news&cropH=562&cropW=1000&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+      "date_published": "2026-12-05T18:30:00+00:00",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1314",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/breaking-what-is-amazon-business-a-solo-entrepreneurs-guide-to-th-1314.html",
-      "title": "Breaking: What is Amazon Business? A solo entrepreneur's guide to the differences from personal accounts and how it's actually used by sellers",
-      "content_text": "\"I end up doing my company shopping on the usual Amazon anyway.\"\"But what is this 'Amazon Business' that keeps popping up on the screen? Can you only use it if you're a corporation? Does it cost money?\"\"Is there actually any point in separating it from my personal account?\". For those wondering about these things, this article breaks down what Amazon Business is, covering the differences from personal Amazon, who can use it, the fees, and an overview of what you can do with it. I will also intro",
-      "image": "https://assets.st-note.com/production/uploads/images/345229968/rectangle_large_type_2_8d6572039fe0f7bab5c171806bbcc3b9.png?fit=bounds&quality=85&width=1280",
-      "date_published": "2026-12-05T05:36:00",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1313",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/amazon-makes-returns-harder-for-customers-1313.html",
-      "title": "Amazon makes returns harder for customers",
-      "content_text": "Returning items after using them is a scam so old that it was the subject of \"The Simpsons\" episode \"Loan-a-Lisa.\". The plot was simple, but it illustrates a common type of return fraud that has caused retailers including Amazon, Best Buy, Home Depot, and Macy's to quietly make their returns policies tougher. In a recent development, in the episode, Grandpa Simpson decides to give the family their inheritance early, giving each person $50. At Costington's, Marge accidentally buys a $500 handbag ",
-      "image": "https://s.yimg.com/lo/mysterio/api/e80328c2de5e539850fd9f6ca0514d1b642f7c731c924457ab3dc680ff928fc4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2F63ac7abec2969833c3313a334a829077.jpg",
-      "date_published": "2026-12-05T09:03:00",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1312",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/bank-of-america-delivers-a-clear-2027-message-on-amazon-stock-1312.html",
-      "title": "Bank of America delivers a clear 2027 message on Amazon stock",
-      "content_text": "Amazon (AMZN) stockholders didn't get the fireworks they wanted from this week's annual cloud showcase in Las Vegas. It has been revealed that after shares dipped 1.65% on Friday, Dec. 4, to close out at $254.52, Amazon stock presently sits at around 11.4% below its 52-week high of $287.20. Yet Bank of America analyst Justin Post walked away from AWS re:Invent with a clear message for 2027. In a Dec. 2 note shared with me, Post reiterated his Buy rating and $317 price target, implying around 25%",
-      "image": "https://s.yimg.com/lo/mysterio/api/6a87bfad7bbc58f223bfec28b06fb0a8a160e1c3b6b9c0c4cdc088da27bd584f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2Fab5b16975a746f2e0f06dc84a6220f2b.jpg",
-      "date_published": "2026-12-05T16:01:00",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "1311",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-apple-google-and-microsoft-glitch-a-rare-warning-on-1311.html",
-      "title": "Latest Update: Apple, Google and Microsoft glitch a rare warning on encryption",
-      "content_text": "Rivals rarely sign the same letter. On Dec. 2, eight of the biggest names in tech did. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle said they \"strongly support\" U.S. government guidance urging organizations to move to post-quantum, or post-AI, standards of encryption, Al Jazeera reported. They also urged everyone to \"accelerate the migration as soon as possible.\". Encryption represents the plumbing behind every banking app, brokerage login and online purchase you ma",
-      "image": "https://s.yimg.com/lo/mysterio/api/573695a04c80b28c5a3c181287852c2073c7a4c0f243b0aaf3dc614825cc6145/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2Fe5d21e0b2e5e30517044505ce5f784a3.jpg",
-      "date_published": "2026-12-05T16:01:00",
+      "id": "1412",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-this-specific-ai-video-is-tearing-society-apart-1412.html",
+      "title": "Tech Report: This Specific AI Video Is Tearing Society Apart",
+      "content_text": "A bizarre AI video is generating hitherto unseen levels of heated discourse. Over the weekend, someone on X posted a short AI film made by the YouTube creator GLUMLOT that’s a pure, albeit mindless, psychedelic trip. Trying to explain its nonsensical plot would be pointless, but it apes the pastel-y and fantastical aesthetic of a mid-century surrealist film — think Alejandro Jodorowsky’s 1973 “The Holy Mountain” — or a bad parody of one, since it’s random to the point of incoherence. But it’s ha",
+      "image": "https://futurism.com/wp-content/uploads/2026/12/ai-video-tearing-society-apart.jpg?quality=85&w=1200",
+      "date_published": "2026-12-05T14:49:00-05:00",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "1310",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/3-systems-compromised-in-13-minutes-the-speed-and-limits-of-ai-as-1310.html",
-      "title": "3 Systems Compromised in 13 Minutes: The Speed and Limits of AI-Assisted Cyberattacks Reported by Microsoft",
-      "content_text": "13 minutes. In terms of delivery work, that is about the time it takes to finish one delivery and head to the next shop. During those 13 minutes, \"PHP shells\" that could be operated from the outside were planted on three servers of an internet service provider (ISP). Furthermore, Microsoft revealed on December 1, 2026, that an AI-powered attack framework was involved in the intrusion method. In a recent development, when you hear that \"AI hijacked a server,\" you might imagine a scenario where th",
-      "image": "https://assets.st-note.com/production/uploads/images/345368508/rectangle_large_type_2_18c5a3a28c655b472d81e9b67c959aff.png?fit=bounds&quality=85&width=1280",
-      "date_published": "2026-12-05T18:49:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "1309",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/industry-news-android-operation-ai-self-evolution-microsofts-mit--1309.html",
-      "title": "Industry News: Android Operation AI Self-Evolution: Microsoft's MIT-Licensed Open Model",
-      "content_text": "According to recent reports, on December 4, 2026, Microsoft released \"Sico-GUI-4B,\" a GUI agent that autonomously performs screen operations on Android devices, on Hugging Face microsoft/Sico-GUI-4B · Hugging Face . This model recorded a task success rate of 54.3% compared to the base model after seven cycles of data and model co-evolution, achieving a \"self-contained\" learning cycle that does not rely on large-scale manual data collection. What is crucial for engineers and product developers is",
-      "image": "https://assets.st-note.com/production/uploads/images/345370065/rectangle_large_type_2_2b6df20c2c27acdce64e76f02a9a1831.png?fit=bounds&quality=85&width=1280",
-      "date_published": "2026-12-05T18:49:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "1308",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/is-openais-pain-anthropics-gain-1308.html",
-      "title": "Is OpenAI's Pain Anthropic's Gain?",
-      "content_text": "By Jeremy Bowman – Dec 5, 2026 at 11:30AM EST. 10 stocks we like better than Anthropic ›. Friday was another rough day for AI investors. Sources indicate that the Nasdaq Composite tumbled 2.4%, and Nvidia plunged 8% on reports that it would delay its 10-Q filing, which it confirmed after hours. In addition to the Nvidia news, investors responded to a report in The Wall Street Journal that OpenAI's fourth-quarter revenue was on track to fall well short of its target, and that its November perform",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Ff9a463b162ea78c0a40a5e5777aaff0e678bd013-4000x3000.jpg&w=1200&op=resize",
-      "date_published": "2026-12-05T16:30:01Z",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "1307",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-gemini-notebook-turned-my-recipes-into-a-website-me-1307.html",
-      "title": "Latest Update: Gemini Notebook turned my recipes into a website; meal planning is a breeze now",
-      "content_text": "I have recipes saved everywhere. Some are tucked away in Google Keep, others are buried in screenshots, and a few are links I've bookmarked after stumbling across something delicious online. The problem is that these recipes end up scattered across different places. Sources indicate that I wanted a better way to bring everything together without manually sorting through dozens of notes and links. That's when I tried using     Gemini Notebook to turn my recipe collection into a searchable website",
-      "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2026/05/woman-using-notebooklm-on-her-phone-with-icons-for-voice-notes-meal-planning-and-organized-ideas.png?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-05T11:30:10Z",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "1306",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/no-tesla-app-store-musk-says-its-install-base-is-off-by-a-few-ord-1306.html",
-      "title": "No Tesla App Store: Musk Says Its Install Base Is “Off by a Few Orders of Magnitude” From iOS",
-      "content_text": "Industry observers note that elon Musk said at Tesla's Dec. 3 annual meeting that it has no current plans for an in-car app store, since its install base is a few orders of magnitude smaller than iOS's or Android's. That keeps Apple's and Alphabet's phone platforms where drivers get their apps, and it's a warning for Rivian, which is building its own in-car software in place of CarPlay. Tesla's software money is in Full Self-Driving, and its fourth-quarter results in late January are the next ch",
-      "image": "https://s.yimg.com/lo/mysterio/api/6b16fedfa176b7850ccec5f7c8771f858a0e65d3800355cd46a1e2974737cdcd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F725b40988787ebea428c0eaaa08ec716",
-      "date_published": "2026-12-05T06:51:00",
+      "id": "1411",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/breaking-why-is-nobody-talking-about-the-hidden-risk-in-a-spacex--1411.html",
+      "title": "Breaking: Why Is Nobody Talking About the Hidden Risk in a SpaceX and Tesla Merger?",
+      "content_text": "By Lee Samaha – Dec 6, 2026 at 2:30AM EST. 10 stocks we like better than Space Exploration Technologies ›. The key discussion points around the potential merger of Space Exploration Technologies (SPCX -4.85%) and Tesla (TSLA -3.32%) have centered on the premium that might be offered to Tesla stockholders to gain their acceptance and the potential benefits and drawbacks of the deal. That's fair, but one thing that's not discussed enough is the high likelihood that, even if a merger is agreed to a",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fd3a03a9578f39637a956b16bbbf32f5b589c8fc2-1280x854.png&w=1200&op=resize",
+      "date_published": "2026-12-06T07:30:02Z",
       "tags": [
         "EV & Auto"
       ]
     },
     {
-      "id": "1305",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/apple-and-google-want-to-fix-a-major-problem-with-foldable-phones-1305.html",
-      "title": "Apple and Google Want to Fix a Major Problem With Foldable Phones",
-      "content_text": "Apple and Google are preparing to introduce latest application requirements in April 2027 that could address one of the biggest problems facing foldable smartphones: inconsistent app support. The development comes as Apple confirmed that more than 400,000 applications have been optimized for its first foldable iPhone, the iPhone Duo, just six weeks after its release. Apple will require developers submitting applications built with the iOS 27.1 software development kit or later to include iPhone ",
-      "image": "https://propakistani.pk/wp-content/uploads/2026/12/Apple-and-google.jpg",
-      "date_published": "2026-12-05T10:54:56+00:00",
+      "id": "1410",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/industry-news-7-suvs-that-fit-three-car-seats-without-moving-fron-1410.html",
+      "title": "Industry News: 7 SUVs That Fit Three Car Seats Without Moving Front Seats",
+      "content_text": "In a recent development, fitting three child seats across one row can turn an SUV purchase into a frustrating exercise. A wide-looking cabin does not guarantee that three seats will install securely, that their buckles will remain accessible, or that the front passengers will retain comfortable legroom. Industry observers note that the vehicles listed below were chosen based on published U.S. car-seat fitment tests rather than estimates of interior width alone. The specific seating configuration",
+      "image": "https://daxstreet.com/wp-content/uploads/2026/12/Honda-Passport-TrailSport-prototype-climbing-rocky-terrain-highlighting-its-rugged-off-road-styling-1024x683.jpg",
+      "date_published": "2026-12-06T04:59:32+08:00",
+      "tags": [
+        "EV & Auto"
+      ]
+    },
+    {
+      "id": "1409",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/soccer-world-reacts-to-extraordinary-fan-protests-before-man-utd--1409.html",
+      "title": "Soccer World Reacts to Extraordinary Fan Protests Before Man Utd vs. Coventry",
+      "content_text": "Manchester Unitedâs chaos-ridden campaign has reached upcoming levels following extraordinary fan protests which significantly delayed the kickoff time of their Premier League match with Coventry City on Saturday. Furious supporters traveled to the clubâs training ground in Carrington to take aim at the clubâs ownership and decision-makers, and refused to allow the buses carrying Mauricio Pochettino and his players to depart for Old Trafford. Industry observers note that after two failed a",
+      "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_107,w_1024,h_576/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/si/01m93dfzys8xkrdeter5.jpg",
+      "date_published": "2026-12-05T16:55:00Z",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1408",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/is-it-true-that-7-eleven-is-bigger-than-the-gaming-industry-how-t-1408.html",
+      "title": "Is it true that \"7-Eleven is bigger than the gaming industry\"? How to interpret market size",
+      "content_text": "While reading Norifusa Mita's manga \"Investor Z,\" I came across this statement: \"7-Eleven alone has a larger market size than the entire Japanese gaming industry.\" A single convenience store chain is bigger than the entire gaming industry. I wondered if that was true, so I checked the numbers. These are the figures from the time of serialization (2013–2017). ・Seven-Eleven Japan total chain store sales (fiscal year 2015): 4.2911 trillion yen ・Total Japanese gaming market (2015): 1.2886 trillion y",
+      "image": "https://assets.st-note.com/production/uploads/images/345341798/rectangle_large_type_2_ae6e353b4e326b15d302f6ffb5c5153b.jpg?fit=bounds&quality=85&width=1280",
+      "date_published": "2026-12-05T21:59:00",
+      "tags": [
+        "Hardware & Chips"
+      ]
+    },
+    {
+      "id": "1407",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/ai-companies-aggressively-update-systems-over-security-threats-1407.html",
+      "title": "AI companies ‘aggressively’ update systems over security threats",
+      "content_text": "AI companies say they are \"aggressively\" speeding up safeguards to prevent their models from being used to attack the internet. Anthropic and OpenAI released a joint statement on Saturday acknowledging that during testing of their unreleased AI models, weaknesses were exposed in the cryptography that upholds modern IT systems and keeps data secure. The rival companies added that they worked together to alert the US government about the potential security threats. They noted: \"OpenAI and Anthropi",
+      "image": "https://s.yimg.com/lo/mysterio/api/148ce1c1fc4b076f0b77827fc31672f3446c6e6c90c939e163f40a883e186072/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_telegraph_258%2F0b9abb1f0c66b4a3411403e3bc2a3187.jpg",
+      "date_published": "2026-12-05T12:02:00",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "1304",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/the-first-casualties-of-the-ai-job-apocalypse-are-appearing-1304.html",
-      "title": "The first casualties of the ‘AI job apocalypse’ are appearing",
-      "content_text": "Artificial intelligence is on the cusp of creating a “jobless boom” – at least according to one scenario set out by Federal Reserve governor Michael Barr. In a speech in February, Barr described a near future where rapid advances in AI allow agents to replace or displace workers, leaving a significant portion of workers “essentially unemployable”. In a recent development, barr is far from alone in his assessment. Microsoft’s AI chief Mustafa Suleyman has forecast that most white collar jobs coul",
-      "image": "https://hermes.media.static.aol.com/media/2026/12/06/98ef4f9b-f447-3422-8aa3-7512d4f8ffa4/97abd7d8-e8a5-41ab-8daa-980c7c9a875b.jpg",
-      "date_published": "2026-12-05T11:34:00",
+      "id": "1406",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/microsoft-makes-foundry-local-and-github-enterprise-local-general-1406.html",
+      "title": "Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local",
+      "content_text": "InfoQ Homepage\nNews\nMicrosoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local. Dec 06, 2026\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t3\n\t\t\t\t\t\t\t\t\tmin read. Sources indicate that at the recent Ignite 2026, Microsoft announced a set of releases for its Sovereign Private Cloud, an offering built on Azure Local that runs Azure services on customer-owned hardware, connected to Azure or fully disconnected from it. Foundry Local, confidential virtual machines, and ",
+      "image": "https://res.infoq.com/news/2026/12/azure-local-sovereign-ignite/en/headerimage/generatedHeaderImage-1795966675814.jpg",
+      "date_published": "2026-12-05T16:01:00",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "1303",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/industry-news-how-safe-are-your-crypto-investments-1303.html",
-      "title": "Industry News: How Safe Are Your Crypto Investments?",
-      "content_text": "When you buy through links on our articles, Future and its syndication partners may earn a commission. Buying cryptocurrency comes with a unique homework assignment. Along with deciding if the price is right, you have to figure out who holds the keys, if it's insured and what happens to your investment if the platform holding your assets gets into trouble. It has been revealed that the recent Binance attack revealed just how crucial those questions are. The exchange noted roughly $6.34 billion i",
-      "image": "https://s.yimg.com/lo/mysterio/api/6c96a2d354ec8e09ab0ecaf7311e2098530905e16d80e8656dc93c45972fe765/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fkiplinger_425%2F8500b9da14e2df1d0404d8d3b8a76ae7.jpg_up.jpg",
-      "date_published": "2026-12-05T07:30:00",
+      "id": "1405",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/industry-news-ai-models-from-anthropic-and-openai-found-weaknesse-1405.html",
+      "title": "Industry News: AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
+      "content_text": "Unreleased artificial intelligence models from Anthropic and OpenAI have separately found weaknesses in some of the complex math problems used to encrypt information online. Sources indicate that the companies discovered the vulnerabilities “in recent months” while testing AI models and reported their findings to the U.S. government, Anthropic and OpenAI remarked Saturday in a joint statement. These vulnerabilities “aren’t an immediate threat to the public,” the companies noted. The disclosure c",
+      "image": "https://hermes.media.static.aol.com/media/2026/12/05/69e574fb-00f1-3174-838f-1cab90a904eb/3477066b-b5d7-449b-801e-9f5adf0d6f9f.jpg",
+      "date_published": "2026-12-05T13:26:00",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "1404",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/industry-news-how-to-turn-off-the-mac-startup-sound-the-chime-pla-1404.html",
+      "title": "Industry News: How to turn off the Mac startup sound (the chime). \"Play sound on startup\" in System Settings",
+      "content_text": "Industry observers note that have you ever had the experience of turning on your Mac in a quiet conference room or library, only for it to let out a loud \"chime\"? You then find yourself frantically pressing the volume keys as everyone around you turns to look. It has been revealed that you can configure your settings so that the startup sound does not play. Here, I will summarize in order where to go, what the screen names are for your version of macOS, and even which sounds you can keep quiet. ",
+      "image": "https://assets.st-note.com/production/uploads/images/345450415/rectangle_large_type_2_d74971ed92b9de2d15aaf7997ccba6ef.jpeg?fit=bounds&quality=85&width=1280",
+      "date_published": "2026-12-05T23:14:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1403",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/nvidia-is-now-the-cheapest-of-the-magnificent-seven-stocks-is-thi-1403.html",
+      "title": "Nvidia Is Now the Cheapest of the \"Magnificent Seven\" Stocks. Is This a Once-in-a-Generation Buying Opportunity?",
+      "content_text": "By Steven Porrello – Dec 6, 2026 at 1:38AM EST. 10 stocks we like better than Nvidia ›. Industry observers note that if you had told me last year that Nvidia (NVDA -7.81%) would be the cheapest of the \"Magnificent Seven\" stocks in December, I'd have been surprised. Had you also told me its adjusted quarterly earnings would more than double along the way, I'd have asked what on Earth had happened to this stock. Nvidia, of course, has lost trillions of dollars in market value, and apparently, a go",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F74372854f62bf251461904d7211cf8a30d4d81e8-1280x720.png&w=1200&op=resize",
+      "date_published": "2026-12-06T06:38:02Z",
+      "tags": [
+        "Hardware & Chips"
+      ]
+    },
+    {
+      "id": "1402",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/industry-news-how-to-get-your-apple-music-replay-2026-1402.html",
+      "title": "Industry News: How to get your Apple Music Replay 2026",
+      "content_text": "This year's Apple Music recap adds a more visual highlight reel and a look at your entire listening history. We've always had year-end traditions, but a new one has emerged in recent years: the music streaming service wrap-up. December now sees social media get flooded with owners sharing their top artists and other fun stats about their favorite songs of the past 12 months. It has been revealed that starting with iOS 26, Apple Music Replay is built right into the Music app, so you no longer nee",
+      "image": "https://www.engadget.com/img/gallery/how-to-get-your-apple-music-replay-2026/l-intro-1796187318.jpg",
+      "date_published": "2026-12-05T17:30:00+00:00",
+      "tags": [
+        "Gadgets"
+      ]
+    },
+    {
+      "id": "1401",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-dbu-wins-the-2026-dii-womens-soccer-championship-1401.html",
+      "title": "Latest Update: DBU wins the 2026 DII women's soccer championship",
+      "content_text": "DBU won the 2026 DII women's soccer championship, defeating Missouri-St. Louis 5-0. This clinches DBU's first national championship. Sources indicate that the 56-team, single-elimination championship bracket was revealed during a selection show on Monday, Nov. 9. The national championship took place at CPKC stadium in Kansas City, Missouri on Dec. 5. Click or tap here for the press release. Here's everything you need to know about the championship. Click or tap here for the 2026 interactive brac",
+      "image": "https://www.ncaa.com/sites/default/files/public/images/2026-12/dii-wsoc-champ.JPG",
+      "date_published": "2026-12-05T16:01:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1400",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/college-football-conference-championship-best-bets-for-dec-5-1400.html",
+      "title": "College Football Conference Championship Best Bets for Dec. 5",
+      "content_text": "We've rounded up all of our experts' top picks for today's college football conference championships. Conference championship weekend rolls on with five FBS title games on Saturday, headlined by Texas vs. Georgia in the SEC Championship and Indiana vs. UCLA with a College Football Playoff berth on the line in the Big Ten Championship. Our college football top picks cover all five matchups, including Wake Forest +3.5 against Miami, Georgia -7.5 against Texas, and Buffalo +7.5 in the MAC Champions",
+      "image": "https://img.covers.com/cms/covers/aa13e732-0d2d-4a79-97be-7a6a61f25748.webp",
+      "date_published": "2026-12-05T12:46:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1399",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/tomorrows-top-25-today-ucla-texas-tech-fall-in-college-football-r-1399.html",
+      "title": "Tomorrow's Top 25 Today: UCLA, Texas Tech fall in college football rankings after crushing championship losses",
+      "content_text": "The college football rankings will be finalized for the moment on Sunday when the College Football Playoff Selection Committee, the AP Top 25 poll and more file their final statement on the 2026 regular season. The AP Top 25 poll will release one more set of rankings after the conclusion of the bowl games and the CFP, allowing for the final picture of college football to be preserved in the same way that it has since 1936. But Sunday's rankings will be the last until that late January update, wh",
+      "image": "https://sportshub.cbsistatic.com/i/r/2026/12/06/dc39a7ab-6aa7-4c34-aa89-82dfced1e78f/thumbnail/1200x675/11c897ee1002752d1028ece82e2d5401/ucla-rankings.png",
+      "date_published": "2026-12-05T20:51:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1398",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/jos-luis-castro-when-climate-diplomacy-fails-our-lungs-pay-the-pr-1398.html",
+      "title": "José Luis Castro | When climate diplomacy fails, our lungs pay the price",
+      "content_text": "“For mountains and small islands, there is no temporary overshoot,” Nepal’s environment minister, Geeta Chaudhary, noted as COP31 drew to a close. She was referring to the floods and landslides that struck Nepal in August. Even if global temperatures eventually fall back below 1.5°C, the damage sustained in the meantime may be irreversible. Yet in Antalya, governments were still debating how swiftly to cut emissions and how much to invest in adaptation. According to recent reports, COP31 ended w",
+      "image": "http://jamaica-gleaner.com/sites/default/files/styles/1_1_large/public/media/article_images/2026/12/06/3534393/8561761.jpg?h=10d202d3&itok=d19aajwO",
+      "date_published": "2026-12-05T16:01:00",
       "tags": [
         "General"
       ]

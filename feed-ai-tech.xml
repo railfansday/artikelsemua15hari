@@ -4,97 +4,105 @@
     <title>Portal Berita - AI & Tech</title>
     <link>https://railfansday.github.io/artikelsemua15hari/</link>
     <description>Curated news feed for AI & Tech.</description>
-    <lastBuildDate>Sun, 06 Dec 2026 03:27:24 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 09:15:51 -0000</lastBuildDate>
     
             <item>
-                <title>Retail investors dump stocks as AI buying surges</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/retail-investors-dump-stocks-as-ai-buying-surges-1332.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/retail-investors-dump-stocks-as-ai-buying-surges-1332.html</guid>
-                <description>Individual investors are dumping stocks at the fastest pace in nearly a decade, even as they pour billions of dollars into artificial intelligence favorites Nvidia and Anthropic, upcoming data show. Excluding those two companies, retail investors sold a net $1.53 billion in indiv...</description>
+                <title>OpenAI and Anthropic confirm AI found flaws in internet encryption</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/openai-and-anthropic-confirm-ai-found-flaws-in-internet-encryptio-1425.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/openai-and-anthropic-confirm-ai-found-flaws-in-internet-encryptio-1425.html</guid>
+                <description>Sources indicate that openAI and Anthropic confirmed on December 5 that researchers at both companies, while testing unreleased models, separately found weaknesses in some of the cryptography that protects the internet. According to their joint statement, the weaknesses "are in t...</description>
             </item>
             <item>
-                <title>Latest Update: Anthropic and OpenAI speed up looks for latest security to 2027 ‘from several years out’ while restricting access to cryptographic research</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-anthropic-and-openai-speed-up-looks-for-latest-secu-1331.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-anthropic-and-openai-speed-up-looks-for-latest-secu-1331.html</guid>
-                <description>It has been revealed that the top U.S. AI companies said in a rare joint statement on Saturday that they are "aggressively" moving up aims to enhance security after discovering weaknesses in the cryptography used across the internet. Anthropic and OpenAI, working separately, ran ...</description>
+                <title>Latest Update: OpenAI and Anthropic accelerate security upgrades after discovering encryption weaknesses</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-openai-and-anthropic-accelerate-security-upgrades-a-1424.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-openai-and-anthropic-accelerate-security-upgrades-a-1424.html</guid>
+                <description>Artificial intelligence companies OpenAI and Anthropic have announced looks to accelerate security measures after discovering weaknesses in encryption technology used to protect sensitive information online. In a joint statement on Saturday, the companies said they were strengthe...</description>
             </item>
             <item>
-                <title>Microsoft (MSFT) Deepens AI Tie With Multiyear Azure Commitment</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/microsoft-msft-deepens-ai-tie-with-multiyear-azure-commitment-1330.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/microsoft-msft-deepens-ai-tie-with-multiyear-azure-commitment-1330.html</guid>
+                <title>OCBC Blocks Meta's AI Agent From Banking Platform, But Muse Still Reaches Its Login Page</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/ocbc-blocks-metas-ai-agent-from-banking-platform-but-muse-still-r-1421.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/ocbc-blocks-metas-ai-agent-from-banking-platform-but-muse-still-r-1421.html</guid>
+                <description>OCBC Bank has blocked third-party AI agents, including Meta's Muse, from accessing its banking platform, joining JPMorgan Chase, Morgan Stanley, and other global lenders in restricting autonomous artificial intelligence tools. However, it was found that Meta's AI agent eventually...</description>
+            </item>
+            <item>
+                <title>Latest Update: Meta Wants to Take On iPhones Using Apple’s Own Talent</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-meta-wants-to-take-on-iphones-using-apples-own-tale-1420.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-meta-wants-to-take-on-iphones-using-apples-own-tale-1420.html</guid>
+                <description>Meta is exploring the possibility of developing an AI-powered smartphone-like device, more than a decade after its unsuccessful attempt to enter the smartphone market. This time, the manufacturer has a different strategy, built around artificial intelligence and backed by former ...</description>
+            </item>
+            <item>
+                <title>Meta AI error could have caused blockage of Fadhlina's social media accounts - Teo</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/meta-ai-error-could-have-caused-blockage-of-fadhlinas-social-medi-1419.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/meta-ai-error-could-have-caused-blockage-of-fadhlinas-social-medi-1419.html</guid>
+                <description>Education Minister Fadhlina Sidekâs Instagram and Threads accounts are believed to have been restricted due to a technical error on Metaâs part, remarked Deputy Communications Minister Teo Nie Ching. She stated the move could have resulted from an error in the artificial inte...</description>
+            </item>
+            <item>
+                <title>Tech Report: Microsoft (MSFT) Deepens AI Tie With Multiyear Azure Commitment</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-microsoft-msft-deepens-ai-tie-with-multiyear-azure-co-1418.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-microsoft-msft-deepens-ai-tie-with-multiyear-azure-co-1418.html</guid>
                 <description>Microsoft (NasdaqGS:MSFT) and Snowflake announced a deepened AI partnership that includes a multi billion dollar commitment to Azure infrastructure. The multi year agreement expands interoperability between Snowflake data and Microsoft's Copilot and Foundry AI tools. Both compani...</description>
             </item>
             <item>
-                <title>Latest Update: Salesforce and OpenAI bring enterprise CRM into ChatGPT</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-salesforce-and-openai-bring-enterprise-crm-into-cha-1327.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-salesforce-and-openai-bring-enterprise-crm-into-cha-1327.html</guid>
-                <description>The development also raises a broader question for the enterprise software industry: as conversational AI becomes the interface through which employees access business applications, how will traditional software platforms evolve to retain their relevance? The enhanced Salesforce ...</description>
+                <title>[Pillowfort How-to] 5 steps to create games with Google's free AI. Use cases for work</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/pillowfort-how-to-5-steps-to-create-games-with-googles-free-ai-us-1417.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/pillowfort-how-to-5-steps-to-create-games-with-googles-free-ai-us-1417.html</guid>
+                <description>According to recent reports, hello. Today, I will summarize how to use "Pillowfort", a tool for creating games with AI that Google released on December 3rd (US time). Sources indicate that you can create games that run in your browser simply by describing the game you want to mak...</description>
             </item>
             <item>
-                <title>OpenAI and Anthropic say their discovery prompted US encryption warning</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/openai-and-anthropic-say-their-discovery-prompted-us-encryption-w-1326.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/openai-and-anthropic-say-their-discovery-prompted-us-encryption-w-1326.html</guid>
-                <description>OpenAI and Anthropic have stated they were responsible for discoveries that prompted US National Security Agency (NSA) to issue a warning about encryption. The two firms said in a joint statement that they separately identified weaknesses in some of the systems that protect sensi...</description>
+                <title>Breaking: 2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/breaking-2-artificial-intelligence-ai-chip-stocks-that-could-help-1416.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/breaking-2-artificial-intelligence-ai-chip-stocks-that-could-help-1416.html</guid>
+                <description>By Patrick Sanders – Dec 6, 2026 at 3:30AM EST. 10 stocks we like better than Broadcom ›. As bullish as I am on Nvidia's (NVDA -7.81%) long-term prospects, it would be folly to believe that anyone should rely exclusively on the world's leading semiconductor firm to build wealth f...</description>
             </item>
             <item>
-                <title>[12/6] Today's 4 AI/LLM News Items: Anthropic and OpenAI Glitch Joint Statement on 'Cryptographic Weaknesses,' Accelerate Transition to Post-Quantum Cryptography</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/126-todays-4-aillm-news-items-anthropic-and-openai-glitch-joint-s-1325.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/126-todays-4-aillm-news-items-anthropic-and-openai-glitch-joint-s-1325.html</guid>
-                <description>Recent findings suggest that 1. Anthropic and OpenAI problem joint statement that unreleased models discovered weaknesses in existing cryptographyOn December 5, both companies announced that during testing of unreleased models, they each independently discovered mathematical weak...</description>
+                <title>OpenAI ordered to disclose Tumbler Ridge shooter's ChatGPT records in California lawsuits</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/openai-ordered-to-disclose-tumbler-ridge-shooters-chatgpt-records-1414.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/openai-ordered-to-disclose-tumbler-ridge-shooters-chatgpt-records-1414.html</guid>
+                <description>A US federal judge has rejected OpenAI's attempt to keep ChatGPT conversations linked to the deadly Tumbler Ridge school shooting confidential, ordering the release of records with most redactions removed. The ruling comes ten months after the February shooting in British Columbi...</description>
             </item>
             <item>
-                <title>The Blind Spot in Cryptographic Mathematics Identified by Frontier AI: The Anthropic-OpenAI Joint Statement and the Reality of PQC Migration</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/the-blind-spot-in-cryptographic-mathematics-identified-by-frontie-1324.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/the-blind-spot-in-cryptographic-mathematics-identified-by-frontie-1324.html</guid>
-                <description>Anthropic and OpenAI independently discovered mathematical weaknesses in traditional cryptography that underpins internet infrastructure during safety evaluations of unreleased models, and they issued a joint statement in coordination with the U.S. government. The discovered weak...</description>
+                <title>Tech Report: This Specific AI Video Is Tearing Society Apart</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-this-specific-ai-video-is-tearing-society-apart-1412.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-this-specific-ai-video-is-tearing-society-apart-1412.html</guid>
+                <description>A bizarre AI video is generating hitherto unseen levels of heated discourse. Over the weekend, someone on X posted a short AI film made by the YouTube creator GLUMLOT that’s a pure, albeit mindless, psychedelic trip. Trying to explain its nonsensical plot would be pointless, but ...</description>
             </item>
             <item>
-                <title>Anthropic, OpenAI vow to speed up encryption shift on cyber risk</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/anthropic-openai-vow-to-speed-up-encryption-shift-on-cyber-risk-1323.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/anthropic-openai-vow-to-speed-up-encryption-shift-on-cyber-risk-1323.html</guid>
-                <description>Anthropic PBC and OpenAI said Saturday they will accelerate their systems’ migration to post-quantum cryptography standards by the end of the first half of 2027 in response to newly discovered vulnerabilities in current internet security standards. The companies, in a joint state...</description>
+                <title>AI companies ‘aggressively’ update systems over security threats</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/ai-companies-aggressively-update-systems-over-security-threats-1407.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/ai-companies-aggressively-update-systems-over-security-threats-1407.html</guid>
+                <description>AI companies say they are "aggressively" speeding up safeguards to prevent their models from being used to attack the internet. Anthropic and OpenAI released a joint statement on Saturday acknowledging that during testing of their unreleased AI models, weaknesses were exposed in ...</description>
             </item>
             <item>
-                <title>Latest Update: Apple, Google and Microsoft glitch a rare warning on encryption</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-apple-google-and-microsoft-glitch-a-rare-warning-on-1311.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-apple-google-and-microsoft-glitch-a-rare-warning-on-1311.html</guid>
-                <description>Rivals rarely sign the same letter. On Dec. 2, eight of the biggest names in tech did. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle said they "strongly support" U.S. government guidance urging organizations to move to post-quantum, or post-AI, standa...</description>
+                <title>Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/microsoft-makes-foundry-local-and-github-enterprise-local-general-1406.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/microsoft-makes-foundry-local-and-github-enterprise-local-general-1406.html</guid>
+                <description>InfoQ Homepage
+News
+Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local. Dec 06, 2026
+								
+								
+								
+									
+									3
+									min read. Sources indicate that at the recent Ignite 2026, Microsoft announced a set of releases...</description>
             </item>
             <item>
-                <title>3 Systems Compromised in 13 Minutes: The Speed and Limits of AI-Assisted Cyberattacks Reported by Microsoft</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/3-systems-compromised-in-13-minutes-the-speed-and-limits-of-ai-as-1310.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/3-systems-compromised-in-13-minutes-the-speed-and-limits-of-ai-as-1310.html</guid>
-                <description>13 minutes. In terms of delivery work, that is about the time it takes to finish one delivery and head to the next shop. During those 13 minutes, "PHP shells" that could be operated from the outside were planted on three servers of an internet service provider (ISP). Furthermore,...</description>
+                <title>Industry News: AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/industry-news-ai-models-from-anthropic-and-openai-found-weaknesse-1405.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/industry-news-ai-models-from-anthropic-and-openai-found-weaknesse-1405.html</guid>
+                <description>Unreleased artificial intelligence models from Anthropic and OpenAI have separately found weaknesses in some of the complex math problems used to encrypt information online. Sources indicate that the companies discovered the vulnerabilities “in recent months” while testing AI mod...</description>
             </item>
             <item>
-                <title>Industry News: Android Operation AI Self-Evolution: Microsoft's MIT-Licensed Open Model</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/industry-news-android-operation-ai-self-evolution-microsofts-mit--1309.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/industry-news-android-operation-ai-self-evolution-microsofts-mit--1309.html</guid>
-                <description>According to recent reports, on December 4, 2026, Microsoft released "Sico-GUI-4B," a GUI agent that autonomously performs screen operations on Android devices, on Hugging Face microsoft/Sico-GUI-4B · Hugging Face . This model recorded a task success rate of 54.3% compared to the...</description>
+                <title>Latest Update: Siri, Buy Me an iPhone: What Apple’s Bet on AI Commerce Means for AAPL Stock</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-siri-buy-me-an-iphone-what-apples-bet-on-ai-commerc-1394.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-siri-buy-me-an-iphone-what-apples-bet-on-ai-commerc-1394.html</guid>
+                <description>According to recent reports, in January 2026, Adobe (ADBE) reported that traffic to retail sites from generative AI tools increased by 693.4% compared to the year prior. Further, for the current holiday season, Adobe expects AI traffic to U.S. retail sites to rise 130% on a year-...</description>
             </item>
             <item>
-                <title>Is OpenAI's Pain Anthropic's Gain?</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/is-openais-pain-anthropics-gain-1308.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/is-openais-pain-anthropics-gain-1308.html</guid>
-                <description>By Jeremy Bowman – Dec 5, 2026 at 11:30AM EST. 10 stocks we like better than Anthropic ›. Friday was another rough day for AI investors. Sources indicate that the Nasdaq Composite tumbled 2.4%, and Nvidia plunged 8% on reports that it would delay its 10-Q filing, which it confirm...</description>
-            </item>
-            <item>
-                <title>Latest Update: Gemini Notebook turned my recipes into a website; meal planning is a breeze now</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-gemini-notebook-turned-my-recipes-into-a-website-me-1307.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-gemini-notebook-turned-my-recipes-into-a-website-me-1307.html</guid>
-                <description>I have recipes saved everywhere. Some are tucked away in Google Keep, others are buried in screenshots, and a few are links I've bookmarked after stumbling across something delicious online. The problem is that these recipes end up scattered across different places. Sources indic...</description>
-            </item>
-            <item>
-                <title>Apple and Google Want to Fix a Major Problem With Foldable Phones</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/apple-and-google-want-to-fix-a-major-problem-with-foldable-phones-1305.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/apple-and-google-want-to-fix-a-major-problem-with-foldable-phones-1305.html</guid>
-                <description>Apple and Google are preparing to introduce latest application requirements in April 2027 that could address one of the biggest problems facing foldable smartphones: inconsistent app support. The development comes as Apple confirmed that more than 400,000 applications have been o...</description>
-            </item>
-            <item>
-                <title>The first casualties of the ‘AI job apocalypse’ are appearing</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/the-first-casualties-of-the-ai-job-apocalypse-are-appearing-1304.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/the-first-casualties-of-the-ai-job-apocalypse-are-appearing-1304.html</guid>
-                <description>Artificial intelligence is on the cusp of creating a “jobless boom” – at least according to one scenario set out by Federal Reserve governor Michael Barr. In a speech in February, Barr described a near future where rapid advances in AI allow agents to replace or displace workers,...</description>
+                <title>Bitcoin Briefly Falls Below $41,000, Down About 50% in a Month on AI Encryption Fears</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/bitcoin-briefly-falls-below-41000-down-about-50-in-a-month-on-ai--1392.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/bitcoin-briefly-falls-below-41000-down-about-50-in-a-month-on-ai--1392.html</guid>
+                <description>Bitcoin (CRYPTO: $BTC) fell as low as $40,906.74 early Saturday, before recovering to trade back above $42,000. The low was the weakest level since January 2024 and marked a drop of about 50% from a month ago. The weekend selling extends one of the sharpest declines in Bitcoin's ...</description>
             </item>
 </channel>
 </rss>
