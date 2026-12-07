@@ -10,6 +10,11 @@
 - [JSON Feed](https://railfansday.github.io/artikelsemua15hari/feed.json): JSON Feed 1.1 endpoint
 
 ## Latest Articles
+- [Latest Update: Crypto market rebounds as OpenAI and Anthropic ease quantum security fears](https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-crypto-market-rebounds-as-openai-and-anthropic-ease-1582.html) (2026-12-06)
+- [Meta removes 750,000 more under-16s accounts in Australia, amid ongoing eSafety investigation](https://railfansday.github.io/artikelsemua15hari/artikel/meta-removes-750000-more-under-16s-accounts-in-australia-amid-ong-1581.html) (2026-12-06)
+- [Breaking: Santander Looks to Expand US Retail Banking Footprint](https://railfansday.github.io/artikelsemua15hari/artikel/breaking-santander-looks-to-expand-us-retail-banking-footprint-1580.html) (2026-12-06)
+- [OCBC blocks AI agents like Muse from transacting on users' behalf; other banks discourage use](https://railfansday.github.io/artikelsemua15hari/artikel/ocbc-blocks-ai-agents-like-muse-from-transacting-on-users-behalf--1579.html) (2026-12-07)
+- [Bank of America’s New Patent Names the XRP Ledger: Could It Create Demand for XRP?](https://railfansday.github.io/artikelsemua15hari/artikel/bank-of-americas-new-patent-names-the-xrp-ledger-could-it-create--1578.html) (2026-12-06)
 - [Latest Update: Amazon Linux 2 support ends on June 30. Fixing 3 points for study EC2 instances](https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-amazon-linux-2-support-ends-on-june-30-fixing-3-poi-1577.html) (2026-12-05)
 - [Framework Laptop 12 Linux: Which Distro To Install And How To Set It Up](https://railfansday.github.io/artikelsemua15hari/artikel/framework-laptop-12-linux-which-distro-to-install-and-how-to-set--1576.html) (2026-12-06)
 - [Ford Is Coming For Tesla FSD. So Is Everyone Else](https://railfansday.github.io/artikelsemua15hari/artikel/ford-is-coming-for-tesla-fsd-so-is-everyone-else-1575.html) (2026-12-06)
@@ -205,8 +210,3 @@
 - [AI-Generated Film 'Gods Don't Give Gifts' Sparks Debate in Hollywood After Theatrical Release](https://railfansday.github.io/artikelsemua15hari/artikel/ai-generated-film-gods-dont-give-gifts-sparks-debate-in-hollywood-1385.html) (2026-12-05)
 - [Elon Musk and Jensen Huang Agree on AI's Biggest Bottleneck. 2 Industrial Stocks That Sell the Fix.](https://railfansday.github.io/artikelsemua15hari/artikel/elon-musk-and-jensen-huang-agree-on-ais-biggest-bottleneck-2-indu-1384.html) (2026-12-06)
 - [British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead](https://railfansday.github.io/artikelsemua15hari/artikel/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disru-1383.html) (2026-12-05)
-- [Industry News: AI Could Develop Dangerous Weapons And Disrupt Global Security, Warns Britain's MI6 Chief](https://railfansday.github.io/artikelsemua15hari/artikel/industry-news-ai-could-develop-dangerous-weapons-and-disrupt-glob-1382.html) (2026-12-06)
-- [Robert Kiyosaki Dumps All Crypto, Ending Years of Bitcoin Bullishness](https://railfansday.github.io/artikelsemua15hari/artikel/robert-kiyosaki-dumps-all-crypto-ending-years-of-bitcoin-bullishn-1381.html) (2026-12-05)
-- [AI Price Prediction: Grok Predicts What Cardano and Stellar Could Be Worth by 2028](https://railfansday.github.io/artikelsemua15hari/artikel/ai-price-prediction-grok-predicts-what-cardano-and-stellar-could--1380.html) (2026-12-05)
-- [Industry News: The best online banks of December 2026](https://railfansday.github.io/artikelsemua15hari/artikel/industry-news-the-best-online-banks-of-december-2026-1379.html) (2026-11-13)
-- [Go vs Python for Backend Development: Which Should You Learn in 2027?](https://railfansday.github.io/artikelsemua15hari/artikel/go-vs-python-for-backend-development-which-should-you-learn-in-20-1378.html) (2026-12-05)
