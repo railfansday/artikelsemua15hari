@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Things You're Too Embarrassed to Ask: &quot;What is UNIX?&quot; - Clearing Up the Differences with Linux Once and for All</title>
+    <meta name="description" content="You often see the terms &quot;UNIX-like OS&quot; or &quot;UNIX-based OS.&quot; However, surprisingly few people can answer immediately if asked, &quot;So, what is UNIX?&quot;. Industry ">
+    <meta name="keywords" content="things, embarrassed, unix, clearing, differences, linux">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua15hari/artikel/things-youre-too-embarrassed-to-ask-what-is-unix-clearing-up-the--2965.html">
+    <meta property="og:title" content="Things You're Too Embarrassed to Ask: &quot;What is UNIX?&quot; - Clearing Up the Differences with Linux Once and for All">
+    <meta property="og:description" content="You often see the terms &quot;UNIX-like OS&quot; or &quot;UNIX-based OS.&quot; However, surprisingly few people can answer immediately if asked, &quot;So, what is UNIX?&quot;. Industry ">
+    <meta property="og:image" content="https://assets.st-note.com/production/uploads/images/346702821/rectangle_large_type_2_571fadaa0495829e1e84c1529d7c8629.png?fit=bounds&quality=85&width=1280">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua15hari/artikel/things-youre-too-embarrassed-to-ask-what-is-unix-clearing-up-the--2965.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Things You're Too Embarrassed to Ask: \"What is UNIX?\" - Clearing Up the Differences with Linux Once and for Al", "image": ["https://assets.st-note.com/production/uploads/images/346702821/rectangle_large_type_2_571fadaa0495829e1e84c1529d7c8629.png?fit=bounds&quality=85&width=1280"], "datePublished": "2026-12-08T04:54:00", "dateModified": "2026-12-09T02:36:01.331626", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua15hari/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua15hari/artikel/things-youre-too-embarrassed-to-ask-what-is-unix-clearing-up-the--2965.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua15hari/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://railfansday.github.io/artikelsemua15hari/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Things You're Too Embarrassed to Ask: \"What is UNIX?\" - Clearing Up the Differences with Linux Once and for Al", "item": "https://railfansday.github.io/artikelsemua15hari/artikel/things-youre-too-embarrassed-to-ask-what-is-unix-clearing-up-the--2965.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Things You're Too Embarrassed to Ask: \"What is UNIX?\" - Clearing Up the Differen?", "acceptedAnswer": {"@type": "Answer", "text": "You often see the terms \"UNIX-like OS\" or \"UNIX-based OS.\" However, surprisingly few people can answer immediately if asked, \"So, what is UNIX?\"."}}, {"@type": "Question", "name": "What are the key details about Things You're Too Embarrassed to Ask: \"What is UNIX?\" - Clearing Up the Differen?", "acceptedAnswer": {"@type": "Answer", "text": "Industry observers note that are Linux and UNIX the same thing, or are they different? I've heard that macOS is UNIX, but if that's the case, is Linux also UNIX? These kinds of questions tend to remain ambiguous even after working as an engineer for many years."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-08T04:54:00">
+    <meta property="article:modified_time" content="2026-12-09T02:36:01.331626">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Things You're Too Embarrassed to Ask: &quot;What is UNIX?&quot; - Clearing Up the Differences with Linux Once and for All">
+    <meta name="twitter:description" content="You often see the terms &quot;UNIX-like OS&quot; or &quot;UNIX-based OS.&quot; However, surprisingly few people can answer immediately if asked, &quot;So, what is UNIX?&quot;. Industry ">
+    <meta name="twitter:image" content="https://assets.st-note.com/production/uploads/images/346702821/rectangle_large_type_2_571fadaa0495829e1e84c1529d7c8629.png?fit=bounds&quality=85&width=1280">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Things You're Too Embarrassed to Ask: "What is UNIX?" - Clearing Up the Differences with Linux Once and for All</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 08 Dec 2026 &bull; ⏱️ 10 min read (2054 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Things You're Too Embarrassed to Ask: &quot;What is UNIX?&quot; - Clearing Up the Differences with Linux Once and for All%20https://railfansday.github.io/artikelsemua15hari/artikel/things-youre-too-embarrassed-to-ask-what-is-unix-clearing-up-the--2965.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Things You're Too Embarrassed to Ask: &quot;What is UNIX?&quot; - Clearing Up the Differences with Linux Once and for All&url=https://railfansday.github.io/artikelsemua15hari/artikel/things-youre-too-embarrassed-to-ask-what-is-unix-clearing-up-the--2965.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>You often see the terms "UNIX-like OS" or "UNIX-based OS." However, surprisingly few people can answer immediately if asked, "So, what is UNIX?".</li><li style='margin-bottom:6px;'>Industry observers note that are Linux and UNIX the same thing, or are they different?</li><li style='margin-bottom:6px;'>It has been revealed that in this article, we will trace the history of UNIX from its birth to the present day, while noting that the term "UNIX" is actually a trademark and the name of a standard.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-2965"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-2965"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-2965"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" -="" all"="" alt="Things You're Too Embarrassed to Ask: " and="" clearing="" differences="" for="" is="" linux="" loading="lazy" once="" src="https://assets.st-note.com/production/uploads/images/346702821/rectangle_large_type_2_571fadaa0495829e1e84c1529d7c8629.png?fit=bounds&amp;quality=85&amp;width=1280" style="max-width:100%; height:auto; border-radius:8px;" the="" unix?"="" up="" what="" with=""/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-2965">You often see the terms "UNIX-like OS" or "UNIX-based OS." However, surprisingly few people can answer immediately if asked, "So, what is UNIX?".</p>
+<p>Industry observers note that are Linux and UNIX the same thing, or are they different? I've heard that macOS is UNIX, but if that's the case, is Linux also UNIX? These kinds of questions tend to remain ambiguous even after working as an engineer for many years.</p>
+<p>It has been revealed that in this article, we will trace the history of UNIX from its birth to the present day, while noting that the term "UNIX" is actually a trademark and the name of a standard. Building on that, we will clear up the differences with Linux all at once from the perspectives of history, source code, licensing, and certification. By the time you finish reading, you should be able to clearly understand the meaning of the sentence, "Linux is not UNIX, but it works like UNIX.".</p>
+<p>According to recent reports, UNIX is an OS that was born at AT&amp;T's Bell Labs in 1969. Many of today's servers, smartphones, and network devices are influenced by UNIX in some form. First, let's grasp the flow from its birth to its fragmentation.</p>
+<p>The creators of UNIX are Ken Thompson and Dennis Ritchie. The two were participating in the development project for the large-scale OS "Multics," but Bell Labs withdrew from this project. After that, Thompson began writing a small OS on an idle minicomputer called the "PDP-7," which was the beginning of UNIX. The origin of the name is said to be a play on "Uni" (single) against "Multi" (many).</p>
+<p>Sources indicate that in 1973, UNIX was rewritten in the C language. Until then, it was standard practice for an OS to be written in assembly language for each specific piece of hardware.</p>
+<p>Sources indicate that UNIX written in the C language could be ported to other machines as long as a compiler was prepared. This "portability" is the biggest reason why UNIX spread to diverse hardware.</p>
+<p>According to recent reports, at the time, AT&amp;T could not fully enter the computer business due to antitrust law restrictions, so it provided the UNIX source code to universities and others at a low cost. As a result, researchers in various places read the source code and continued to improve it. Among them, "BSD (Berkeley Software Distribution)," developed by the University of California, Berkeley, became a major movement and built the foundation for the current internet, such as the implementation of TCP/IP.</p>
+<p>Entering the 1980s, AT&amp;T began selling the commercial version, "System V." On the other hand, the BSD line was also widely used, and each manufacturer created its own unique UNIX based on one or the other. Representative examples are as follows.</p>
+<p>System V line: IBM's AIX, HP's HP-UX, Sun's Solaris (later period), etc.</p>
+<p>BSD line: SunOS (early period), later FreeBSD, NetBSD, OpenBSD, etc.</p>
+<p>As a result of each company adding incompatible extensions, confusion arose where "it's UNIX, but software from one doesn't run on the other as is." This is the era known as the "UNIX Wars." To resolve this confusion, the standard specifications and certification mechanisms covered in the next chapter were born.</p>
+<p>"UNIX" actually has three overlapping meanings. The first is the specific software born at Bell Labs, the second is a registered trademark, and the third is a title given to an OS that conforms to standards. The most crucial ones for understanding the difference from Linux are these second and third points.</p>
+<p>The UNIX trademark began with AT&amp;T, passed through Novell, and moved to the standardization body X/Open in the 1990s. X/Open later became The Open Group, which still manages the UNIX trademark today. In other words, no matter how much it resembles UNIX, a product cannot call itself "UNIX" unless it receives certification from The Open Group.</p>
+<p>Following the chaos of the UNIX wars, a common specification was created to define how a system should behave if it is to be considered UNIX. The two most representative examples are as follows.</p>
+<p>POSIX: An OS API standard established by the IEEE that defines system calls, shells, and the behavior of basic commands.</p>
+<p>Single UNIX Specification (SUS): A set of specifications compiled by The Open Group based on POSIX that defines the requirements for a system to be called UNIX.</p>
+<p>By proving compliance with the SUS through testing, a product can receive brand certifications such as "UNIX 03" or "UNIX V7".</p>
+<p>As of December 2026, the following OSs are listed on The Open Group's certified product list.</p>
+<p>The treatment of macOS is surprising. macOS obtained certification with Mac OS X 10.5 Leopard in 2007 and held UNIX 03 certification up through macOS 15 Sequoia. However, the 2025 release, macOS 26 Tahoe, was not certified, and the name macOS disappeared from the list in 2026.</p>
+<p>Even if the internal content remains almost unchanged, it ceases to be "UNIX" if the certification is not renewed. This fact clearly illustrates that UNIX is not only the name of a technology but also a "certified brand name.".</p>
+<p>Linux is an OS kernel written from scratch without inheriting a single line of UNIX source code. It is easier to understand it not as a "descendant" of UNIX, but as a "look-alike" modeled after UNIX.</p>
+<p>Industry observers note that in 1983, Richard Stallman debuted the GNU Project with the goal of creating a "freely usable UNIX-compatible OS." The name GNU itself is an acronym for "GNU's Not Unix," which is a declaration that it is UNIX-compatible while not using any UNIX code. GNU created compilers (GCC), shells (Bash), and basic command sets one after another, but the kernel, the core of the OS, was difficult to complete.</p>
+<p>In 1991, a Finnish university student named Linus Torvalds began writing a kernel for PCs as a hobby.The kernel he released on the internet is what we know as Linux.By combining the Linux kernel with GNU tools, a freely usable UNIX-compatible OS was finally completed.</p>
+<p>Strictly speaking, Linux refers only to the kernel (the core part of the OS).What we usually call "Linux" is a "distribution" that combines the kernel with tools and package management.</p>
+<p>Red Hat Enterprise Linux, Fedora, AlmaLinux, Rocky Linux.</p>
+<p>Android is also built on top of the Linux kernel, and Linux has now become one of the most widely used kernels in the world.</p>
+<p>Based on what we have covered so far, let's organize the differences between the two from six perspectives.In conclusion, "they behave very similarly, but their lineage, rights, and status are different.".</p>
+<p>UNIX: Descended from the original code from Bell Labs (System V family, BSD family).</p>
+<p>Linux: A "UNIX-like" OS written from scratch without using UNIX code.</p>
+<p>UNIX: Only products certified by The Open Group can use the name.</p>
+<p>Linux: General distributions are not officially "UNIX" because they have not obtained certification.</p>
+<p>Note that in the past, there have been cases like Huawei's EulerOS, which is Linux-based but obtained UNIX 03 certification.The accurate understanding is not that "it cannot be UNIX because it is Linux," but rather "it is not UNIX because it did not obtain certification.".</p>
+<p>Commercial UNIX: Proprietary software owned by vendors, which is basically paid.</p>
+<p>Linux kernel: Open source under GPLv2, which anyone can use for free and modify.</p>
+<p>However, there are also Linux distributions like RHEL that provide support contracts for a fee.</p>
+<p id="sec-mid-2965">Commercial UNIX: Developed and provided as a single integrated package from the kernel to commands by a single firm, such as IBM or HPE.</p>
+<p>Linux: The kernel is jointly developed by developers and companies worldwide, while it is the role of each distribution to bundle it with peripheral tools.</p>
+<p>Commercial UNIX: Often used in conjunction with proprietary hardware, such as IBM Power.</p>
+<p>Linux: Supports a wide range of hardware including x86, ARM, and RISC-V, running on everything from supercomputers to home appliances.</p>
+<p>Even with commands of the same name, options may differ slightly because the implementations are different.</p>
+<p>Linux: Uses the GNU version of commands as standard, which often includes many unique extended options.</p>
+<p>macOS and BSD: Use BSD-derived commands as standard, which behave more closely to POSIX.</p>
+<p>For example, sed -i, which edits files in place, works as sed -i 's/a/b/' file on Linux, but on macOS, it requires an empty argument like sed -i '' 's/a/b/' file.This difference is the cause of the common concern where shell scripts written for Linux do not run on a Mac.</p>
+<p>Despite having different lineages and positions, Linux and UNIX feel almost identical when you use them.The reason is that Linux was built in accordance with POSIX and inherits the design philosophy of UNIX directly.</p>
+<p>The design philosophy of UNIX is called the "UNIX philosophy" and is summarized by the following concepts:.</p>
+<p>Each program should do one thing well.</p>
+<p>Programs should work together through text.</p>
+<p>Small tools should be connected by pipes to accomplish large tasks.</p>
+<p>The way of connecting small commands with pipes, such as ls | grep log | wc -l, works the same way in both UNIX and Linux.</p>
+<p>In UNIX, even device and process information is treated as a file. Linux inherits this concept, and by looking into /dev or /proc, you can read and write the status of hardware and processes as files.</p>
+<p>Recent findings suggest that directory structures like /bin, /etc, /home, and /var, as well as shells like sh and Bash, are common to both. Therefore, if you learn one, you can use almost all operations on the other. This is the essence of the phrase, "Linux is not UNIX, but it acts like UNIX.".</p>
+<p>Industry observers note that I have grouped the terms that appeared in the article by related meaning. Please refer back to this when you are confused.</p>
+<p>Kernel: The core part of an OS that manages the CPU, memory, and devices, and mediates requests from programs.</p>
+<p>Shell: A program that interprets commands entered by the user and conveys them to the kernel; examples include sh, Bash, and zsh.</p>
+<p>System call: A gateway for programs to call kernel functions, such as open for opening files or fork for creating processes.</p>
+<p>Pipe: A mechanism that passes the output of one command to the input of another, represented by |.</p>
+<p>Distribution: A collection of the Linux kernel combined with tools and package management, organized into a ready-to-use form; examples include Ubuntu and RHEL.</p>
+<p>GNU: A project aiming for a freely usable UNIX-compatible OS, which developed GCC, Bash, and a set of basic commands.</p>
+<p>System V: A lineage of commercial UNIX sold by AT&amp;T, which became the base for AIX and HP-UX.</p>
+<p>BSD: A lineage of UNIX born at the University of California, Berkeley, which is inherited by FreeBSD and parts of macOS.</p>
+<p>UNIX-like: A general term for operating systems that behave like UNIX but have not been certified; Linux is a prime example.</p>
+<p>POSIX: An OS API standard established by the IEEE that defines common behavior for UNIX-like operating systems.</p>
+<p>Single UNIX Specification (SUS): Specifications compiled by The Open Group based on POSIX, required to claim the UNIX name.</p>
+<p>The Open Group: A standardization organization that manages the UNIX trademark and performs certifications.</p>
+<p>UNIX 03/UNIX V7: A certification brand given to products that have proven their compliance with SUS through testing.</p>
+<p>GPL: An open-source license adopted by the Linux kernel that requires the disclosure of source code when distributing modified versions.</p>
+<p>UNIX is an OS born at Bell Labs in 1969, a trademark managed by The Open Group, and a title that only OSs compliant with its standards can claim. Linux was created without inheriting UNIX code and has not obtained certification, so it is not officially UNIX. However, because it is built in accordance with POSIX and UNIX philosophy, the user experience is almost identical to UNIX.</p>
+<p>Looking at examples like macOS, where an OS ceases to be UNIX if its certification is not renewed even if the internals remain the same, it is clear how much UNIX functions as a brand. For engineers who work with Linux daily, learning the history and philosophy of UNIX is a shortcut to understanding why the commands in front of them behave the way they do.</p>
+<p>The Open Group Register of UNIX Certified Products.</p>
+<p>The Register "macOS 15 Sequoia is officially UNIX".</p>
+<p id="sec-end-2965">OSnews "Apple stops pretending macOS is UNIX".</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="stop-explaining-things-to-ai-every-time-how-to-hand-over-a-recipe-2904.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Stop explaining things to AI every time. How to hand over a &#x27;recipe&#x27; once and let it do the work on its own</a></li><li><a href="industry-news-the-profession-will-look-nothing-like-it-has-in-the-1886.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Industry News: “The profession will look nothing like it has in the past”: a top Microsoft exec admits its engineers mostly oversee AI now, and HR and finance staff do work that once ...</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b18be8faf044b79864a22dbb8491692&amp;url=https%3a%2f%2fnote.com%2ffreshdev2024_jp%2fn%2fn32dcff4c2f00%3fhl%3den&amp;c=5390872316016604336&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="industry-news-the-data-advantage-ai-cant-replicate-2966.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #2966. Industry News: The Data Advantage AI Can&#x27;t Replicate</a></div>
+        <div><a href="openai-claims-to-solve-century-old-maths-problem-what-is-the-poin-2964.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #2964. OpenAI claims to solve century-old maths problem: What  &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="stop-explaining-things-to-ai-every-time-how-to-hand-over-a-recipe-2904.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2904. Stop explaining things to AI every time. How to hand over a 'recipe' once and let it do the work on its own
+        </a>
+        
+        <a href="linux-foundation-launches-space-grade-linux-foundation-to-advance-2897.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2897. Linux Foundation Launches Space Grade Linux Foundation to Advance Open Source Software for Space Systems
+        </a>
+        
+        <a href="industry-news-first-epic-games-now-ea-linux-gaming-could-be-at-a--2875.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2875. Industry News: First Epic Games, now EA: Linux gaming could be at a turning point
+        </a>
+        
+        <a href="industry-news-linux-foundation-rolls-out-space-grade-linux-founda-2840.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2840. Industry News: Linux Foundation Rolls out Space Grade Linux Foundation to Advance Open Source Software for Space Systems
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="meta-turns-to-florida-supreme-court-in-dispute-over-teen-access-t-2984.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2984. Meta turns to Florida Supreme Court in dispute over teen access to platforms</a></li><li style="margin-bottom:5px;"><a href="matas-group-scales-retail-media-across-scandinavia-with-kevel-2983.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2983. Matas Group Scales Retail Media Across Scandinavia with Kevel</a></li><li style="margin-bottom:5px;"><a href="what-gen-zs-shopping-habits-reveal-about-the-future-of-retail-med-2982.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2982. What Gen Z’s Shopping Habits Reveal About the Future of Retail Media</a></li><li style="margin-bottom:5px;"><a href="breaking-retail-media-is-expanding-can-its-measurement-keep-up-2981.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2981. Breaking: Retail Media is Expanding. Can its Measurement Keep Up?</a></li><li style="margin-bottom:5px;"><a href="latest-update-citi-sees-39-upside-in-meta-stock-as-muse-reaches-3-2980.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2980. Latest Update: Citi Sees 39% Upside In META Stock As Muse Reaches 36 Markets — Calls AI Agent Key Share Catalyst</a></li><li style="margin-bottom:5px;"><a href="breaking-txu-energy-taps-enphase-for-battery-based-retail-choice--2979.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2979. Breaking: TXU Energy taps Enphase for battery-based retail choice proposal</a></li><li style="margin-bottom:5px;"><a href="ny-health-insurance-changes-coming-in-2027-what-patients-need-to--2978.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2978. NY health insurance changes coming in 2027: What patients need to know</a></li><li style="margin-bottom:5px;"><a href="easypaisa-becomes-pakistans-first-digital-bank-to-bring-apple-pay-2977.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2977. easypaisa Becomes Pakistan’s First Digital Bank to Bring Apple Pay to Customers in Pakistan.</a></li><li style="margin-bottom:5px;"><a href="tech-report-kastl-brings-banking-services-insurance-and-capital-t-2976.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2976. Tech Report: Kastl Brings Banking Services, Insurance and Capital Together for Property Management Companies</a></li><li style="margin-bottom:5px;"><a href="world-bank-firstrand-to-boost-small-business-lending-climate-fina-2975.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2975. World Bank , FirstRand to boost small business lending, climate finance and jobs across sub-Saharan Africa</a></li><li style="margin-bottom:5px;"><a href="how-is-truist-financials-stock-performance-compared-to-other-regi-2974.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2974. How Is Truist Financial’s Stock Performance Compared to Other Regional Banking Stocks</a></li><li style="margin-bottom:5px;"><a href="latest-update-how-is-pnc-financials-stock-performance-compared-to-2973.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2973. Latest Update: How Is PNC Financial’s Stock Performance Compared to Other Bank Stocks?</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

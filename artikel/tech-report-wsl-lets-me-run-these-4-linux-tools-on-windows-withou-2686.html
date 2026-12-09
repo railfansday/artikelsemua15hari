@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Report: WSL lets me run these 4 Linux tools on Windows without a dual-boot</title>
+    <meta name="description" content="Sources indicate that I've messed up trying to dual-boot before, and it still haunts me. That's why I've moved to either using virtual machines or WSL for ">
+    <meta name="keywords" content="tech, lets, these, linux, tools, windows">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-wsl-lets-me-run-these-4-linux-tools-on-windows-withou-2686.html">
+    <meta property="og:title" content="Tech Report: WSL lets me run these 4 Linux tools on Windows without a dual-boot">
+    <meta property="og:description" content="Sources indicate that I've messed up trying to dual-boot before, and it still haunts me. That's why I've moved to either using virtual machines or WSL for ">
+    <meta property="og:image" content="https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/wsl-runnong-on-the-windows-terminal-and-displaying-the-output-of-the-whoami-command.png?w=1600&h=900&fit=crop">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-wsl-lets-me-run-these-4-linux-tools-on-windows-withou-2686.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Tech Report: WSL lets me run these 4 Linux tools on Windows without a dual-boot", "image": ["https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/wsl-runnong-on-the-windows-terminal-and-displaying-the-output-of-the-whoami-command.png?w=1600&h=900&fit=crop"], "datePublished": "2026-12-08T17:30:16Z", "dateModified": "2026-12-09T00:02:39.190243", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua15hari/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-wsl-lets-me-run-these-4-linux-tools-on-windows-withou-2686.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua15hari/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://railfansday.github.io/artikelsemua15hari/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Tech Report: WSL lets me run these 4 Linux tools on Windows without a dual-boot", "item": "https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-wsl-lets-me-run-these-4-linux-tools-on-windows-withou-2686.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Tech Report: WSL lets me run these 4 Linux tools on Windows without a dual-boot?", "acceptedAnswer": {"@type": "Answer", "text": "Sources indicate that I've messed up trying to dual-boot before, and it still haunts me. That's why I've moved to either using virtual machines or WSL for using Linux distros. WSL, in particular, has been a game-changer for some of those Linux commands I just can't skip. That's also the reason dual-"}}, {"@type": "Question", "name": "What are the key details about Tech Report: WSL lets me run these 4 Linux tools on Windows without a dual-boot?", "acceptedAnswer": {"@type": "Answer", "text": "It has been revealed that I keep Ubuntu inside Windows through WSL and use it for the small jobs Linux simply does better. These tools have earned a permanent spot, and together they even handle a bill from scan to share."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-08T17:30:16Z">
+    <meta property="article:modified_time" content="2026-12-09T00:02:39.190243">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tech Report: WSL lets me run these 4 Linux tools on Windows without a dual-boot">
+    <meta name="twitter:description" content="Sources indicate that I've messed up trying to dual-boot before, and it still haunts me. That's why I've moved to either using virtual machines or WSL for ">
+    <meta name="twitter:image" content="https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/wsl-runnong-on-the-windows-terminal-and-displaying-the-output-of-the-whoami-command.png?w=1600&h=900&fit=crop">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">📈 Bullish</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Tech Report: WSL lets me run these 4 Linux tools on Windows without a dual-boot</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 08 Dec 2026 &bull; ⏱️ 5 min read (991 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Tech Report: WSL lets me run these 4 Linux tools on Windows without a dual-boot%20https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-wsl-lets-me-run-these-4-linux-tools-on-windows-withou-2686.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Tech Report: WSL lets me run these 4 Linux tools on Windows without a dual-boot&url=https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-wsl-lets-me-run-these-4-linux-tools-on-windows-withou-2686.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Sources indicate that I've messed up trying to dual-boot before, and it still haunts me.</li><li style='margin-bottom:6px;'>It has been revealed that I keep Ubuntu inside Windows through WSL and use it for the small jobs Linux simply does better.</li><li style='margin-bottom:6px;'>A scanned bill is just a picture of text.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-2686"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-2686"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-2686"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Tech Report: WSL lets me run these 4 Linux tools on Windows without a dual-boot" loading="lazy" src="https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/wsl-runnong-on-the-windows-terminal-and-displaying-the-output-of-the-whoami-command.png?w=1600&amp;h=900&amp;fit=crop" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-2686">Sources indicate that I've messed up trying to dual-boot before, and it still haunts me. That's why I've moved to either using virtual machines or WSL for using Linux distros. WSL, in particular, has been a game-changer for some of those Linux commands I just can't skip. That's also the reason dual-booting Linux is no longer worth the headache.</p>
+<p>It has been revealed that I keep Ubuntu inside Windows through WSL and use it for the small jobs Linux simply does better. These tools have earned a permanent spot, and together they even handle a bill from scan to share.</p>
+<p>A scanned bill is just a picture of text. You can't search in it. Neither can you copy a single line out of it. OCRmyPDF fixes that. It adds an invisible text layer on top of the scan. This makes the PDF have the same look but be searchable.</p>
+<p>Recent findings suggest that on Windows, setup is a chore. The project's own installation docs say no single command installs it with all its dependencies there. You need Tesseract, Ghostscript, and uv separately. Moreover, Ghostscript isn't on winget. On Ubuntu on WSL, sudo apt update followed by sudo apt install ocrmypdf tesseract-ocr-ben did the job in about a minute. The second package adds Bengali, my first language.</p>
+<p>Recent findings suggest that next, I ran ocrmypdf -l ben+eng --deskew sample_bill_scan.pdf sample_bill_ocr.pdf on a mock electricity bill in mixed language. It finished in seconds. Every line came out right except one date, where two Bengali digits turned into Western ones. Without -l ben, though, the Bengali title became "agai faye faa," so that flag matters a lot. Ctrl+F found a Bengali word right away, and the output was saved as PDF/A, a format made for long-term storage.</p>
+<p>Run sudo apt update before your first install. Otherwise, apt may look for package versions Ubuntu has already replaced, and you'll get 404 errors. I learned that one the hard way.</p>
+<p>Once the bill is searchable, I often want to translate parts of it. However, I don't feel comfortable pasting a utility bill into a third-party tool hosted on someone else's server. LibreTranslate is an open-source translator you host yourself, and Docker makes the setup almost a breeze.</p>
+<p>I installed Docker Engine on Ubuntu using Docker's script. Funny enough, it detected WSL, recommended Docker Desktop, and waited 20 seconds before carrying on anyway. Docker Desktop requires a paid strategy for professional use in larger organizations, while Docker Engine is open source and includes the Compose plugin. Microsoft's built-in wslc tool can also run Linux containers on Windows, but as of WSL 3.0.5, it doesn't support Compose.</p>
+<p>After that, one command started the translator:.</p>
+<p id="sec-mid-2686">sudo docker run -d --name lt -p 5000:5000 -v lt-local:/home/libretranslate/.local libretranslate/libretranslate --load-only en,bn.</p>
+<p>In a recent development, the --load-only part keeps just English and Bengali, and the volume saves the models so they don't download again. LibreTranslate kept two of its 100 models and was ready in about 10 seconds. I opened localhost:5000 in my Windows browser and pasted the bill's two Bengali sentences. It returned "Please pay the bill by the specified date. A fine will be applied to a late payment." "By" would fit better than "to," and its alternative suggestion actually used it. Still, the meaning was spot on.</p>
+<p>Files carry more about you than what's on the page. A photo can hold your phone model and location. A PDF can hold the app that made it, timestamps, and the original file name. mat2 shows and removes that metadata from the command line. Its own page doesn't cover Windows at all, but on Ubuntu, it's one sudo apt install mat2 away.</p>
+<p>It has been revealed that I tested it against File Explorer's Remove Properties and Personal Information option, the usual way of stripping EXIF data from images on Windows 11. On a test photo, Windows did well. Its copy lost the GPS position, phone model, date, and artist name, just like mat2's.</p>
+<p>Sources indicate that the PDF was different. Windows offered the same option, but its copy kept every field, including the creator app, both timestamps, and the original title. mat2 left only two empty date placeholders and the PDF version.</p>
+<p>There's one catch, though. mat2's README warns that PDF text might not be selectable after cleaning. I tested it by hand. Using Ctrl + F, I found nothing. I keep the searchable copy for myself and share the cleaned one. Moreover, mat2 handles about 36 file types, including Word files, HEIC photos, and MP3s.</p>
+<p>The good thing about WSL is that you're not just limited to major-shot tools. Even the most common and good Linux commands are there, as you would expect. Now, PowerShell has Windows alternatives and even aliases that match Linux commands. However, once you're used to the Linux syntax, it's hard to switch to the Windows way.</p>
+<p>Recent findings suggest that anyways, through WSL, I can chain several commands and pipe their output. For example, I tried them on a sample WhatsApp group chat export and a bank statement CSV, both full of made-up data.</p>
+<p>Sources indicate that windows and Linux even mix in one line. From PowerShell, Get-Content .\whatsapp_chat_sample.txt | wsl grep -ci biryani printed the same 47. Microsoft's Coreutils for Windows does bring grep to Windows natively. However, WSL still wins over Microsoft's new Linux utilities for me. Coreutils has no awk or sed, and in PowerShell, it needs version 7.4 or newer. In my Windows PowerShell window, grep even ran PowerShell's own Select-String until I typed grep.exe.</p>
+<p id="sec-end-2686">Recent findings suggest that honestly, without WSL, I'd have to boot into Linux every time I wanted to work with these tools. On top of that, if I needed to work on a file on my Windows system, I'd have to juggle it between the two systems. That's WSL's real value to me. It's a great way to use Linux without replacing Windows.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="tired-of-windows-11s-ads-these-linux-distros-feel-the-most-like-w-1566.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tired of Windows 11&#x27;s ads? These Linux distros feel the most like Windows</a></li><li><a href="how-i-run-two-operating-systems-on-my-windows-pc-including-linux--592.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">How I run two operating systems on my Windows PC, including Linux – and why</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b189a9dba604c03bbaf482def3affb4&amp;url=https%3a%2f%2fwww.howtogeek.com%2fwsl-lets-me-run-these-linux-tools-on-windows-without-a-dual-boot%2f&amp;c=3002576270081225733&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="tech-report-5-free-apps-that-made-switching-to-linux-surprisingly-2687.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #2687. Tech Report: 5 free apps that made switching to Linux s</a></div>
+        <div><a href="linus-torvalds-aims-to-deliver-linux-74-for-christmas-with-one-re-2685.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #2685. Linus Torvalds aims to deliver Linux 7.4 for Christmas  &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="tired-of-windows-11s-ads-these-linux-distros-feel-the-most-like-w-1566.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1566. Tired of Windows 11's ads? These Linux distros feel the most like Windows
+        </a>
+        
+        <a href="how-i-run-two-operating-systems-on-my-windows-pc-including-linux--592.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #592. How I run two operating systems on my Windows PC, including Linux – and why
+        </a>
+        
+        <a href="tech-report-5-free-apps-that-made-switching-to-linux-surprisingly-2687.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2687. Tech Report: 5 free apps that made switching to Linux surprisingly easy
+        </a>
+        
+        <a href="tech-report-apples-experimental-ai-model-lets-people-interact-wit-2639.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2639. Tech Report: Apple’s experimental AI model lets people interact with video as it is generated
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="meta-turns-to-florida-supreme-court-in-dispute-over-teen-access-t-2984.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2984. Meta turns to Florida Supreme Court in dispute over teen access to platforms</a></li><li style="margin-bottom:5px;"><a href="matas-group-scales-retail-media-across-scandinavia-with-kevel-2983.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2983. Matas Group Scales Retail Media Across Scandinavia with Kevel</a></li><li style="margin-bottom:5px;"><a href="what-gen-zs-shopping-habits-reveal-about-the-future-of-retail-med-2982.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2982. What Gen Z’s Shopping Habits Reveal About the Future of Retail Media</a></li><li style="margin-bottom:5px;"><a href="breaking-retail-media-is-expanding-can-its-measurement-keep-up-2981.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2981. Breaking: Retail Media is Expanding. Can its Measurement Keep Up?</a></li><li style="margin-bottom:5px;"><a href="latest-update-citi-sees-39-upside-in-meta-stock-as-muse-reaches-3-2980.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2980. Latest Update: Citi Sees 39% Upside In META Stock As Muse Reaches 36 Markets — Calls AI Agent Key Share Catalyst</a></li><li style="margin-bottom:5px;"><a href="breaking-txu-energy-taps-enphase-for-battery-based-retail-choice--2979.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2979. Breaking: TXU Energy taps Enphase for battery-based retail choice proposal</a></li><li style="margin-bottom:5px;"><a href="ny-health-insurance-changes-coming-in-2027-what-patients-need-to--2978.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2978. NY health insurance changes coming in 2027: What patients need to know</a></li><li style="margin-bottom:5px;"><a href="easypaisa-becomes-pakistans-first-digital-bank-to-bring-apple-pay-2977.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2977. easypaisa Becomes Pakistan’s First Digital Bank to Bring Apple Pay to Customers in Pakistan.</a></li><li style="margin-bottom:5px;"><a href="tech-report-kastl-brings-banking-services-insurance-and-capital-t-2976.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2976. Tech Report: Kastl Brings Banking Services, Insurance and Capital Together for Property Management Companies</a></li><li style="margin-bottom:5px;"><a href="world-bank-firstrand-to-boost-small-business-lending-climate-fina-2975.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2975. World Bank , FirstRand to boost small business lending, climate finance and jobs across sub-Saharan Africa</a></li><li style="margin-bottom:5px;"><a href="how-is-truist-financials-stock-performance-compared-to-other-regi-2974.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2974. How Is Truist Financial’s Stock Performance Compared to Other Regional Banking Stocks</a></li><li style="margin-bottom:5px;"><a href="latest-update-how-is-pnc-financials-stock-performance-compared-to-2973.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2973. Latest Update: How Is PNC Financial’s Stock Performance Compared to Other Bank Stocks?</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
