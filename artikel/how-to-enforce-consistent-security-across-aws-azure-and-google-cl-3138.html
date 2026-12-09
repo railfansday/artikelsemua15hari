@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to enforce consistent security across AWS, Azure and Google Cloud</title>
+    <meta name="description" content="The goal for multi-cloud security is consistent guardrails and equivalent protection — that’s not always easy to achieve across services. It has been revea">
+    <meta name="keywords" content="enforce, consistent, security, across, azure, google">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua15hari/artikel/how-to-enforce-consistent-security-across-aws-azure-and-google-cl-3138.html">
+    <meta property="og:title" content="How to enforce consistent security across AWS, Azure and Google Cloud">
+    <meta property="og:description" content="The goal for multi-cloud security is consistent guardrails and equivalent protection — that’s not always easy to achieve across services. It has been revea">
+    <meta property="og:image" content="https://imgproxy.divecdn.com/4ngMJ7Ek3K7pRjuZyKQZO4UT-o6O-CKGgEjgIpPIRYg/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDczNDU0NTA1LmpwZw==.webp">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua15hari/artikel/how-to-enforce-consistent-security-across-aws-azure-and-google-cl-3138.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "How to enforce consistent security across AWS, Azure and Google Cloud", "image": ["https://imgproxy.divecdn.com/4ngMJ7Ek3K7pRjuZyKQZO4UT-o6O-CKGgEjgIpPIRYg/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDczNDU0NTA1LmpwZw==.webp"], "datePublished": "2026-12-08", "dateModified": "2026-12-09T11:09:33.064854", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua15hari/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua15hari/artikel/how-to-enforce-consistent-security-across-aws-azure-and-google-cl-3138.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua15hari/"}, {"@type": "ListItem", "position": 2, "name": "AI & Tech", "item": "https://railfansday.github.io/artikelsemua15hari/category-ai-tech.html"}, {"@type": "ListItem", "position": 3, "name": "How to enforce consistent security across AWS, Azure and Google Cloud", "item": "https://railfansday.github.io/artikelsemua15hari/artikel/how-to-enforce-consistent-security-across-aws-azure-and-google-cl-3138.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding How to enforce consistent security across AWS, Azure and Google Cloud?", "acceptedAnswer": {"@type": "Answer", "text": "The goal for multi-cloud security is consistent guardrails and equivalent protection — that’s not always easy to achieve across services."}}, {"@type": "Question", "name": "What are the key details about How to enforce consistent security across AWS, Azure and Google Cloud?", "acceptedAnswer": {"@type": "Answer", "text": "It has been revealed that multi-cloud is great for flexibility, negotiating leverage with cloud providers and matching workloads to the right services. But it's considerably less wonderful when the security team discovers that three cloud providers have three different interpretations of a supposedl"}}]}</script>
+    <meta property="article:section" content="AI &amp; Tech">
+    <meta property="article:published_time" content="2026-12-08">
+    <meta property="article:modified_time" content="2026-12-09T11:09:33.064854">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="How to enforce consistent security across AWS, Azure and Google Cloud">
+    <meta name="twitter:description" content="The goal for multi-cloud security is consistent guardrails and equivalent protection — that’s not always easy to achieve across services. It has been revea">
+    <meta name="twitter:image" content="https://imgproxy.divecdn.com/4ngMJ7Ek3K7pRjuZyKQZO4UT-o6O-CKGgEjgIpPIRYg/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDczNDU0NTA1LmpwZw==.webp">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-ai-tech.html" class="cat-badge">AI & Tech</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>How to enforce consistent security across AWS, Azure and Google Cloud</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 08 Dec 2026 &bull; ⏱️ 4 min read (719 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=How to enforce consistent security across AWS, Azure and Google Cloud%20https://railfansday.github.io/artikelsemua15hari/artikel/how-to-enforce-consistent-security-across-aws-azure-and-google-cl-3138.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=How to enforce consistent security across AWS, Azure and Google Cloud&url=https://railfansday.github.io/artikelsemua15hari/artikel/how-to-enforce-consistent-security-across-aws-azure-and-google-cl-3138.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>The goal for multi-cloud security is consistent guardrails and equivalent protection — that’s not always easy to achieve across services.</li><li style='margin-bottom:6px;'>It has been revealed that multi-cloud is great for flexibility, negotiating leverage with cloud providers and matching workloads to the right services.</li><li style='margin-bottom:6px;'>AWS, Microsoft Azure and Google Cloud each offer mature controls, but consistent security doesn't happen automatically.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-3138"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-3138"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-3138"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="How to enforce consistent security across AWS, Azure and Google Cloud" loading="lazy" src="https://imgproxy.divecdn.com/4ngMJ7Ek3K7pRjuZyKQZO4UT-o6O-CKGgEjgIpPIRYg/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDczNDU0NTA1LmpwZw==.webp" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-3138">The goal for multi-cloud security is consistent guardrails and equivalent protection — that’s not always easy to achieve across services.</p>
+<p>It has been revealed that multi-cloud is great for flexibility, negotiating leverage with cloud providers and matching workloads to the right services. But it's considerably less wonderful when the security team discovers that three cloud providers have three different interpretations of a supposedly universal policy.</p>
+<p>AWS, Microsoft Azure and Google Cloud each offer mature controls, but consistent security doesn't happen automatically. CISOs need a common control model, cloud-specific enforcement and evidence that the security controls are consistently implemented across all three environments.</p>
+<p>CISOs should define a concise set of nonnegotiable controls before touching cloud consoles, such as strong authentication for privileged access, least-privilege identities, approved encryption, restricted public exposure, centralized audit logging, vulnerability management and recoverable backups.</p>
+<p>Sources indicate that map each requirement to NIST Cybersecurity Framework (CSF) or CIS Controls, then to provider-specific implementation and measurable evidence. While "storage nodes cannot be publicly accessible by default" is a useful policy outcome, demanding the exact same configuration syntax across three platforms isn't. Instead, document control owners, exceptions, test methods and acceptable remediation windows.</p>
+<p>In AWS, account sprawl, permissive IAM roles, cross-account trust and exposed S3 resources deserve particular attention. AWS service control policies can establish permission boundaries, but they don’t grant permissions or replace IAM and resource policies. Pair service control policies with AWS Config, Security Hub and organization-wide CloudTrail coverage.</p>
+<p>In Azure, management group inheritance, subscription ownership, role assignments and overly broad service principals can create gaps. Use Azure Policy initiatives for configuration requirements, Microsoft Entra ID for identity governance and Defender for Cloud for posture findings.</p>
+<p>In Google Cloud, monitor organization/folder/project inheritance, service account privileges, external sharing and publicly reachable services. Organization Policy constraints establish guardrails, while Security Command Center and Cloud Audit Logs support monitoring.</p>
+<p id="sec-mid-3138">Federate workforce access through a central identity provider wherever practical, enforce phishing-resistant MFA for administrators and use short-lived credentials instead of persistent access keys. Inventory machine identities separately, as AWS roles, Azure managed identities and Google Cloud service accounts don't behave identically.</p>
+<p>Review trust relationships, privilege escalation paths and dormant credentials regularly. For encryption, establish a common baseline for data in transit and at rest, with explicit rules for customer-managed keys, key rotation, separation of duties and key access logging. AWS, Azure and Google Cloud key management services implement these requirements differently. The objective is equivalent protection and auditable key governance, not forced uniformity.</p>
+<p>Recent findings suggest that CISOs should apply preventive policies at the highest appropriate organizational scope and codify approved configurations in Terraform, OpenTofu or provider-native infrastructure-as-code pipelines. Review policy compliance before deployment, then continuously monitor changes after deployment.</p>
+<p>According to recent reports, start new guardrails in audit or dry-run mode when supported. An overzealous deny policy can break production just as quickly as a bad firewall rule. Require exceptions to have a business owner, documented risk, compensating controls and an expiration date. Avoid permanent "temporary" exclusions — the cloud has enough surprises already.</p>
+<p>It has been revealed that aggregate inventory, configuration findings, identity exposure and audit events into a central security workflow. Native services remain valuable sources of truth, but security leaders need normalized reporting across accounts, subscriptions and projects.</p>
+<p>A CNAPP or CSPM platform can help correlate misconfigurations and prioritize exposed assets, although coverage, permissions and remediation depth vary. Feed high-value events into the SIEM and establish cloud-specific response playbooks for compromised credentials, public data exposure and destructive administrative changes. Test whether responders can identify the affected tenant, owner and blast radius without hunting through three consoles.</p>
+<p>Track the percentage of cloud assets covered by baseline policies, critical findings older than the remediation SLA, privileged identities without strong authentication, unapproved public exposures, logging gaps and expired exceptions. Report these percentages by provider and business owner, not just as one flattering enterprise average. Quarterly control validation and periodic incident exercises will expose where the written policy and deployed reality diverge.</p>
+<p>The end state won’t ever be identical clouds, but mature teams can strive for consistent security outcomes, enforceable guardrails and evidence that leadership can defend to auditors and the board.</p>
+<p id="sec-end-3138">Dave Shackleford is founder and principal consultant at Voodoo Security, as well as a SANS analyst, instructor and course author, and GIAC technical director.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="tech-mahindra-and-google-cloud-expand-strategic-partnership-to-sc-277.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Mahindra and Google Cloud Expand Strategic Partnership to Scale Agentic AI Across Global Enterprises</a></li><li><a href="influxdata-unveils-general-availability-of-influxdb-3-cloud-on-mi-2856.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">InfluxData Unveils General Availability of InfluxDB 3 Cloud on Microsoft Azure and AWS</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b1936ec31814770801821c9c74b542d&amp;url=https%3a%2f%2fwww.techtarget.com%2fnews%2fhow-to-enforce-consistent-security-across-aws-azure-and-google-cloud%2f876667%2f&amp;c=17329979282046948938&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="anthropic-tries-to-block-claude-ai-from-being-used-to-crack-secur-3139.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #3139. Anthropic tries to block Claude AI from being used to c</a></div>
+        <div><a href="the-story-of-running-6-local-ais-simultaneously-on-a-mac-studio-t-3137.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #3137. The story of running 6 local AIs simultaneously on a Ma &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="influxdata-unveils-general-availability-of-influxdb-3-cloud-on-mi-2856.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2856. InfluxData Unveils General Availability of InfluxDB 3 Cloud on Microsoft Azure and AWS
+        </a>
+        
+        <a href="snapsoft-announces-three-year-strategic-collaboration-agreement-w-2059.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2059. SnapSoft Announces Three-Year Strategic Collaboration Agreement with AWS to Accelerate Cloud and AI Innovation Across North America
+        </a>
+        
+        <a href="tech-mahindra-and-google-cloud-expand-strategic-partnership-to-sc-277.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #277. Tech Mahindra and Google Cloud Expand Strategic Partnership to Scale Agentic AI Across Global Enterprises
+        </a>
+        
+        <a href="cloudflare-and-nebius-to-integrate-security-into-ai-cloud-3002.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3002. Cloudflare and Nebius to integrate security into AI cloud
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="industry-news-trump-media-stock-is-down-about-92-since-inaugurati-3224.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3224. Industry News: Trump Media Stock Is Down About 92% Since Inauguration Week Despite Trump Telling a 60 Minutes Reporter &#x27;You Should’ve Had Stock’</a></li><li style="margin-bottom:5px;"><a href="industry-news-trumps-crypto-and-truth-social-bets-shed-33-billion-3223.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3223. Industry News: Trump’s Crypto and Truth Social Bets Shed $3.3 Billion in 2026</a></li><li style="margin-bottom:5px;"><a href="trump-medias-25-billion-bitcoin-bet-unravels-as-crypto-crash-eras-3222.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3222. Trump Media&#x27;s $2.5 billion Bitcoin bet unravels as crypto crash erases billions in market value</a></li><li style="margin-bottom:5px;"><a href="traffic-at-us-retail-real-estate-seen-nearing-or-at-pre-pandemic--3221.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3221. Traffic at U.S. Retail Real Estate Seen Nearing or at Pre-Pandemic Levels</a></li><li style="margin-bottom:5px;"><a href="no-timeline-for-return-of-online-shopping-at-australias-largest-s-3220.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3220. &#x27;No timeline&#x27; for return of online shopping at Australia&#x27;s largest supermarket after cyber-attack</a></li><li style="margin-bottom:5px;"><a href="cftc-moves-to-shield-crypto-developers-as-clarity-act-stalls-in-s-3219.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3219. CFTC Moves to Shield Crypto Developers as Clarity Act Stalls in Senate</a></li><li style="margin-bottom:5px;"><a href="industry-news-allianz-renewable-energy-boom-brings-new-generation-3218.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3218. Industry News: Allianz: Renewable energy boom brings new generation of risks</a></li><li style="margin-bottom:5px;"><a href="nab-outage-bank-says-no-evidence-of-data-breach-amid-cyberattack-3217.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3217. NAB outage: Bank says no evidence of data breach amid cyberattack</a></li><li style="margin-bottom:5px;"><a href="arpit-kapoor-advancing-enterprise-ai-through-data-science-and-hum-3216.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3216. Arpit Kapoor: Advancing Enterprise AI Through Data Science and Human-Centred Innovation</a></li><li style="margin-bottom:5px;"><a href="apple-is-still-hovering-within-3-of-an-all-time-high-despite-the--3215.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3215. Apple Is Still Hovering Within 3% of an All-Time High Despite the Nasdaq Correction. Here’s How Many Shares You’d Need to Earn $1,000 a Year in Dividends.</a></li><li style="margin-bottom:5px;"><a href="abhik-chakraborty-on-turning-enterprise-ai-into-business-value-ag-3214.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3214. Abhik Chakraborty on Turning Enterprise AI into Business Value: Agentic AI, EV Charging and Intelligent Automation</a></li><li style="margin-bottom:5px;"><a href="inspira-enterprise-partners-with-rubrik-to-scale-and-speed-organi-3213.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3213. Inspira Enterprise Partners with Rubrik to Scale and Speed Organizations&#x27; Cyber Resilience</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

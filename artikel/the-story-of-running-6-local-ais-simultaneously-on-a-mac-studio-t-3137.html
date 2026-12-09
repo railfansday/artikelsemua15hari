@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The story of running 6 local AIs simultaneously on a Mac Studio to avoid worrying about cloud AI usage limits</title>
+    <meta name="description" content="—A record of an approximately 1.76 million yen investment and processing 55,000 requests in about 3 days—. I run a tax accountant office in Kagoshima, and ">
+    <meta name="keywords" content="story, running, local, simultaneously, studio, avoid">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua15hari/artikel/the-story-of-running-6-local-ais-simultaneously-on-a-mac-studio-t-3137.html">
+    <meta property="og:title" content="The story of running 6 local AIs simultaneously on a Mac Studio to avoid worrying about cloud AI usage limits">
+    <meta property="og:description" content="—A record of an approximately 1.76 million yen investment and processing 55,000 requests in about 3 days—. I run a tax accountant office in Kagoshima, and ">
+    <meta property="og:image" content="https://assets.st-note.com/production/uploads/images/346878113/rectangle_large_type_2_7e8d70f4b1eec7f0db797eef6c081d13.jpeg?fit=bounds&quality=85&width=1280">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua15hari/artikel/the-story-of-running-6-local-ais-simultaneously-on-a-mac-studio-t-3137.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "The story of running 6 local AIs simultaneously on a Mac Studio to avoid worrying about cloud AI usage limits", "image": ["https://assets.st-note.com/production/uploads/images/346878113/rectangle_large_type_2_7e8d70f4b1eec7f0db797eef6c081d13.jpeg?fit=bounds&quality=85&width=1280"], "datePublished": "2026-12-09T01:33:00", "dateModified": "2026-12-09T11:09:09.013069", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua15hari/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua15hari/artikel/the-story-of-running-6-local-ais-simultaneously-on-a-mac-studio-t-3137.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua15hari/"}, {"@type": "ListItem", "position": 2, "name": "AI & Tech", "item": "https://railfansday.github.io/artikelsemua15hari/category-ai-tech.html"}, {"@type": "ListItem", "position": 3, "name": "The story of running 6 local AIs simultaneously on a Mac Studio to avoid worrying about cloud AI usage limits", "item": "https://railfansday.github.io/artikelsemua15hari/artikel/the-story-of-running-6-local-ais-simultaneously-on-a-mac-studio-t-3137.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding The story of running 6 local AIs simultaneously on a Mac Studio to avoid worryin?", "acceptedAnswer": {"@type": "Answer", "text": "—A record of an approximately 1.76 million yen investment and processing 55,000 requests in about 3 days—."}}, {"@type": "Question", "name": "What are the key details about The story of running 6 local AIs simultaneously on a Mac Studio to avoid worryin?", "acceptedAnswer": {"@type": "Answer", "text": "I run a tax accountant office in Kagoshima, and recently, we have been busily creating the tools we use in the office ourselves."}}]}</script>
+    <meta property="article:section" content="AI &amp; Tech">
+    <meta property="article:published_time" content="2026-12-09T01:33:00">
+    <meta property="article:modified_time" content="2026-12-09T11:09:09.013069">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="The story of running 6 local AIs simultaneously on a Mac Studio to avoid worrying about cloud AI usage limits">
+    <meta name="twitter:description" content="—A record of an approximately 1.76 million yen investment and processing 55,000 requests in about 3 days—. I run a tax accountant office in Kagoshima, and ">
+    <meta name="twitter:image" content="https://assets.st-note.com/production/uploads/images/346878113/rectangle_large_type_2_7e8d70f4b1eec7f0db797eef6c081d13.jpeg?fit=bounds&quality=85&width=1280">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-ai-tech.html" class="cat-badge">AI & Tech</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>The story of running 6 local AIs simultaneously on a Mac Studio to avoid worrying about cloud AI usage limits</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 09 Dec 2026 &bull; ⏱️ 11 min read (2148 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=The story of running 6 local AIs simultaneously on a Mac Studio to avoid worrying about cloud AI usage limits%20https://railfansday.github.io/artikelsemua15hari/artikel/the-story-of-running-6-local-ais-simultaneously-on-a-mac-studio-t-3137.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=The story of running 6 local AIs simultaneously on a Mac Studio to avoid worrying about cloud AI usage limits&url=https://railfansday.github.io/artikelsemua15hari/artikel/the-story-of-running-6-local-ais-simultaneously-on-a-mac-studio-t-3137.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>—A record of an approximately 1.76 million yen investment and processing 55,000 requests in about 3 days—.</li><li style='margin-bottom:6px;'>I run a tax accountant office in Kagoshima, and recently, we have been busily creating the tools we use in the office ourselves.</li><li style='margin-bottom:6px;'>Many of you are likely familiar with cloud AIs like ChatGPT and Claude.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-3137"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-3137"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-3137"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="The story of running 6 local AIs simultaneously on a Mac Studio to avoid worrying about cloud AI usage limits" loading="lazy" src="https://assets.st-note.com/production/uploads/images/346878113/rectangle_large_type_2_7e8d70f4b1eec7f0db797eef6c081d13.jpeg?fit=bounds&amp;quality=85&amp;width=1280" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-3137">—A record of an approximately 1.76 million yen investment and processing 55,000 requests in about 3 days—.</p>
+<p>I run a tax accountant office in Kagoshima, and recently, we have been busily creating the tools we use in the office ourselves.</p>
+<p>Many of you are likely familiar with cloud AIs like ChatGPT and Claude.</p>
+<p>Not only can they write text and conduct research, but now they can also write programs to build tools.</p>
+<p>However, when you build all the tools in your office using cloud development AIs like Claude Code, you hit a wall.</p>
+<p>Your usage limit, or what is known as "tokens," decreases with every use, and once you reach the cap, everything stops dead.</p>
+<p>Having your work come to a halt when you are "just a little bit away from finishing" is quietly stressful.</p>
+<p>On the other hand, if you give instructions bit by bit while worrying about your usage limit, you aren't really taking advantage of the benefits of AI.</p>
+<p>So, I bought one Mac Studio and decided to run AI on the office machines as much as I possibly could.</p>
+<p>If you use a "local AI" that runs on your own machine, you don't consume any cloud tokens no matter how much you run it.</p>
+<p>In this article, I will write about how much and how fast it is actually running, the honest truth about quality and rework, and even the tax system used for purchasing this machine, all based on actual measurement records.</p>
+<p>I purchased one Mac Studio (M5 Ultra, 256GB memory).</p>
+<p>The price was approximately 1.76 million yen including tax (purchased at the Apple Store).</p>
+<p>It is quite expensive for a computer, but memory is very important when running local AI.</p>
+<p>This is because the larger the memory, the more large AI models you can run simultaneously.</p>
+<p>What I am running inside this Mac Studio is an open model that anyone can use called "Qwen4" (official name Qwen4-35B-A3B).</p>
+<p>It is not running in the cloud on the other side of the internet, but inside the machine on my office desk.</p>
+<p>As for what I am building, it is a tool that allows AI to read from and write to the payroll and accounting software used in our office.</p>
+<p>I am also building several other small tools for use within the office.</p>
+<p>At the moment, I am running separate AIs for payroll development and accounting development, and for the implementation work of writing programs, I am running up to 6 instances (6 tasks) simultaneously.</p>
+<p>You might think, "Isn't AI running on your own machine slow?".</p>
+<p>So, first, I measured a benchmark for speed.</p>
+<p>The speed at which AI writes text or code is expressed in "tokens per second." A token is the unit by which AI counts characters.</p>
+<p>In the test on December 5th, the following results were obtained.</p>
+<p>When running only 1 instance: approximately 220 tokens per second.</p>
+<p>When running 8 instances simultaneously: approximately 123 tokens per second per instance (about 56% of the speed when running only 1).</p>
+<p>Even when running 8 instances simultaneously, each instance is achieving more than half the speed.</p>
+<p>In total, this means that much more work is being processed than when running only one instance.</p>
+<p>So, how many instances can be increased before it gets faster? In the early hours of December 8th, I measured it with the same problem.</p>
+<p>1 instance only: 309 tokens per second.</p>
+<p>8 instances simultaneously: 550 tokens per second in total.</p>
+<p>36 instances simultaneously: 566 tokens per second in total.</p>
+<p>Even if you increase the number of instances, the total hits a ceiling at around 550 tokens per second.</p>
+<p>This seems to be roughly the limit of this single machine.</p>
+<p>By the way, I tried measuring with a different way of running it (a different engine), but it was slow, with 230 for one and 370 total for eight, so I am sticking with the current method.</p>
+<p>Let's look at some figures that are a bit closer to actual development.</p>
+<p>Sources indicate that these are measured values counted from the logs of the system running the AI for about four and a half minutes, from 11:01 PM to 11:05 PM on the night of December 8th. At this time, five instances were running simultaneously for payroll development.</p>
+<p>Requests completed in 4.5 minutes: 80.</p>
+<p>Industry observers note that total output tokens: approx. 64,000 (averaging about 240 tokens per second).</p>
+<p>Speed per request: median of 87 tokens per second (20 for slow instances, 545 for fast ones).</p>
+<p>In a recent development, input read per request: average of approx. 128,000 tokens (source code, specifications, and previous interactions).</p>
+<p>Hearing that the input is about 128,000 tokens might sound heavy, but about 98% of that is handled by reusing (caching) what was read previously.</p>
+<p>Because of this, the wait time from making a request until the AI starts writing is about 0.5 seconds at the median.</p>
+<p>In the records for the same day, there was also an instance where one unit produced 692 tokens per second.</p>
+<p>So, how much volume is processed when running it continuously for several days?</p>
+<p>I counted the records for both payroll and accounting combined for about three days, from the night of December 5th to the night of December 8th.</p>
+<p>Requests completed: approx. 55,000.</p>
+<p>Amount written by AI (output): approx. 54 million tokens.</p>
+<p>Recent findings suggest that amount read by AI (input): approx. 7.06 billion tokens (of which about 98% is cache).</p>
+<p>Peak hourly average: approx. 316 tokens per second (for payroll only).</p>
+<p>If we assume this volume was processed using Claude's cloud-based pay-as-you-go API, what would it cost based on the official rates?</p>
+<p id="sec-mid-3137">The rates per 1 million tokens are $4 for input on the high-end model (Claude Opus 5.5) and $2 for the mid-range model (Claude Sonnet 5.5), $20 and $10 for output, $0.20 and $0.10 for cache reads, and cache writes are 1.25 times the input cost.</p>
+<p>Calculating with this, it comes out to approximately $3,100 for the high-end Claude Opus 5.5 and approximately $1,550 for the mid-range Claude Sonnet 5.5.</p>
+<p>However, there are a few key points to note regarding this comparison.</p>
+<p>Industry observers note that first, since the way characters are counted (tokens) differs for each AI, the amounts will not be exactly the same. Also, if you use a smarter model like Claude, the amount of interaction itself should decrease because there is less rework. Furthermore, I actually use Claude on a flat-rate subscription rather than pay-as-you-go, and the records for payroll include requests for other purposes as well.</p>
+<p>Therefore, I do not intend to claim that this is exactly 'how much I saved'.</p>
+<p>I would like you to view this merely as a 'rough order of magnitude' for the scale of work if it were run in the cloud.</p>
+<p>Reading this far, you might think that 'local AI can do anything,' but it is not that simple.</p>
+<p>On December 6th, I compared them using a problem similar to tax accountant work.</p>
+<p>First is creating documents summarizing financial statement figures.</p>
+<p>Qwen4 finished in 28 minutes and 25 seconds, and all 40 items of the yen-unit reconciliation matched. However, there were 3 errors in the explanatory text.</p>
+<p>When I had the cloud's high-end model (Claude Opus 5.5) do the same problem, it finished in 15.4 minutes and had 1 error.</p>
+<p>Next, when I had them solve 10 financial statement check questions, Qwen4 got 7 correct.</p>
+<p>Sources indicate that and for the 5 tax questions, it got 0 correct. Even when I gave it tools to look up laws and regulations, it still got 0 correct.</p>
+<p>Qwen4 is good at writing programs and gathering numbers, but it is difficult to use in situations where mistakes are not allowed (emotionally speaking).</p>
+<p>That is precisely why I use Qwen4 for building office tools (programming) rather than for tax judgments.</p>
+<p>Even in tool building, Qwen4 is not perfect. In fact, there is a lot of rework.</p>
+<p>From December 1st to the 8th, there were 212 changes completed and incorporated in the development of tools to connect with payroll software.</p>
+<p>Among these, if you compare the number of times corrections were requested during review (per item), the difference becomes clear.</p>
+<p>Another local AI I used before: 0.51 times.</p>
+<p>Qwen4 is about three times that of the other AIs.</p>
+<p>Admittedly, during the period I was using Qwen4, there were many heavy corrections, such as those regarding the safety of writing to accounting and payroll software, so there is an aspect where the weight of the work was not uniform.</p>
+<p>Also, there were 8 cases where it 'broke what it had fixed before'.</p>
+<p>When I investigated the causes, the breakdown was as follows (one case had two overlapping causes).</p>
+<p>Omissions in instructions from the supervisor: 4 cases.</p>
+<p>Half of them were due to a lack of instructions from Claude, the coordinator.</p>
+<p>I realize that quality is determined not only by the AI's skill but also by how I give instructions.</p>
+<p>Presently, I have clearly defined the roles for each AI.</p>
+<p>Claude handles the 'coordination,' which involves deciding what to build, writing specifications, and assigning tasks.</p>
+<p>Local Qwen4 handles the 'implementation,' which involves actually writing and fixing code.</p>
+<p>For the 'review' phase, I first use two or three instances of Qwen to review from different perspectives.</p>
+<p>Furthermore, for the risky parts—like rewriting or deleting actual data—I have Codex (an AI from another organization) check it once before integrating it.</p>
+<p>This is because the same AI is prone to the same oversights, so I want to have someone other than the creator look at it.</p>
+<p>By the way, I only run a large number of cloud-based Claude instances to build things all at once on days right before my usage limit resets, thinking, 'If it's going to be left over anyway, I might as well use it up.' Normally, I just have Qwen4 run everything.</p>
+<p>Even if there is a lot of rework, if you can run it as many times as you want without worrying about tokens, you can just catch it in the final review.</p>
+<p>I feel that being able to accept that is the greatest strength of local AI. This is, of course, only if you are developing tools for your own use.</p>
+<p>Lastly, as a tax accountant, I will touch briefly on the tax system.</p>
+<p>For this Mac Studio, I submitted an investment blueprint under the 'Profitability Enhancement Equipment (Type B)' category of the Tax System for Strengthening Small and Medium Enterprise Management.</p>
+<p>The plan is to shift operations to local AI and reduce cloud AI usage fees.</p>
+<p>After confirmation by the Bureau of Economy, Trade and Industry, the Management Innovation Strategy was certified on December 1, 2026.</p>
+<p>Since I am a sole proprietor, the legal basis is Article 10-5-3 of the Act on Special Measures Concerning Taxation (for corporations, it is Article 42-12-4, and the wording regarding deduction rates, etc., is different).</p>
+<p>To summarize the key points of the provision, it applies to small and medium-sized businesses filing blue returns that have received certification for a Management Innovation Strategy.</p>
+<p>For equipment and fixtures, the requirement is to acquire latest items with an acquisition cost of 400,000 yen or more per unit and begin using them for business, with the period running until March 31, 2027.</p>
+<p>The preferential treatment allows you to choose between immediate depreciation (you can specially depreciate the amount remaining after subtracting the ordinary depreciation from the acquisition cost, allowing you to expense the full acquisition cost in that year) or a tax credit (deducting 10% of the acquisition cost from your income tax).</p>
+<p>The tax credit is capped at 20% of the pre-adjustment business income tax for that year, and any amount that cannot be fully deducted due to the cap can be carried over to the following year.</p>
+<p>This time, I chose the tax credit rather than immediate depreciation.</p>
+<p>Note that if you change the number of units or the price of the equipment included in your strategy, you must complete the change procedures before purchasing the machinery.</p>
+<p>In a recent development, actually, I submitted the plan for multiple units and included the unreleased models at an estimated price, so I intend to properly verify the procedures before buying the next ones. The Mac Studio M5 Ultra 512GB model was more expensive than expected so...</p>
+<p>To avoid any misunderstanding, I am not saying that you should "use AI to save on taxes.".</p>
+<p>I simply correctly utilized available systems for the investment required to run office tasks using AI.</p>
+<p>Being freed from the days of working while worrying about cloud AI limits, and having an environment where multiple AIs run simultaneously right at my desk, is more comfortable than I had imagined.</p>
+<p id="sec-end-3137">I hope this serves as a useful reference for fellow professionals and business owners who are struggling with building their own tools.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="what-the-different-cloud-icons-mean-on-your-mac-files-1704.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">What the different cloud icons mean on your Mac files</a></li><li><a href="cloud-download-vs-local-reinstall-which-to-choose-on-windows-11-1341.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Cloud Download vs Local Reinstall: Which To Choose On Windows 11</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b1936d46dfc40a2b0f573b6881b3def&amp;url=https%3a%2f%2fnote.com%2fkentaro_ajisaka%2fn%2fn80e230ec92ef%3fhl%3den&amp;c=16106178168199484482&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="how-to-enforce-consistent-security-across-aws-azure-and-google-cl-3138.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #3138. How to enforce consistent security across AWS, Azure an</a></div>
+        <div><a href="ai-startup-bigged-thinks-brands-need-better-creative-on-meta-3136.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #3136. AI Startup Bigged Thinks Brands Need Better Creative On &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="what-the-different-cloud-icons-mean-on-your-mac-files-1704.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1704. What the different cloud icons mean on your Mac files
+        </a>
+        
+        <a href="cloud-download-vs-local-reinstall-which-to-choose-on-windows-11-1341.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1341. Cloud Download vs Local Reinstall: Which To Choose On Windows 11
+        </a>
+        
+        <a href="latest-update-reducing-ai-tokens-with-output-distillation-the-sto-3208.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3208. Latest Update: Reducing AI tokens with "Output Distillation" — The story of creating fastsh-linux
+        </a>
+        
+        <a href="microsofts-brad-smith-asks-congress-for-ai-safety-law-making-clou-3184.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3184. Microsoft’s Brad Smith Asks Congress for AI Safety Law Making Cloud Providers Screen Compute Buyers
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="industry-news-trump-media-stock-is-down-about-92-since-inaugurati-3224.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3224. Industry News: Trump Media Stock Is Down About 92% Since Inauguration Week Despite Trump Telling a 60 Minutes Reporter &#x27;You Should’ve Had Stock’</a></li><li style="margin-bottom:5px;"><a href="industry-news-trumps-crypto-and-truth-social-bets-shed-33-billion-3223.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3223. Industry News: Trump’s Crypto and Truth Social Bets Shed $3.3 Billion in 2026</a></li><li style="margin-bottom:5px;"><a href="trump-medias-25-billion-bitcoin-bet-unravels-as-crypto-crash-eras-3222.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3222. Trump Media&#x27;s $2.5 billion Bitcoin bet unravels as crypto crash erases billions in market value</a></li><li style="margin-bottom:5px;"><a href="traffic-at-us-retail-real-estate-seen-nearing-or-at-pre-pandemic--3221.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3221. Traffic at U.S. Retail Real Estate Seen Nearing or at Pre-Pandemic Levels</a></li><li style="margin-bottom:5px;"><a href="no-timeline-for-return-of-online-shopping-at-australias-largest-s-3220.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3220. &#x27;No timeline&#x27; for return of online shopping at Australia&#x27;s largest supermarket after cyber-attack</a></li><li style="margin-bottom:5px;"><a href="cftc-moves-to-shield-crypto-developers-as-clarity-act-stalls-in-s-3219.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3219. CFTC Moves to Shield Crypto Developers as Clarity Act Stalls in Senate</a></li><li style="margin-bottom:5px;"><a href="industry-news-allianz-renewable-energy-boom-brings-new-generation-3218.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3218. Industry News: Allianz: Renewable energy boom brings new generation of risks</a></li><li style="margin-bottom:5px;"><a href="nab-outage-bank-says-no-evidence-of-data-breach-amid-cyberattack-3217.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3217. NAB outage: Bank says no evidence of data breach amid cyberattack</a></li><li style="margin-bottom:5px;"><a href="arpit-kapoor-advancing-enterprise-ai-through-data-science-and-hum-3216.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3216. Arpit Kapoor: Advancing Enterprise AI Through Data Science and Human-Centred Innovation</a></li><li style="margin-bottom:5px;"><a href="apple-is-still-hovering-within-3-of-an-all-time-high-despite-the--3215.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3215. Apple Is Still Hovering Within 3% of an All-Time High Despite the Nasdaq Correction. Here’s How Many Shares You’d Need to Earn $1,000 a Year in Dividends.</a></li><li style="margin-bottom:5px;"><a href="abhik-chakraborty-on-turning-enterprise-ai-into-business-value-ag-3214.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3214. Abhik Chakraborty on Turning Enterprise AI into Business Value: Agentic AI, EV Charging and Intelligent Automation</a></li><li style="margin-bottom:5px;"><a href="inspira-enterprise-partners-with-rubrik-to-scale-and-speed-organi-3213.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3213. Inspira Enterprise Partners with Rubrik to Scale and Speed Organizations&#x27; Cyber Resilience</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
