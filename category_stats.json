@@ -1,20 +1,21 @@
 {
-  "generated_at": "2026-12-11T01:54:16.324022",
-  "total_articles": 4124,
+  "generated_at": "2026-12-11T17:22:32.855925",
+  "total_articles": 4440,
   "by_category": {
-    "Business & Policy": 376,
-    "General": 1270,
-    "AI & Tech": 1612,
-    "Gadgets": 167,
-    "EV & Auto": 330,
-    "Hardware & Chips": 369
+    "AI & Tech": 1724,
+    "General": 1385,
+    "Business & Policy": 398,
+    "EV & Auto": 362,
+    "Gadgets": 181,
+    "Hardware & Chips": 390
   },
   "top_sources": {
-    "Bing": 3963,
-    "TechCrunch": 81,
-    "The Verge": 58,
-    "Yahoo": 6,
+    "Bing": 4263,
+    "TechCrunch": 87,
+    "The Verge": 65,
+    "Yahoo": 8,
     "Note": 2,
+    "Newsweek": 1,
     "Cyberguy": 1,
     "Nypost": 1,
     "Foreignpolicyjournal": 1,
@@ -23,7 +24,6 @@
     "CNBC": 1,
     "Aljazeera": 1,
     "Moneycontrol": 1,
-    "Malaysiakini": 1,
-    "Jamaicaobserver": 1
+    "Malaysiakini": 1
   }
 }
