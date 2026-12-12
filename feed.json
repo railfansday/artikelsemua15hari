@@ -5,333 +5,333 @@
   "feed_url": "https://railfansday.github.io/artikelsemua15hari/feed.json",
   "items": [
     {
-      "id": "4440",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-metas-ai-glasses-kiosk-lands-at-mall-of-america-as-tr-4440.html",
-      "title": "Tech Report: Meta's AI Glasses Kiosk Lands at Mall of America as Trust in the Tech Slides",
-      "content_text": "Sources indicate that mall of America has a upcoming tenant pitching the future of eyewear: a kiosk called Meta Lab, tucked near Nickelodeon Universe, where shoppers can try on Meta's full lineup of AI-powered glasses. The Bloomington location opened as the company's 14th dedicated Meta Lab in the country, arriving just as a fresh national survey indicates Americans growing more skeptical of artificial intelligence overall. Mall of America declared the opening in a press release, describing Meta",
-      "image": "https://img.hoodline.com/2026/12/meta-s-ai-glasses-kiosk-lands-at-mall-of-america-as-trust-in-the-tech-slides.webp",
-      "date_published": "2026-12-11T15:18:25.000Z",
+      "id": "4618",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/japanese-insurance-mutual-invests-in-climate-adaption-bond-4618.html",
+      "title": "Japanese insurance mutual invests in climate adaption bond",
+      "content_text": "Japan’s National Mutual Insurance Federation of Agricultural Cooperatives, Zenkyoren, has invested US$70m (JPY11.1bn, £54bn) in the first Climate Adaptation Bond issued by the International Fund for Agricultural Development (IFAD). The bond has been created to support efforts to strengthen climate resilience among smallholder farmers and rural communities in developing countries. The investment represents the entire issuance of the 10-year bond, which was announced at COP31 last month. It is the",
+      "image": "https://www.thenews.coop/wp-content/uploads/2026/12/Zenkyoren-invests-USD-70-mn-in-world-first-rural-climate-adaptation-bond-AdobeStock_183084181.jpg",
+      "date_published": "2026-12-11T22:13:03+00:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4617",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/orjson-flaws-let-hackers-forge-admin-tokens-in-python-4617.html",
+      "title": "orjson Flaws Let Hackers Forge Admin Tokens In Python",
+      "content_text": "It has been revealed that critical unpatched flaws in orjson, a popular Python library, can let attackers execute code and steal sensitive data. The library handles JSON data and records over 238 million downloads every month. Moreover, about 3,000 packages depend on it directly, while roughly 17,000 more rely on it indirectly. Security firm Trail of Bits discovered the flaws on July 25, 2026, and OpenAI researchers independently found the same issues. In total, the researchers documented five v",
+      "image": "https://www.techjuice.pk/wp-content/uploads/2026/12/unpatched-orjson-flaws-let-attackers-run-code-on-python-apps-techjuice-266856.jpg",
+      "date_published": "2026-12-12T10:37:00+00:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4616",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/openai-to-finalise-investment-roadmap-for-ai-data-centres-in-tela-4616.html",
+      "title": "OpenAI to finalise investment roadmap for AI, data centres in Telangana",
+      "content_text": "OpenAI to firm up Telangana investment plan for AI, data centre infrastructure (Photo: Reuters). AI research and deployment tech giant OpenAI would finalise and formalise a massive investment roadmap for Telangana in AI Computing and Datacentre Infrastructure. The state government and OpenAI would also explore setting up a partnership to collaboratively build a next generation of Digital Security suite for governments and businesses, to be developed in partnership with other tech leaders. These ",
+      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/10/thumb/fitandfill/1200X628/1794301863-2366.JPG",
+      "date_published": "2026-12-12T17:56:20+05:30",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "4439",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/industry-news-bq-wickes-and-travis-perkins-websites-shut-in-appar-4439.html",
-      "title": "Industry News: B&Q, Wickes and Travis Perkins websites shut in apparent cyber-attack",
-      "content_text": "The websites of three of Britain’s biggest DIY retailers have been shut down after what appears to be a coordinated cyber-attack. On Friday, the B&Q, Wickes and Travis Perkins websites were inaccessible for browsing or transactions, showing only holding messages. Sources indicate that travis Perkins’s website said it was “down for maintenance to improve our site and your experience”. However, it has confirmed it is “among a number of organisations named in related claims made by a cybercriminal ",
-      "image": "https://hermes.media.static.aol.com/media/2026/12/11/6abb3123-3e00-3190-817a-ce5dd1deaff0/1eb1f210-4ccc-4b5a-aa98-75dfd5fbf376.jpg",
-      "date_published": "2026-12-11T08:19:00",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4438",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/vktx-stock-cools-overnight-after-abbvie-buyout-buzz-fuels-rally-r-4438.html",
-      "title": "VKTX Stock Cools Overnight After AbbVie Buyout Buzz Fuels Rally: Retail Bulls Brush Off Director’s $3M Sale Proposal",
-      "content_text": "Shares of Viking Therapeutics (VKTX) slipped overnight late Thursday after surging nearly 31% in two days on speculation that AbbVie (ABBV) could buy the obesity drug developer, but retail bulls took a director’s proposed $3 million share sale in stride because he had put the initiative in place months before the rally. VKTX stock surged nearly 16% on Thursday to close at $40.39, bringing its weekly gain to 17% and putting it on track for a third straight week of gains. Viking director Charles A",
-      "image": "https://news.stocktwits-cdn.com/large_viking_fc92506daa.jpg",
-      "date_published": "2026-12-10T17:26:00",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "4437",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/3-retail-stocks-poised-to-ride-the-holiday-spending-wave-into-202-4437.html",
-      "title": "3 Retail Stocks Poised to Ride the Holiday Spending Wave Into 2027",
-      "content_text": "Sources indicate that the 2026 holiday shopping season is shaping up to be a crucial test of consumer resilience and retailers' ability to sustain growth heading into 2027. Despite persistent inflationary pressures, elevated borrowing costs and stretched household budgets, consumers continue to prioritize festive purchases while remaining selective about discretionary spending. The National Retail Federation (NRF) projects holiday retail sales during November and December to increase 4.2% year o",
-      "image": "https://s.yimg.com/lo/mysterio/api/c3a335f3a3e67c44e677006531defc5eb98ebb29daa60359717a5724c7d9f5ad/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2F96a12a9a671382f0089902f1a4dc6551.jpg_up.jpg",
-      "date_published": "2026-12-11T05:41:00",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4436",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/wall-street-quant-strategies-find-new-life-in-booming-247-crypto--4436.html",
-      "title": "Wall Street quant strategies find new life in booming 24/7 crypto derivatives market",
-      "content_text": "Crypto traders are finding fresh ways to speculate even as the broader digital-asset market languishes: betting on South Korean memory-chip stocks while Seoul sleeps, trading crude oil through the weekend and taking leveraged positions in companies yet to go public. Now Wall Street trading firms and crypto-native specialists are staking out territory in this fast-growing market for derivatives known as perpetual futures. Some are dusting off old arbitrage strategies. Others are putting their exp",
-      "image": "https://images.moneycontrol.com/static-mcnews/2026/12/20261211130430_wall-street-trading-new.png",
-      "date_published": "2026-12-11T05:06:00",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "4435",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/kick-off-2027-with-january-online-mega-sessions-at-the-risk-insur-4435.html",
-      "title": "Kick Off 2027 with January Online MEGA Sessions at The Risk & Insurance Education Alliance",
-      "content_text": "This Partner Perspective is part of a series brought to you by Risk & Insurance Education Alliance. Four opportunities for Alliance Designees to expand their expertise and stay ahead of evolving insurance industry challenges. A fresh year brings new opportunities to strengthen your expertise, explore emerging industry developments, and stay current on the complications shaping insurance and risk management. The Risk & Insurance Education Alliance (The Alliance) kicks off 2027 with four Online ME",
-      "image": "https://www.insurancejournal.com/img/social/opengraph/ij-social-default-1200x630.png",
-      "date_published": "2026-12-11T10:00:49+00:00",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4434",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-travel-insurance-explained-what-every-traveller-shoul-4434.html",
-      "title": "Tech Report: Travel Insurance Explained: What Every Traveller Should Know Before a Trip",
-      "content_text": "Planning a trip involves more than choosing a destination, booking flights, and packing a suitcase. Travellers also need to consider the unexpected situations that could disrupt their plans. Medical emergencies, delayed flights, cancelled bookings, and lost luggage are just some of the challenges that can turn an enjoyable holiday into a stressful experience. In a recent development, this is where travel insurance becomes crucial. It provides financial protection against certain unexpected event",
-      "image": "https://bloximages.chicago2.vip.townnews.com/erienewsnow.com/content/tncms/assets/v3/editorial/e/62/e6278e6d-bbc8-5905-a6f7-9dbde5cbe644/6b1c1e7a51645.preview.jpg?crop=1200%2C630%2C0%2C85",
-      "date_published": "2026-12-11T08:00:00",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4433",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/grandkids-home-for-the-holidays-borrowing-your-car-heres-whose-in-4433.html",
-      "title": "Grandkids Home for the Holidays Borrowing Your Car? Here’s Whose Insurance Pays if They Crash",
-      "content_text": "This post may contain links from our sponsors and affiliates, and Flywheel Publishing may receive compensation for actions taken through them. AAA expects nearly 121.5 million Americans to travel for the year-end holidays, according to a release dated December 9, 2026. Many of those trips end at a grandparent’s house. At some point a grandchild asks to borrow the car for a store run or a night out with old friends. If that grandchild crashes, your policy is usually the first one that pays. In mo",
-      "image": "https://247wallst.com/wp-content/uploads/2026/12/grandkids-home-for-the-holidays-borrowing-your-car-featured-1797008446859.webp",
-      "date_published": "2026-12-11T17:00:49+00:00",
+      "id": "4615",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/tesla-cybercab-deliveries-are-nearing-heres-what-the-fine-print-n-4615.html",
+      "title": "Tesla Cybercab deliveries are nearing, here’s what the fine print notes",
+      "content_text": "Tesla Cybercab goes on sale for $29,990, slated for December deliveries. — Matt Holm (@MattHolm3) December 11, 2026. Sources indicate that mandatory Autonomy Subscription\nOne thing we all knew was that Tesla is requiring a $299 per month “Autonomy Subscription.” Without it, the car will not operate. Over five years, this Autonomy fee can add about $17,000 to ownership, though the car literally drives itself without any manual controls and costs only $29,99. No Transfers\nTesla states in its fine ",
+      "image": "https://www.teslarati.com/wp-content/uploads/2026/04/tesla-cybercab-production-line-gigafactory-1000x600.jpg",
+      "date_published": "2026-12-11T19:57:15+00:00",
       "tags": [
         "EV & Auto"
       ]
     },
     {
-      "id": "4432",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/one-ai-risk-multiple-questionnaires-can-cyber-insurers-find-commo-4432.html",
-      "title": "One AI risk, multiple questionnaires: Can cyber insurers find common ground?",
-      "content_text": "A year ago, cyber underwriters asking about artificial intelligence tended to ask one thing: how are you using it? Now some clients are filling in AI supplemental applications of up to 30 questions, and the forms vary from carrier to carrier. Sources indicate that glyn Thoms (pictured), global FINEX cyber strategy leader at WTW, remarked he had seen five or six insurers introduce their own AI supplemental questionnaires. The shift reflects rapidly developing exposures, but leaves brokers and cli",
-      "image": "https://cdn-res.keymedia.com/cms/images/us/003/0356_639326019667717352.jpg",
-      "date_published": "2026-12-11T10:57:10+00:00",
+      "id": "4614",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/developer-rewrites-counter-strike-2-from-scratch-achieves-a-mind--4614.html",
+      "title": "Developer Rewrites Counter-Strike 2 From Scratch, Achieves A Mind-Blowing 945,000 FPS On A Single NVIDIA GPU",
+      "content_text": "Sources indicate that think your gaming PC is fast because it can run Counter-Strike 2 at several hundred frames per second? Well, developer Elliot Arledge has taken things to an entirely different level, unveiling an independently developed recreation of Valve's popular competitive shooter capable of rendering nearly one million frames per second on a single NVIDIA GPU. However, there's an interesting catch. Dubbed cs2.c, the open-source project recreates Counter-Strike 2's underlying game mech",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-Image-2.jpg",
+      "date_published": "2026-12-12T11:49:42+00:00",
+      "tags": [
+        "Hardware & Chips"
+      ]
+    },
+    {
+      "id": "4613",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-nvidias-latest-geforce-driver-was-eating-my-ssd-ali-4613.html",
+      "title": "Latest Update: Nvidia's latest Geforce driver was eating my SSD alive until I stopped it",
+      "content_text": "Sources indicate that I've always kept a reasonably close eye on my SSD's health, especially since my desktop doubles as a gaming rig, a workstation, and a home server. Between game installations, large file transfers, and the occasional Windows shenanigans, I'm no stranger to seeing the odd burst of heavy writes. In a recent development, however, SSD write activity only makes sense when the drive is actually being put to good use. When there's something quietly hammering it in the background, e",
+      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/nvidia-geforce-rtx-4070-ti-gpu.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-12T12:00:21Z",
+      "tags": [
+        "Hardware & Chips"
+      ]
+    },
+    {
+      "id": "4612",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/nvidia-dlss-5-coming-to-atomic-heart-the-cube-4612.html",
+      "title": "NVIDIA DLSS 5 Coming to Atomic Heart: The CUBE",
+      "content_text": "In a recent development, NVIDIA DLSS 5: NVIDIA has revealed a fresh wave of gaming updates, headlined by DLSS 5 support for the upcoming Atomic Heart: The CUBE. The technology will bring AI-powered image enhancements and performance improvements to GeForce RTX 50 Series graphics cards, GeForce NOW cloud gaming, and RTX Spark systems. Announced on December 10, 2026, the update also introduces a free EXODUS demo, expanded DLSS support for Path of Exile 2 and Assetto Corsa EVO, and additional games",
+      "image": "https://techgenyz.com/wp-content/uploads/2026/12/image-14-3.webp",
+      "date_published": "2026-12-12T17:19:53+05:30",
+      "tags": [
+        "Hardware & Chips"
+      ]
+    },
+    {
+      "id": "4611",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-nvidia-shifts-ai-chip-business-model-moves-to-lease-4611.html",
+      "title": "Latest Update: Nvidia Shifts AI Chip Business Model, Moves To Lease Systems To Prevent Diversion To China",
+      "content_text": "Nvidia is changing how it supplies some of its most advanced artificial intelligence computing systems, moving towards leasing complete hardware systems to overseas cloud providers rather than selling the equipment outright, in a strategy aimed at preventing restricted technology from reaching China. The arrangement, outlined by Chief Executive Officer Jensen Huang, will cover the tech giant’s next-generation Vera Rubin AI systems supplied to regional cloud computing operators. Under the propose",
+      "image": "https://global.ariseplay.com/amg/www.arise.tv/uploads/2025/07/Nvidia-.jpg",
+      "date_published": "2026-12-12T02:05:00",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "4431",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/solera-welcomes-cesvi-mexico-to-the-global-circularity-consortium-4431.html",
-      "title": "Solera Welcomes CESVI Mexico to the Global Circularity Consortium, Setting the Stage for Mexico’s Automotive and Insurance Market Transformation",
-      "content_text": "Solera and CESVI México will work together to advance innovation, build ecosystem readiness for new energy vehicles and accelerate circularity, with plans to bring the Global Circularity Consortium to Mexico in Q1 2027. It has been revealed that MEXICO CITY, Dec. 11, 2026 (GLOBE NEWSWIRE) -- Solera, a global leader in vehicle lifecycle management technology and data, officially welcomed CESVI Mexico to its Global Circularity Consortium (GCC) as a strategic partner as part of the initiative’s exp",
-      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/11/1345947.jpg",
-      "date_published": "2026-12-11T18:26:28+08:00",
+      "id": "4610",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/nvidia-expects-130-billion-quarter-while-federal-agencies-investi-4610.html",
+      "title": "Nvidia expects $130 billion quarter while federal agencies investigate its chip exports",
+      "content_text": "The AI chipmaker disclosed probes by the SEC and the Justice and Commerce departments involving CEO Jensen Huang and export matters. Sat 12 Dec 2026 · 05:22 EST\n·\n                            2 min read. In                                 Technology. Nvidia disclosed Wednesday that three federal agencies are investigating matters tied to CEO Jensen Huang and the company’s chip exports: the SEC, the Justice Department and the Commerce Department. The same company states it expects $130 billion in ",
+      "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/12052219/library-nvidia-expects-130-billion-quarter-while-federal-agencie.jpg",
+      "date_published": "2026-12-12T10:22:24+00:00",
       "tags": [
-        "Business & Policy"
+        "Hardware & Chips"
       ]
     },
     {
-      "id": "4430",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/ais-biggest-blind-spots-may-be-human-made-4430.html",
-      "title": "AI’s Biggest Blind Spots May Be Human-Made",
-      "content_text": "Editor's note: This is AI Impact, Newsweek's weekly newsletter where each week, we will explore how business leaders are unlocking real value through artificial intelligence. Tap or click here to get this newsletter delivered to your inbox. Thanks, as always, for joining me. With winter weather setting in and many of us preparing to travel for the holidays, I hope no one will need to file an insurance claim. But insurance offers an interesting look at what’s required of AI when mistakes can have",
-      "image": "https://assets.newsweek.com/wp-content/uploads/2026/12/GettyImages-179558986.jpg?w=1200&crop=1",
-      "date_published": "2026-12-11T15:50:12",
+      "id": "4609",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-prediction-nvidia-stock-will-be-worth-this-much-by-th-4609.html",
+      "title": "Tech Report: Prediction: Nvidia Stock Will Be Worth This Much by the End of 2031",
+      "content_text": "In a recent development, nvidia (NASDAQ:NVDA) has been one of the greatest wealth creators of the artificial intelligence (AI) era. Its shares have skyrocketed more than 303% over the past five years (as of Dec. 8). According to recent reports, this is despite the brutality of the past two months. The semiconductor stock currently trades 45% off its record, after co-founder Jensen Huang resigned as chief executive officer (CEO), then was reinstated 11 days later. In a recent development, motley ",
+      "image": "https://s.yimg.com/lo/mysterio/api/f6d0020143dd10f0aa66415eb0ce091a1a213b612c30a4d0090d5f92dae32cd2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F1076332bcf7ec5526a97ca0e92fe8037.png",
+      "date_published": "2026-12-12T03:56:00",
+      "tags": [
+        "Hardware & Chips"
+      ]
+    },
+    {
+      "id": "4608",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/my-top-artificial-intelligence-ai-stock-to-buy-in-december-is-thi-4608.html",
+      "title": "My Top Artificial Intelligence (AI) Stock to Buy in December Is This Incredibly Cheap Infrastructure Provider (Hint: It Isn’t Micron or Nvidia)",
+      "content_text": "Micron Technology and Nvidia look like incredible buys given their extremely cheap valuations and impressive growth prospects, but both companies are suffering from poor investor sentiment right now. It has been revealed that while Nvidia is trading near its 52-week low following recent developments at the tech giant, Micron stock has suffered a significant drop amid a potential cooling in memory price growth in 2027. However, there's a safer way for investors to capitalize on the artificial int",
+      "image": "https://s.yimg.com/lo/mysterio/api/b51d1dca0c247dda08d305ac1e9ebb30e17ad080927d23e1c87689624f7cb8b2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F7118077c2f80e3c660b7218e25a5a8b8.jpg",
+      "date_published": "2026-12-12T03:56:00",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "4429",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/apple-pay-launches-in-pakistan-with-local-banks-and-wallets-4429.html",
-      "title": "Apple Pay launches in Pakistan with local banks and wallets",
-      "content_text": "Apple Pay has rolled out in Pakistan, with Faysal Bank, Meezan Bank and UBL among the providers supporting the service at launch. It has been revealed that apple Pay has gone live in Pakistan, allowing iPhone and Apple Watch people to add eligible locally issued cards to Apple Wallet and pay at contactless terminals, in apps and online. Faysal Bank, Meezan Bank and United Bank Limited (UBL) have confirmed support, while JazzCash, Easypaisa and Allied Bank Limited are also reported to be part of ",
-      "image": "https://assets.thepaypers.com/news%20team/one%20logo%20-%20payments%20%2817%29.jpg",
-      "date_published": "2026-12-11T01:54:00",
+      "id": "4607",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/broadcom-just-proved-why-its-a-better-buy-than-nvidia-for-2027-4607.html",
+      "title": "Broadcom Just Proved Why It's a Better Buy Than Nvidia for 2027",
+      "content_text": "By Daniel Foelber – Dec 12, 2026 at 7:03AM EST. 10 stocks we like better than Broadcom ›. Dec. 9 was a significant day for the two biggest names in artificial intelligence (AI). Nvidia (NVDA +1.56%) filed the quarterly report it had delayed on Dec. 4, along with a separate filing that cut CEO Jensen Huang's salary to $1. After the market closed, Broadcom (AVGO +8.72%) reported record results and explained why its custom AI accelerators, called XPUs, continue to take market share from graphics pr",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F5e2d4c8d8b3d524d8f077511bb95b68cff214dde-1439x720.jpg&w=1200&op=resize",
+      "date_published": "2026-12-12T12:03:01Z",
+      "tags": [
+        "Hardware & Chips"
+      ]
+    },
+    {
+      "id": "4606",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/jensen-huang-says-nvidias-vera-rubin-platform-will-generate-40-bi-4606.html",
+      "title": "Jensen Huang Says Nvidia's Vera Rubin Platform Will Generate $40 Billion in Revenue Per Gigawatt, Up From $25 Billion for Grace Blackwell. What That Means for Nvidia's Growth ...",
+      "content_text": "By Geoffrey Seiler – Dec 12, 2026 at 7:07AM EST. 10 stocks we like better than Nvidia ›. Industry observers note that nvidia (NVDA +1.56%) has come under a lot of scrutiny lately following revelations about CEO Jensen Huang's extramarital affair with a suspected Chinese spy, and questions about whether the company was complicit in the sales of its high-end chips to China despite U.S. export bans. While Huang briefly stepped down as CEO before being reinstated by the company's board, questions re",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F74372854f62bf251461904d7211cf8a30d4d81e8-1280x720.png&w=1200&op=resize",
+      "date_published": "2026-12-12T12:07:02Z",
+      "tags": [
+        "Hardware & Chips"
+      ]
+    },
+    {
+      "id": "4605",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/meta-and-nvidia-report-up-to-4x-pytorch-training-speedups-for-mus-4605.html",
+      "title": "Meta and Nvidia report up to 4x PyTorch training speedups for Muse Spark Open",
+      "content_text": "The companies say software tuning and Nvidia's Vera Rubin NVL72 racks combined to speed up training of Meta's 816 billion parameter model. Fri 11 Dec 2026 · 17:20 EST\n·\n                            2 min read. In                                 AI. Industry observers note that meta and Nvidia say they have made PyTorch train Meta’s Muse Spark Open model up to four times faster per GPU on Nvidia’s newest rack systems. PyTorch is better known for being popular than for being fast, so the claim stan",
+      "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/11172019/library-meta-and-nvidia-report-up-to-4x-pytorch-training-speedup.jpg",
+      "date_published": "2026-12-11T22:20:24+00:00",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "4604",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/amazon-presses-oregon-to-scrap-nuclear-ban-ahead-of-2027-session-4604.html",
+      "title": "Amazon Presses Oregon to Scrap Nuclear Ban Ahead of 2027 Session",
+      "content_text": "Amazon is pushing Oregon lawmakers to reconsider the state's nearly 50-year-old ban on nuclear power development, arguing that removing those barriers could help meet the state's clean-energy goals as data center electricity demand grows in the Umatilla Electric Cooperative service area. The tech giant's call comes as Oregon's 2027 legislative session approaches, after lawmakers considered nuclear study bills in recent sessions. Recent findings suggest that shannon Kellogg, Amazon Web Services v",
+      "image": "https://img.hoodline.com/2026/12/amazon-presses-oregon-to-scrap-nuclear-ban-ahead-of-2027-session.webp",
+      "date_published": "2026-12-11T22:04:07.000Z",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4603",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/opinion-openai-anthropic-and-google-have-a-data-network-effect-pe-4603.html",
+      "title": "Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch",
+      "content_text": "The Verge's Nilay Patel said OpenAI, Anthropic and Google have a data network effect, where their products improve as usage grows. Alphabet has the usage, the cash and a stake in Anthropic, but open-weight models on Bedrock make switching easy. Alphabet trades at about 19x forward earnings, below its five-year average of 22x. The Verge editor-in-chief Nilay Patel suggested on Dec. 10 that the AI race may already have its winners. That's good news for Alphabet (GOOG), which owns one of them outri",
+      "image": "https://s.yimg.com/lo/mysterio/api/24f518b53e836af91ee18e9aadf807f14f921a6ecc76bc8bc1dfd2cb3df11e38/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fb456aaa196487003a0ac553799b5ca0c",
+      "date_published": "2026-12-12T03:22:00",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "4602",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/breaking-i-added-a-gta-vi-mini-map-to-android-auto-it-feels-like--4602.html",
+      "title": "Breaking: I added a GTA VI mini map to Android Auto; it feels like I'm driving around Vice City",
+      "content_text": "One of Android's biggest strengths is its customization, yet I've always disliked how restrictive Android Auto's interface feels. The standardization makes sense on the surface — Android Auto offers a simple interface that keeps my eyes on the road. But it also means I often need to resort to workarounds for basic features, like if I want to     watch videos on my Android Auto display while parked. According to recent reports, I've long wished for a way to inject personality into my car's dashbo",
+      "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/12/vicemaps-app-on-android-auto-screen.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-12T11:00:10Z",
       "tags": [
         "Gadgets"
       ]
     },
     {
-      "id": "4428",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/financial-stocks-bet-on-ai-can-it-drive-profitability-in-2027-4428.html",
-      "title": "Financial Stocks Bet on AI: Can it Drive Profitability in 2027?",
-      "content_text": "Recent findings suggest that artificial intelligence (AI) is rapidly changing the way financial institutions operate, with 2026 marking a transition from experimentation to large-scale adoption. Finance firms, especially banks, are increasingly integrating generative and agentic AI into their operations to automate labor-intensive processes, strengthen fraud detection, improve credit underwriting and personalize customer engagement.AI applications are also expanding across investment research, w",
-      "image": "https://s.yimg.com/lo/mysterio/api/ccb5b3fa9d9d679a424f8e90fb5e031828316986fdf967bd987ca96591ebe7e0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2F95985fbd351cc15ddaeb3ac3a12964dc.jpg_up.jpg",
-      "date_published": "2026-12-11T07:10:00",
+      "id": "4601",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/ai-job-market-2026-why-your-degree-still-matters-more-than-chatgp-4601.html",
+      "title": "AI Job Market 2026: Why Your Degree Still Matters More Than ChatGPT",
+      "content_text": "It has been revealed that for many Indian students heading into the 2026–27 placement season, artificial intelligence feels like a looming storm. You use ChatGPT-style tools daily, yet worry there will be “no jobs left” once companies automate everything. Fresh survey data and recruiter insights, however, show a different story, where AI is reshaping fresher roles rather than erasing them. Industry observers note that recent campus and workforce studies suggest AI is now embedded on both sides o",
+      "image": "https://images.careerindia.com/img/2026/12/ai-job-market-2026-essential-skills-fresher-hiring-trends-career-advice_1200x675_1797070063798_.jpg",
+      "date_published": "2026-12-12 15:39:16",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "4427",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-north-america-ai-in-asset-management-market-forecast--4427.html",
-      "title": "Tech Report: North America AI in Asset Management Market Forecast to Reach $10.1 Billion by 2032, Profiling BlackRock, State Street, Bloomberg, LSEG, S&P Global & 5 Other Key Players",
-      "content_text": "Demand for investment automation, predictive analytics, generative AI and advanced risk management is driving adoption across North American asset managers, with the US the largest market and Canada the fastest-growing. It has been revealed that dublin, Dec. 11, 2026 (GLOBE NEWSWIRE) -- \"North America AI in Asset Management Market Size, Share & Industry Analysis Report by Deployment Mode, Technology, Application, Country Outlook and Forecast, 2026-2033\" has been added to ResearchAndMarkets.com's",
-      "image": "https://s.yimg.com/lo/mysterio/api/6ccf2a799eb1d99d0000afc621159db1d5ebad31c9c282d29fdde3757f8458fd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2F93d5b27580f67db722dd7c112e43e8bc.jpg",
-      "date_published": "2026-12-11T08:46:00",
+      "id": "4600",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/hr-and-employment-law-seven-predictions-for-smes-in-2027-4600.html",
+      "title": "HR and employment law – seven predictions for SMEs in 2027",
+      "content_text": "Small business owners are being told to prepare for a busy year ahead in which employment reforms, AI and rising tribunal claims are set to shape how they manage their people. Expect AI use to grow among workforces, tribunal claims to keep climbing and government attention to turn towards sickness absence and youth unemployment. AI makes it quicker and easier for employees to put together grievances and tribunal claims, but more managers are starting to use it themselves for recruitment, insight",
+      "image": "https://www.thehrdirector.com/wp-content/uploads/2026/12/8112180.jpeg",
+      "date_published": "2026-12-11T15:59:00",
       "tags": [
-        "AI & Tech"
+        "Business & Policy"
       ]
     },
     {
-      "id": "4426",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/breaking-europe-ai-in-asset-management-market-size-share-and-fore-4426.html",
-      "title": "Breaking: Europe AI in Asset Management Market Size, Share and Forecast, 2026-2033 | Cloud and Automation Opportunities Fuel 23.6% CAGR, Reaching USD 5 Billion by 2031",
-      "content_text": "Sources indicate that dublin, Dec. 11, 2026 (GLOBE NEWSWIRE) -- \"Europe AI in Asset Management Market Size, Share & Industry Analysis Report by Deployment Mode, Technology, Application, Country Outlook and Forecast, 2026-2033\" has been added to ResearchAndMarkets.com's offering. The Europe AI in asset management market is projected to reach USD 5.0 billion by 2031, expanding at a CAGR of 23.6% during 2026-2033, according to the report. Market growth is being driven by rising adoption of artifici",
-      "image": "https://s.yimg.com/lo/mysterio/api/6ccf2a799eb1d99d0000afc621159db1d5ebad31c9c282d29fdde3757f8458fd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2F93d5b27580f67db722dd7c112e43e8bc.jpg",
-      "date_published": "2026-12-11T08:47:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "4425",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/ai-powered-video-analytics-global-strategic-business-report-2026--4425.html",
-      "title": "AI-Powered Video Analytics - Global Strategic Business Report 2026: Capitalize on 29.6% CAGR and $183.8 Billion Revenue Opportunity by 2032",
-      "content_text": "It has been revealed that dublin, Dec. 11, 2026 (GLOBE NEWSWIRE) -- \"AI-Powered Video Analytics - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. Sources indicate that the global AI-powered video analytics market was valued at US$29.9 billion in 2025 and is projected to reach US$183.8 billion by 2032, expanding at a compound annual growth rate (CAGR) of 29.6%. Market growth is being driven by rising demand for intelligent security systems, real-time op",
-      "image": "https://s.yimg.com/lo/mysterio/api/6ccf2a799eb1d99d0000afc621159db1d5ebad31c9c282d29fdde3757f8458fd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2F93d5b27580f67db722dd7c112e43e8bc.jpg",
-      "date_published": "2026-12-11T06:49:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "4424",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/border-cybersecurity-flaws-exposed-passport-data-of-sam-altman-bi-4424.html",
-      "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
-      "content_text": "Sources indicate that A U.S. researcher has discovered security flaws that appear to have exposed passport scans, biometric data and travel records of dozens of high-profile people, including OpenAI's Sam Altman, Microsoft co-founder Bill Gates, and European royals. Independent security researcher Eaton Zveare mentioned in a blog post on Thursday that he had identified flaws in international border-control systems in Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia and Ghana, enabling him to hack gove",
-      "image": "https://image.cnbcfm.com/api/v1/image/108221821-1762360217252-gettyimages-1212752225-006hacking-010.jpeg?v=1762360234&w=1920&h=1080",
-      "date_published": "2026-12-11T10:58:42+0000",
+      "id": "4599",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/northeastern-students-tune-in-to-educational-demonstrates-for-chi-4599.html",
+      "title": "Northeastern students tune in to educational demonstrates for children",
+      "content_text": "In a recent development, A young altruist combs the beach for washed-up objects that end up being treasures in disguise. A childhood version of a Hindu deity deals with the usual growing pains, and a few outsized complications. A medical prodigy mends broken dolls while sneaking in a lesson on seatbelt safety. All three characters from children’s TV shows turned up for class in the basement of Snell Library earlier this month. “The Magic School Bus” made a pit stop, along with more recent picks ",
+      "image": "https://news.northeastern.edu/wp-content/uploads/2026/12/120726_MM_Media_Parent_Resource_012.jpg",
+      "date_published": "2026-12-12T03:38:58+00:00",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4423",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-this-ai-infrastructure-bottleneck-will-get-bigger-i-4423.html",
-      "title": "Latest Update: This AI Infrastructure Bottleneck Will Get Bigger in 2027. 1 Stock to Buy Hand Over Fist Before It Skyrockets (Hint: It’s Not Micron or Sandisk)",
-      "content_text": "By Harsh Chauhan – Dec 11, 2026 at 9:15AM EST. 10 stocks we like better than Coherent ›. Although a lot of money is being spent to rapidly build artificial intelligence (AI) data centers, a few bottlenecks are hampering the aggressive infrastructure build-out. It has been revealed that memory has been one such bottleneck in recent years. AI chips need to be rapidly fed with large data sets so that they can seamlessly perform training and inference workloads. As a result, faster, larger memory ch",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fa24780014af854721fe1e3060ca3c33ee5dceb09-2168x1382.jpg&w=1200&op=resize",
-      "date_published": "2026-12-11T14:15:02Z",
+      "id": "4598",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/sierra-club-wants-regulatory-redo-for-entergys-meta-data-center-p-4598.html",
+      "title": "Sierra Club wants regulatory redo for Entergy’s Meta data center power intends",
+      "content_text": "In a recent development, A national environmental group argues a latest federal law requires Entergy to start over with its proposal to build seven new gas plants to power Meta's Northeast Louisiana data center operations. (Photo by Wes Muller/Louisiana Illuminator). A national environmental group argues a new federal law requires Entergy to start over with its proposal to build seven new gas plants to power Meta's Northeast Louisiana data center operations. Citing language in the newly passed B",
+      "image": "https://s.yimg.com/lo/mysterio/api/0f2fadb9a42d5315b3f9133b529027182013f8c5caa5fb304de765794b4cd554/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Flouisiana_illuminator_articles_680%2F2ff1bc194dcdae337f73a9b527f1fb66.jpg_up.jpg",
+      "date_published": "2026-12-11T12:44:00",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "4422",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/data-protection-and-recovery-solutions-market-assessment-2026-203-4422.html",
-      "title": "Data Protection and Recovery Solutions Market Assessment 2026-2035 | Ransomware, AI, and Cloud Demand Fuel 13.78% CAGR Through 2035",
-      "content_text": "Dublin, Dec. 11, 2026 (GLOBE NEWSWIRE) -- \"Data Protection and Recovery Solutions Market Size and Share - Growth Analysis Report and Forecast Trends (2026-2035)\" has been added to ResearchAndMarkets.com's offering. The global data protection and recovery solutions market reached USD 10.68 billion in 2025 and is projected to grow at a CAGR of 13.78% from 2026 to 2035, reaching USD 38.84 billion by 2035. Market growth is being driven by ransomware attacks targeting backup infrastructure, expanding",
-      "image": "https://s.yimg.com/lo/mysterio/api/6ccf2a799eb1d99d0000afc621159db1d5ebad31c9c282d29fdde3757f8458fd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2F93d5b27580f67db722dd7c112e43e8bc.jpg",
-      "date_published": "2026-12-11T08:31:00",
+      "id": "4597",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/shopify-stock-just-rallied-more-than-20-in-under-3-weeks-history--4597.html",
+      "title": "Shopify Stock Just Rallied More Than 20% in Under 3 Weeks. History States What Its Other Fast Rallies Led To.",
+      "content_text": "By Daniel Sparks – Dec 12, 2026 at 4:43AM EST. 10 stocks we like better than Shopify ›. Industry observers note that shopify (SHOP +10.31%) stock closed at $123.72 on Nov. 20, its lowest close since early August. Just 11 trading days later, on Dec. 8, the e-commerce software company's shares closed at $150.85, a gain of about 22%. As of this writing, they trade around $146. But a rally that fast isn't latest for this stock. Using Shopify's daily closing prices back to its initial public offering",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fe95fffd813276ec92b70864eb852755686db012d-1290x860.jpg&w=1200&op=resize",
+      "date_published": "2026-12-12T09:43:02Z",
       "tags": [
-        "AI & Tech"
+        "Business & Policy"
       ]
     },
     {
-      "id": "4421",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/esp32-s31-runs-linux-618-and-python-on-a-microcontroller-4421.html",
-      "title": "ESP32-S31 Runs Linux 6.18 And Python On A Microcontroller",
-      "content_text": "The ESP32-S31 brings Linux 6.18, BusyBox and Python 3.12 to microcontroller hardware, with an emulator that lets developers try the system without a physical board. Sources indicate that espressif has demonstrated a full Linux environment running on its ESP32-S31 microcontroller, bringing a conventional operating system and Python interpreter to hardware normally used for embedded firmware. The setup runs Linux 6.18, BusyBox command-line tools and Python 3.12. It also includes an emulator, allow",
-      "image": "https://www.electronicsforu.com/wp-contents/uploads/2026/12/esp32-s31-linux-6-18-microcontroller-python-ai-illustration-ftrd.png",
-      "date_published": "2026-12-11T10:18:13+05:30",
+      "id": "4596",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/five-canadian-seo-agencies-helping-businesses-get-found-online-4596.html",
+      "title": "Five Canadian SEO agencies helping businesses get found online",
+      "content_text": "Wondering why customers aren’t finding your business online? Search algorithms and the growing use of AI tools are changing how people discover local services. These five Toronto SEO agencies help businesses improve their visibility, from local search to AI-powered results. As customers increasingly turn to AI tools to find businesses and online search evolves with AI-powered results, effective SEO now goes beyond keywords and includes advanced AI Search Optimization strategies alongside traditi",
+      "image": "https://nowtoronto.com/wp-content/uploads/2026/12/dNovo-listicle.jpg",
+      "date_published": "2026-12-11T21:00:00+00:00",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4420",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/how-suse-and-nvidia-help-enterprises-build-sovereign-ai-4420.html",
-      "title": "How SUSE and NVIDIA Help Enterprises Build Sovereign AI",
-      "content_text": "NVIDIA, SUSE and BizClik Media's on-demand webinar explores how open-source foundations keep enterprise AI under control. Industry observers note that in an exclusive webinar hosted by BizClik Media on 2 December 2026 – now available to watch on demand – Matt High, Group Broadcast Director at BizClik Media, spoke with Rhys Oxenham, VP & General Manager, AI at SUSE, and Jose Betancourt, Senior Developer Relations Manager - AI Infrastructure at NVIDIA. The session, titled Sovereign AI & Open Sourc",
-      "image": "https://cdn.strapline.io/cdn-cgi/image/f=auto,w=1200/https://cdn.strapline.io/tenantbizclikmedia/images/qiqfvalkkq71jwlo.webp",
-      "date_published": "2026-12-11T16:26:19.000000Z",
+      "id": "4595",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-stock-market-today-dec-11-shopify-jumps-on-strong-hol-4595.html",
+      "title": "Tech Report: Stock Market Today, Dec. 11: Shopify Jumps on Strong Holiday Sales Momentum and Broadening Growth",
+      "content_text": "By Will Healy – Dec 11, 2026 at 4:53PM EST. NASDAQ · As of 4:00 PM ET 12/11/26. Sources indicate that shopify (SHOP +10.31%), a cloud commerce platform for merchants and brands, closed at $161.28, up 10.31%. Friday's gain followed a rebound from Thursday's drop, as investors are watching holiday demand and the next earnings cycle.Trading volume reached 87,4M shares, far above its three-month average of 9.7M shares. Shopify IPO'd in 2015 and has grown 6,200% since going public. S&P 500 (SNPINDEX:",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fe95fffd813276ec92b70864eb852755686db012d-1290x860.jpg&w=1200&op=resize",
+      "date_published": "2026-12-11T21:53:42Z",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "4594",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/best-ai-music-video-generators-in-2027-4594.html",
+      "title": "Best Ai Music Video Generators in 2027",
+      "content_text": "A music video used to mean a crew and a budget most independent artists did not have. Today you can upload a song and get a full video back in minutes, with a vertical teaser for TikTok and a YouTube version made by one person at home. It has been revealed that the tools do different jobs, though. Some start from your song. Others are general AI video generators you can bend toward music if you do the editing yourself. Here are the options worth your time in 2027. Best for: independent musicians",
+      "image": "https://www.gigwise.com/wp-content/uploads/2026/12/a-horizontal-split-screen-media-player-i_b0g6QTu-XjWswoVaux7bxw_midXHOHwToS57xdOZ7ZVlA-scaled-e1797067303899.png",
+      "date_published": "2026-12-12T09:22:40+00:00",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "4419",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/michael-mauboussin-on-ai-were-talking-50-higher-growth-rates-than-4419.html",
-      "title": "Michael Mauboussin on AI: “We’re Talking 50% Higher Growth Rates” Than Ever Before. Can Microsoft and Alphabet Deliver?",
-      "content_text": "Michael Mauboussin mentioned the growth investors now expect from frontier AI companies is about 50% higher than anything in his 75-year database. Analysts expect about 21% a year from Microsoft and 25% from Alphabet, close to their latest quarters' growth. The bigger risk is in the backlogs: OpenAI was about 45% of Microsoft's at the end of 2025 and, per S&P, about half of Oracle's. Industry observers note that alphabet has the cleaner path, Amazon's estimates ask the least, and Oracle's Dec. 1",
-      "image": "https://s.yimg.com/lo/mysterio/api/5ff8edb32da75a77e3b127aa503ec19883c8f70c2e69c0ff123fa220cc848977/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F8c9e7056798c9ac012da7b5314b2bb23",
-      "date_published": "2026-12-11T08:08:00",
+      "id": "4593",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-redion-becomes-fresh-zealands-newest-travel-insurance-4593.html",
+      "title": "Tech Report: Redion becomes Fresh Zealand's newest travel insurance underwriter",
+      "content_text": "Redion will start underwriting travel insurance in Upcoming Zealand on January 5, 2027, after the Reserve Bank of New Zealand (RBNZ) and the Financial Markets Authority (FMA) licensed the former Europ Assistance business, and the change adds a risk-carrier to a market where, according to MoneyHub, only four underwriters stand behind every travel brand. Recent findings suggest that until now, a third-party insurer has underwritten Redion's New Zealand policies. The Flight Centre New Zealand polic",
+      "image": "https://cdn-res.keymedia.com/cms/images/us/025/0356_639326102475415458.jpg",
+      "date_published": "2026-12-12T07:24:29+00:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4592",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/medical-costs-take-52-of-nz-travel-insurance-payouts-1cover-data--4592.html",
+      "title": "Medical costs take 52% of NZ travel insurance payouts, 1Cover data shows",
+      "content_text": "1Cover Travel Insurance released its 2026 Travel Wrap Up for Upcoming Zealand this month, and the report shows that overseas medical costs took 52% of its claim payments between January 1 and November 18, 2026, while the share of travellers under 30 with no insurance on their last overseas trip rose from 23% in 2024 to 28%. Latest Zealand travellers lodged 3,094 claims with the travel insurer over that period, and the US accounted for 23% of payments, up from 16%. 1Cover's Travel Wrap Up puts me",
+      "image": "https://cdn-res.keymedia.com/cms/images/us/025/0356_639326099143186991.jpg",
+      "date_published": "2026-12-12T07:18:42+00:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4591",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/breaking-how-could-spacex-spcx-change-air-travel-with-real-time-l-4591.html",
+      "title": "Breaking: How Could SpaceX (SPCX) Change Air Travel With Real Time Launch Data?",
+      "content_text": "Space Exploration Technologies (NasdaqGS:SPCX) and the Aerospace Safety Institute announced a fresh data sharing agreement for U.S. airspace integration. In a recent development, the collaboration will stream real-time launch and reentry information from SpaceX operations into the U.S. National Airspace System used by airlines and the FAA. This system link is designed to let air traffic controllers schedule and route flights around Starship missions with less disruption to regular traffic. Recen",
+      "image": "https://s.yimg.com/lo/mysterio/api/addcbc1b067287df3ba4030c1844611f7e5b46d9a76d3a28bb33db184b6acbb8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F19a73ab0e19e0a425dcbbab62cc2e0c9.jpg",
+      "date_published": "2026-12-11T15:59:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4590",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/5-more-sci-fi-movies-that-every-gen-x-kid-saw-in-the-1980s-but-ar-4590.html",
+      "title": "5 More Sci-Fi Movies That Every Gen X Kid Saw in the 1980s, But Are Virtually Unwatchable Now",
+      "content_text": "When it comes to sci-fi, while every decade has some truly legendary movies, there really is nothing quite like the 1980s. The decade saw a wide range of stories, encompassing everything from the rise of cyberpunk and bigger-budget spectacles that took the genre mainstream to mashups with other genres and more unique tales. It was a decade when practical effects started to merge with technological ones with even more advancements, and the future felt closer than ever before. It’s a decade that g",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2025/10/mac-and-me.jpg?resize=2000,1125",
+      "date_published": "2026-12-12T10:44:00+00:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4589",
+      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/coinbase-ceo-brian-armstrong-claims-bitcoin-could-become-ais-pref-4589.html",
+      "title": "Coinbase CEO Brian Armstrong Claims Bitcoin Could Become AI's Preferred Currency — Echoes Elon Musk's Energy Thesis",
+      "content_text": "Armstrong stated that AI systems can access Bitcoin's open-source algorithms and code to assess trustworthy monetary systems. Armstrong mentioned an ongoing \"cryptography arms race\" and asserted that AI is speeding up this trend rather than initiating it. He suggested that companies with advanced technology and AI integration will gain a competitive edge in the evolving market, urging legacy businesses to adapt to these changes. Coinbase (COIN) CEO Brian Armstrong said Bitcoin (BTC) could be the",
+      "image": "https://s.yimg.com/lo/mysterio/api/b9f9fcd804600ba24b9ad956a7afe631a9e2b89f19c72c902e5599968a04c25b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F5ef71901f4fd6bf504c2e2a4e58679aa.jpg",
+      "date_published": "2026-12-11T15:59:00",
       "tags": [
         "AI & Tech"
-      ]
-    },
-    {
-      "id": "4418",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/openai-adds-us-shopping-option-for-merchandise-made-with-chatgpt--4418.html",
-      "title": "OpenAI adds US shopping option for merchandise made with ChatGPT Images",
-      "content_text": "Users in the US can now order physical products printed with fresh designs created inside ChatGPT, with Fourthwall handling fulfillment. Fri 11 Dec 2026 · 11:26 EST\n·\n                            2 min read. In                                 AI. Industry observers note that openAI is letting ChatGPT people turn their AI-generated art into physical merchandise. The firm has added a US shopping option for ordering designs and products made with ChatGPT Images, a change flagged by TestingCatalog. S",
-      "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/11112648/library-openai-adds-us-shopping-option-for-merchandise-made-with.jpg",
-      "date_published": "2026-12-11T16:26:56+00:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "4417",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/thai-consumers-ask-chatgpt-for-fortunes-hyrox-training-and-boiled-4417.html",
-      "title": "Thai consumers ask ChatGPT for fortunes, HYROX training and boiled egg recipes",
-      "content_text": "OpenAI’s 2026 report draws on anonymised, aggregated usage samples from seven Asia-Pacific countries, finding that weekly ChatGPT users in Thailand grew by more than 40% year on year. Thai users are turning to ChatGPT for a wide range of everyday interests, from personal fortune readings and HYROX training advice to recipes for boiled eggs, according to a newly introduced OpenAI report. The report, 2026 in ChatGPT, examines usage samples from Thailand, Singapore, Indonesia, Australia, South Kore",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/fb350c58-fe47-4554-a8d6-e13388444620.png",
-      "date_published": "2026-12-11T19:17:05+07:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "4416",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/top-cryptographers-urge-anthropic-and-openai-to-reopen-models-for-4416.html",
-      "title": "Top Cryptographers Urge Anthropic and OpenAI to Reopen Models for Crypto Security Research",
-      "content_text": "Sources indicate that several prominent cryptographers, including Martin Hellman, Dan Boneh, and Bruce Schneier, jointly sent an open letter to Anthropic and OpenAI, urging the two AI giants to restore access to their more advanced AI models. Both companies still offer their models, but restrictions announced earlier in the month block encryption-breaking work defenders consider vital. The researchers published their open letter on December 11, urging Anthropic and OpenAI to grant them access to",
-      "image": "https://coingape.com/wp-content/uploads/2026/12/Top-Cryptographers-Urge-Anthropic-and-OpenAI-to-Reopen-Models-for-Crypto-Security-Research-1-1224x689.png",
-      "date_published": "2026-12-11T15:49:12+00:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "4415",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/terminated-tesla-spacex-deal-exposes-musks-reliance-on-china-4415.html",
-      "title": "Terminated Tesla-SpaceX deal exposes Musk’s reliance on China",
-      "content_text": "Valuation disputes may have derailed Elon Musk’s bid to merge Tesla and SpaceX, but the deal’s collapse leaves a bigger question hanging over the billionaire’s empire: how to untangle Tesla’s reliance on China. While disagreements over valuation officially sank the proposed tie-up, the breakdown leaves Tesla exposed to the geopolitical and competitive pressures that a merger was meant to cushion, according to analysts. Following a 10.4 per cent plunge on Monday that wiped about US$168 billion of",
-      "image": "https://apicms.thestar.com.my/uploads/images/2026/12/11/4255456.jpg",
-      "date_published": "2026-12-11T23:10:00.000Z",
-      "tags": [
-        "EV & Auto"
-      ]
-    },
-    {
-      "id": "4414",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/industry-news-tesla-stock-dropped-after-the-spacex-merger-was-cal-4414.html",
-      "title": "Industry News: Tesla Stock Dropped After the SpaceX Merger Was Called Off. It's Still Overvalued.",
-      "content_text": "By Marc Guberti – Dec 10, 2026 at 10:00PM EST. 10 stocks we like better than Tesla ›. Recent findings suggest that tesla (TSLA +0.12%) and Space Exploration Technologies (SPCX +1.72%) officially called off their merger this week. That news sent Tesla down by more than 10%, but even with that drop, the stock still looks incredibly overvalued. Promises about Cybercabs and humanoid robots have not materialized quite yet. Uncertainty about those products, plus Tesla's current valuation, suggests tha",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fda2f3f67ecf7e0bf275cf279ecbcda38ac785bb6-1290x860.jpg&w=1200&op=resize",
-      "date_published": "2026-12-11T03:00:02Z",
-      "tags": [
-        "EV & Auto"
-      ]
-    },
-    {
-      "id": "4413",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-elon-musk-admits-tesla-is-rushing-cybercab-sales-just-4413.html",
-      "title": "Tech Report: Elon Musk Admits Tesla Is Rushing Cybercab Sales Just to Make Marques Brownlee Shave His Head",
-      "content_text": "Musk tied Tesla’s invite-only $29,990 Cybercab launch to a head-shaving bet with YouTuber MKBHD, but mandatory fees and software gaps complicate the win. According to recent reports, A YouTube personality’s haircut bet, by Elon Musk’s own admission, helped set the launch timing for Tesla’s first Tesla Robotaxi sales. At a December 3 shareholder meeting, Musk told shareholders, “There’s a certain bet made by a certain individual,” according to Electrek. “And I do hate losing bets.”. Sources indic",
-      "image": "https://www.gadgetreview.com/wp-content/uploads/elon-2.jpg",
-      "date_published": "2026-12-11T08:17:00",
-      "tags": [
-        "EV & Auto"
-      ]
-    },
-    {
-      "id": "4412",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/musk-tesla-is-building-towards-100gwyear-of-solar-its-fresh-1345--4412.html",
-      "title": "Musk: Tesla Is “Building Towards 100GW/Year” of Solar. Its Fresh 1,345-Acre Texas Site Notes He Means It",
-      "content_text": "Tesla has bought 1,345 acres in Fort Bend County, Texas, for a proposed solar factory, days after Elon Musk wrote that Tesla is building toward 100GW a year of solar capacity. The reported $10 billion factory is now a cost Tesla holders should start to model. At that scale, Tesla would be a US rival to First Solar, and a customer or a rival for Corning's solar business. Analysts already expect Tesla's free cash flow to turn negative in 2026, so the 2027 capex guidance due in late January is the ",
-      "image": "https://s.yimg.com/lo/mysterio/api/c02354260f975e7096c0faadf168c183ee71cd7048dc4915f0bcd8d2e0ce674d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fe5ddc5fb57a88a5a0fa87e625cc00f58",
-      "date_published": "2026-12-11T08:31:00",
-      "tags": [
-        "EV & Auto"
-      ]
-    },
-    {
-      "id": "4411",
-      "url": "https://railfansday.github.io/artikelsemua15hari/artikel/breaking-the-tesla-spacex-merger-is-off-or-is-it-4411.html",
-      "title": "Breaking: The Tesla-SpaceX Merger Is Off. Or Is It?",
-      "content_text": "By Ryan Vanzo – Dec 11, 2026 at 10:45AM EST. 10 stocks we like better than Space Exploration Technologies ›. It has been revealed that the biggest merger in corporate history died before the opening bell on Dec. 7. Or maybe it just went to sleep. In a filing that morning, Tesla (TSLA +0.12%) noted its special committee and the one at Space Exploration Technologies Corp. (SPCX +1.72%) could not agree on terms, \"including among other things, with respect to valuation.\". Tesla dissolved its committ",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fb156559f968b7f6313da602641e73518b16397a4-1280x854.png&w=1200&op=resize",
-      "date_published": "2026-12-11T15:45:02Z",
-      "tags": [
-        "EV & Auto"
       ]
     }
   ]

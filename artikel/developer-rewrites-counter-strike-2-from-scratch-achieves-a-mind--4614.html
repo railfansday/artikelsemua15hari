@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Developer Rewrites Counter-Strike 2 From Scratch, Achieves A Mind-Blowing 945,000 FPS On A Single NVIDIA GPU</title>
+    <meta name="description" content="Sources indicate that think your gaming PC is fast because it can run Counter-Strike 2 at several hundred frames per second? Well, developer Elliot Arledge">
+    <meta name="keywords" content="developer, rewrites, counter, strike, scratch, achieves">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua15hari/artikel/developer-rewrites-counter-strike-2-from-scratch-achieves-a-mind--4614.html">
+    <meta property="og:title" content="Developer Rewrites Counter-Strike 2 From Scratch, Achieves A Mind-Blowing 945,000 FPS On A Single NVIDIA GPU">
+    <meta property="og:description" content="Sources indicate that think your gaming PC is fast because it can run Counter-Strike 2 at several hundred frames per second? Well, developer Elliot Arledge">
+    <meta property="og:image" content="https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-Image-2.jpg">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua15hari/artikel/developer-rewrites-counter-strike-2-from-scratch-achieves-a-mind--4614.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Developer Rewrites Counter-Strike 2 From Scratch, Achieves A Mind-Blowing 945,000 FPS On A Single NVIDIA GPU", "image": ["https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-Image-2.jpg"], "datePublished": "2026-12-12T11:49:42+00:00", "dateModified": "2026-12-12T12:27:35.171701", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua15hari/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua15hari/artikel/developer-rewrites-counter-strike-2-from-scratch-achieves-a-mind--4614.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua15hari/"}, {"@type": "ListItem", "position": 2, "name": "Hardware & Chips", "item": "https://railfansday.github.io/artikelsemua15hari/category-hardware-chips.html"}, {"@type": "ListItem", "position": 3, "name": "Developer Rewrites Counter-Strike 2 From Scratch, Achieves A Mind-Blowing 945,000 FPS On A Single NVIDIA GPU", "item": "https://railfansday.github.io/artikelsemua15hari/artikel/developer-rewrites-counter-strike-2-from-scratch-achieves-a-mind--4614.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Developer Rewrites Counter-Strike 2 From Scratch, Achieves A Mind-Blowing 945,00?", "acceptedAnswer": {"@type": "Answer", "text": "Sources indicate that think your gaming PC is fast because it can run Counter-Strike 2 at several hundred frames per second? Well, developer Elliot Arledge has taken things to an entirely different level, unveiling an independently developed recreation of Valve's popular competitive shooter capable "}}, {"@type": "Question", "name": "What are the key details about Developer Rewrites Counter-Strike 2 From Scratch, Achieves A Mind-Blowing 945,00?", "acceptedAnswer": {"@type": "Answer", "text": "Dubbed cs2.c, the open-source project recreates Counter-Strike 2's underlying game mechanics and rendering engine using C, C++, and NVIDIA's CUDA technology, allowing the GPU to handle thousands of independent game environments in parallel."}}]}</script>
+    <meta property="article:section" content="Hardware &amp; Chips">
+    <meta property="article:published_time" content="2026-12-12T11:49:42+00:00">
+    <meta property="article:modified_time" content="2026-12-12T12:27:35.171701">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Developer Rewrites Counter-Strike 2 From Scratch, Achieves A Mind-Blowing 945,000 FPS On A Single NVIDIA GPU">
+    <meta name="twitter:description" content="Sources indicate that think your gaming PC is fast because it can run Counter-Strike 2 at several hundred frames per second? Well, developer Elliot Arledge">
+    <meta name="twitter:image" content="https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-Image-2.jpg">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-hardware-chips.html" class="cat-badge">Hardware & Chips</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">📈 Bullish</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Developer Rewrites Counter-Strike 2 From Scratch, Achieves A Mind-Blowing 945,000 FPS On A Single NVIDIA GPU</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 12 Dec 2026 &bull; ⏱️ 2 min read (486 words, 📖 Standard, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Developer Rewrites Counter-Strike 2 From Scratch, Achieves A Mind-Blowing 945,000 FPS On A Single NVIDIA GPU%20https://railfansday.github.io/artikelsemua15hari/artikel/developer-rewrites-counter-strike-2-from-scratch-achieves-a-mind--4614.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Developer Rewrites Counter-Strike 2 From Scratch, Achieves A Mind-Blowing 945,000 FPS On A Single NVIDIA GPU&url=https://railfansday.github.io/artikelsemua15hari/artikel/developer-rewrites-counter-strike-2-from-scratch-achieves-a-mind--4614.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Sources indicate that think your gaming PC is fast because it can run Counter-Strike 2 at several hundred frames per second?</li><li style='margin-bottom:6px;'>Dubbed cs2.c, the open-source project recreates Counter-Strike 2's underlying game mechanics and rendering engine using C, C++, and NVIDIA's CUDA technology, allowing the GPU to handle thousands of independent game environments in parallel.</li><li style='margin-bottom:6px;'>Recent findings suggest that unveiled by Arledge on X, the project supports seven competitive maps, 492 different 3D models, and recreates the original game's movement, weapon recoil, and grenade physics.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-4614"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-4614"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-4614"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Developer Rewrites Counter-Strike 2 From Scratch, Achieves A Mind-Blowing 945,000 FPS On A Single NVIDIA GPU" loading="lazy" src="https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-Image-2.jpg" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-4614">Sources indicate that think your gaming PC is fast because it can run Counter-Strike 2 at several hundred frames per second? Well, developer Elliot Arledge has taken things to an entirely different level, unveiling an independently developed recreation of Valve's popular competitive shooter capable of rendering nearly one million frames per second on a single NVIDIA GPU. However, there's an interesting catch.</p>
+<p>Dubbed cs2.c, the open-source project recreates Counter-Strike 2's underlying game mechanics and rendering engine using C, C++, and NVIDIA's CUDA technology, allowing the GPU to handle thousands of independent game environments in parallel.</p>
+<p>Recent findings suggest that unveiled by Arledge on X, the project supports seven competitive maps, 492 different 3D models, and recreates the original game's movement, weapon recoil, and grenade physics. It even features a custom ray-traced renderer that leverages the dedicated hardware inside NVIDIA's RTX GPUs through OptiX 9.</p>
+<p>Using a single NVIDIA RTX PRO 6000 Blackwell GPU, the developer recorded the following aggregate rendering performance:.</p>
+<p>It has been revealed that as impressive as those figures are, the developer isn't actually playing Counter-Strike 2 at 945,000 FPS. Instead, the figure represents the combined rendering throughput of numerous independent game environments at a tiny resolution of just 64 × 64 pixels.</p>
+<p>According to the project's benchmark documentation, this translates into the equivalent of 29,519 simultaneous Dust2 simulations operating at 32 FPS, with each environment requiring approximately 16 KB of dedicated video memory, excluding shared game assets.</p>
+<p>Interestingly, the developer also used recordings of actual professional Counter-Strike 2 matches from the CounterStrike-1K dataset to compare and refine the visual accuracy of his custom renderer.</p>
+<p id="sec-mid-4614">While gamers would undoubtedly love to see even a fraction of those performance figures materialize in their favorite titles, the project's real potential arguably lies in artificial intelligence.</p>
+<p>It has been revealed that training AI agents to play video games requires an enormous amount of experience. Rather than having an AI learn by playing one match at a time, projects such as cs2.c could allow thousands of virtual players to accumulate experience simultaneously, potentially accelerating training considerably.</p>
+<p>The entire project is available under the permissive MIT license, with no proprietary Valve assets or source code included. Those looking to experiment with actual Counter-Strike 2 maps must provide the game files from their own Steam installation.</p>
+<p>Although this won't magically make the version of Counter-Strike 2 installed on your gaming PC run at a million FPS, it offers a fascinating demonstration of what modern GPUs can accomplish when software is designed from the ground up to exploit their parallel processing capabilities.</p>
+<p>News Sources: Elliot Arledge (X), GitHub.</p>
+<p>About the author:  Sebastian Castellanos is a data scientist by education and training. He's also deeply passionate about PC gaming hardware and software. He has recently started writing technical articles and guides on Wccftech about PC hardware, games and mods.</p>
+<p id="sec-end-4614">See more of Wccftech on Google
+
+ Add to favorites.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="latest-update-nvidia-quietly-rewrites-china-warnings-as-chip-smug-3425.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Latest Update: Nvidia Quietly Rewrites China Warnings as Chip Smuggling Draws Scrutiny</a></li><li><a href="breaking-nvidia-dlss-isnt-the-only-nintendo-switch-2-secret-weapo-3198.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Breaking: NVIDIA DLSS Isn’t The Only Nintendo Switch 2 Secret Weapon, As NDSR Upscaling Offsets Its Performance Cost To Deliver 4K, 60 FPS Gameplay</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b1d3db4b26947a39a766abf43830289&amp;url=https%3a%2f%2fwccftech.com%2fdeveloper-rewrites-counter-strike-2-from-scratch-achieves-a-mind-blowing-945000-fps-on-a-single-nvidia-gpu%2f&amp;c=3890679849198727174&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="tesla-cybercab-deliveries-are-nearing-heres-what-the-fine-print-n-4615.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #4615. Tesla Cybercab deliveries are nearing, here’s what the </a></div>
+        <div><a href="latest-update-nvidias-latest-geforce-driver-was-eating-my-ssd-ali-4613.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #4613. Latest Update: Nvidia&#x27;s latest Geforce driver was eatin &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="latest-update-nvidia-quietly-rewrites-china-warnings-as-chip-smug-3425.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3425. Latest Update: Nvidia Quietly Rewrites China Warnings as Chip Smuggling Draws Scrutiny
+        </a>
+        
+        <a href="breaking-nvidia-dlss-isnt-the-only-nintendo-switch-2-secret-weapo-3198.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3198. Breaking: NVIDIA DLSS Isn’t The Only Nintendo Switch 2 Secret Weapon, As NDSR Upscaling Offsets Its Performance Cost To Deliver 4K, 60 FPS Gameplay
+        </a>
+        
+        <a href="nvidia-manages-to-squeeze-a-whopping-89500-tokenssec-per-gpu-out--2938.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2938. NVIDIA Manages To Squeeze A Whopping 89,500 Tokens/Sec Per GPU Out Of Amazon’s 1.1T Ergo On Vera Rubin NVL72
+        </a>
+        
+        <a href="nvidias-game-ready-gpu-driver-version-62147-seemingly-causing-mas-2874.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2874. NVIDIA’s Game Ready GPU Driver Version 621.47 Seemingly Causing Massive Performance Drops In CPU-Limited 1% Lows, Testing Reveals An 18% Difference In 16 Games
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="japanese-insurance-mutual-invests-in-climate-adaption-bond-4618.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4618. Japanese insurance mutual invests in climate adaption bond</a></li><li style="margin-bottom:5px;"><a href="orjson-flaws-let-hackers-forge-admin-tokens-in-python-4617.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4617. orjson Flaws Let Hackers Forge Admin Tokens In Python</a></li><li style="margin-bottom:5px;"><a href="openai-to-finalise-investment-roadmap-for-ai-data-centres-in-tela-4616.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4616. OpenAI to finalise investment roadmap for AI, data centres in Telangana</a></li><li style="margin-bottom:5px;"><a href="tesla-cybercab-deliveries-are-nearing-heres-what-the-fine-print-n-4615.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4615. Tesla Cybercab deliveries are nearing, here’s what the fine print notes</a></li><li style="margin-bottom:5px;"><a href="developer-rewrites-counter-strike-2-from-scratch-achieves-a-mind--4614.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4614. Developer Rewrites Counter-Strike 2 From Scratch, Achieves A Mind-Blowing 945,000 FPS On A Single NVIDIA GPU</a></li><li style="margin-bottom:5px;"><a href="latest-update-nvidias-latest-geforce-driver-was-eating-my-ssd-ali-4613.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4613. Latest Update: Nvidia&#x27;s latest Geforce driver was eating my SSD alive until I stopped it</a></li><li style="margin-bottom:5px;"><a href="nvidia-dlss-5-coming-to-atomic-heart-the-cube-4612.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4612. NVIDIA DLSS 5 Coming to Atomic Heart: The CUBE</a></li><li style="margin-bottom:5px;"><a href="latest-update-nvidia-shifts-ai-chip-business-model-moves-to-lease-4611.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4611. Latest Update: Nvidia Shifts AI Chip Business Model, Moves To Lease Systems To Prevent Diversion To China</a></li><li style="margin-bottom:5px;"><a href="nvidia-expects-130-billion-quarter-while-federal-agencies-investi-4610.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4610. Nvidia expects $130 billion quarter while federal agencies investigate its chip exports</a></li><li style="margin-bottom:5px;"><a href="tech-report-prediction-nvidia-stock-will-be-worth-this-much-by-th-4609.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4609. Tech Report: Prediction: Nvidia Stock Will Be Worth This Much by the End of 2031</a></li><li style="margin-bottom:5px;"><a href="my-top-artificial-intelligence-ai-stock-to-buy-in-december-is-thi-4608.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4608. My Top Artificial Intelligence (AI) Stock to Buy in December Is This Incredibly Cheap Infrastructure Provider (Hint: It Isn’t Micron or Nvidia)</a></li><li style="margin-bottom:5px;"><a href="broadcom-just-proved-why-its-a-better-buy-than-nvidia-for-2027-4607.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4607. Broadcom Just Proved Why It&#x27;s a Better Buy Than Nvidia for 2027</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
