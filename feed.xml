@@ -7,192 +7,187 @@
     <title>Portal Berita Interaktif - Latest News Feed</title>
     <link>https://railfansday.github.io/artikelsemua15hari/</link>
     <description>Daily curated technology, automotive, and business news.</description>
-    <lastBuildDate>Sat, 12 Dec 2026 12:59:05 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 07:36:17 -0000</lastBuildDate>
     
         <item>
-            <title>Japanese insurance mutual invests in climate adaption bond</title>
-            <link>https://railfansday.github.io/artikelsemua15hari/artikel/japanese-insurance-mutual-invests-in-climate-adaption-bond-4618.html</link>
-            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/japanese-insurance-mutual-invests-in-climate-adaption-bond-4618.html</guid>
-            <description>Japan’s National Mutual Insurance Federation of Agricultural Cooperatives, Zenkyoren, has invested US$70m (JPY11.1bn, £54bn) in the first Climate Adaptation Bond issued by the International Fund for Agricultural Development (IFAD). The bond has been created to support efforts to ...</description>
+            <title>Tech Report: AI data centers may be responsible for hundreds of premature deaths</title>
+            <link>https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-ai-data-centers-may-be-responsible-for-hundreds-of-pr-4755.html</link>
+            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-ai-data-centers-may-be-responsible-for-hundreds-of-pr-4755.html</guid>
+            <description>Most Americans don’t want a data center built in their backyard. A May survey found that 71% opposed building data centers in their community, while another in September found that only 11% actually support building them close by. The concern goes beyond “torturous” noise polluti...</description>
         </item>
         <item>
-            <title>orjson Flaws Let Hackers Forge Admin Tokens In Python</title>
-            <link>https://railfansday.github.io/artikelsemua15hari/artikel/orjson-flaws-let-hackers-forge-admin-tokens-in-python-4617.html</link>
-            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/orjson-flaws-let-hackers-forge-admin-tokens-in-python-4617.html</guid>
-            <description>It has been revealed that critical unpatched flaws in orjson, a popular Python library, can let attackers execute code and steal sensitive data. The library handles JSON data and records over 238 million downloads every month. Moreover, about 3,000 packages depend on it directly,...</description>
+            <title>Gemini “Has Reached More Retail Consumers” Than Any Other Model, per Sebastian Mallaby. OpenAI Can’t Match Alphabet’s Reach</title>
+            <link>https://railfansday.github.io/artikelsemua15hari/artikel/gemini-has-reached-more-retail-consumers-than-any-other-model-per-4754.html</link>
+            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/gemini-has-reached-more-retail-consumers-than-any-other-model-per-4754.html</guid>
+            <description>Sebastian Mallaby indicates Alphabet (GOOG)'s Gemini has reached more consumers than any other AI model, through Search, Android, Gmail and Apple (AAPL:NASDAQ). OpenAI has nothing like that distribution, a risk for its backer, and only one other firm's apps come close. Search &amp; o...</description>
         </item>
         <item>
-            <title>OpenAI to finalise investment roadmap for AI, data centres in Telangana</title>
-            <link>https://railfansday.github.io/artikelsemua15hari/artikel/openai-to-finalise-investment-roadmap-for-ai-data-centres-in-tela-4616.html</link>
-            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/openai-to-finalise-investment-roadmap-for-ai-data-centres-in-tela-4616.html</guid>
-            <description>OpenAI to firm up Telangana investment plan for AI, data centre infrastructure (Photo: Reuters). AI research and deployment tech giant OpenAI would finalise and formalise a massive investment roadmap for Telangana in AI Computing and Datacentre Infrastructure. The state governmen...</description>
+            <title>Tech Report: OpenAI partner aims to buck data centre slump with first UK site</title>
+            <link>https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-openai-partner-aims-to-buck-data-centre-slump-with-fi-4753.html</link>
+            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-openai-partner-aims-to-buck-data-centre-slump-with-fi-4753.html</guid>
+            <description>In a recent development, matthew Field is a Senior Technology Reporter covering the UK tech sector. He has covered social media giants, technology policy and British start-ups for The Telegraph since 2017. He also writes about the space industry. He can be reached at matthew.fiel...</description>
         </item>
         <item>
-            <title>Tesla Cybercab deliveries are nearing, here’s what the fine print notes</title>
-            <link>https://railfansday.github.io/artikelsemua15hari/artikel/tesla-cybercab-deliveries-are-nearing-heres-what-the-fine-print-n-4615.html</link>
-            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/tesla-cybercab-deliveries-are-nearing-heres-what-the-fine-print-n-4615.html</guid>
-            <description>Tesla Cybercab goes on sale for $29,990, slated for December deliveries. — Matt Holm (@MattHolm3) December 11, 2026. Sources indicate that mandatory Autonomy Subscription
-One thing we all knew was that Tesla is requiring a $299 per month “Autonomy Subscription.” Without it, the c...</description>
+            <title>Breaking: OpenAI’s fresh water and power numbers are missing the big picture</title>
+            <link>https://railfansday.github.io/artikelsemua15hari/artikel/breaking-openais-fresh-water-and-power-numbers-are-missing-the-bi-4752.html</link>
+            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/breaking-openais-fresh-water-and-power-numbers-are-missing-the-bi-4752.html</guid>
+            <description>The company states a single ChatGPT query uses a drop of water, but this per-prompt math is hiding the real strain on communities. The company indicates a single ChatGPT query uses a drop of water, but this per-prompt math is hiding the real strain on communities. OpenAI is measu...</description>
         </item>
         <item>
-            <title>Developer Rewrites Counter-Strike 2 From Scratch, Achieves A Mind-Blowing 945,000 FPS On A Single NVIDIA GPU</title>
-            <link>https://railfansday.github.io/artikelsemua15hari/artikel/developer-rewrites-counter-strike-2-from-scratch-achieves-a-mind--4614.html</link>
-            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/developer-rewrites-counter-strike-2-from-scratch-achieves-a-mind--4614.html</guid>
-            <description>Sources indicate that think your gaming PC is fast because it can run Counter-Strike 2 at several hundred frames per second? Well, developer Elliot Arledge has taken things to an entirely different level, unveiling an independently developed recreation of Valve's popular competit...</description>
+            <title>OpenAI makes a massive move to win back ChatGPT fans</title>
+            <link>https://railfansday.github.io/artikelsemua15hari/artikel/openai-makes-a-massive-move-to-win-back-chatgpt-fans-4751.html</link>
+            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/openai-makes-a-massive-move-to-win-back-chatgpt-fans-4751.html</guid>
+            <description>If you pay for ChatGPT, you might have been a bit frustrated with last month's upgrade. According to OpenAI's CEO, Sam Altman, many customers remarked GPT-6.2 Astra, which was released on Nov. 17, was hard to work with and often missed what they were asking for. Recent findings s...</description>
         </item>
         <item>
-            <title>Latest Update: Nvidia's latest Geforce driver was eating my SSD alive until I stopped it</title>
-            <link>https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-nvidias-latest-geforce-driver-was-eating-my-ssd-ali-4613.html</link>
-            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-nvidias-latest-geforce-driver-was-eating-my-ssd-ali-4613.html</guid>
-            <description>Sources indicate that I've always kept a reasonably close eye on my SSD's health, especially since my desktop doubles as a gaming rig, a workstation, and a home server. Between game installations, large file transfers, and the occasional Windows shenanigans, I'm no stranger to se...</description>
+            <title>Tesla Was “Going to Make $8” in 2025, per George Noble, and Made $1.66. Why Trust Today’s Estimates?</title>
+            <link>https://railfansday.github.io/artikelsemua15hari/artikel/tesla-was-going-to-make-8-in-2025-per-george-noble-and-made-166-w-4750.html</link>
+            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/tesla-was-going-to-make-8-in-2025-per-george-noble-and-made-166-w-4750.html</guid>
+            <description>George Noble noted consensus once expected Tesla to earn $8 a share in 2025, but its normalized EPS came in at $1.66. The forecasts missed because margins fell: Tesla's GAAP operating margin dropped from 16.8% in 2022 to 4.6% in 2025, while revenue only grew slowly. Analysts keep...</description>
         </item>
         <item>
-            <title>NVIDIA DLSS 5 Coming to Atomic Heart: The CUBE</title>
-            <link>https://railfansday.github.io/artikelsemua15hari/artikel/nvidia-dlss-5-coming-to-atomic-heart-the-cube-4612.html</link>
-            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/nvidia-dlss-5-coming-to-atomic-heart-the-cube-4612.html</guid>
-            <description>In a recent development, NVIDIA DLSS 5: NVIDIA has revealed a fresh wave of gaming updates, headlined by DLSS 5 support for the upcoming Atomic Heart: The CUBE. The technology will bring AI-powered image enhancements and performance improvements to GeForce RTX 50 Series graphics ...</description>
+            <title>Tech Report: Elon Musk notes Tesla has ‘superhuman vision’ after car navigates through thick fog</title>
+            <link>https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-elon-musk-notes-tesla-has-superhuman-vision-after-car-4749.html</link>
+            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-elon-musk-notes-tesla-has-superhuman-vision-after-car-4749.html</guid>
+            <description>Tesla CEO Elon Musk has praised the electric vehicle maker’s Full Self-Driving (FSD) technology after a social media user shared a video showing a Tesla navigating through dense fog. The driver claimed that although they could barely see the vehicle ahead, Tesla’s driver-assistan...</description>
         </item>
         <item>
-            <title>Latest Update: Nvidia Shifts AI Chip Business Model, Moves To Lease Systems To Prevent Diversion To China</title>
-            <link>https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-nvidia-shifts-ai-chip-business-model-moves-to-lease-4611.html</link>
-            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-nvidia-shifts-ai-chip-business-model-moves-to-lease-4611.html</guid>
-            <description>Nvidia is changing how it supplies some of its most advanced artificial intelligence computing systems, moving towards leasing complete hardware systems to overseas cloud providers rather than selling the equipment outright, in a strategy aimed at preventing restricted technology...</description>
+            <title>Is SpaceX Stock a Buy Now That a Merger With Tesla Is Off the Table?</title>
+            <link>https://railfansday.github.io/artikelsemua15hari/artikel/is-spacex-stock-a-buy-now-that-a-merger-with-tesla-is-off-the-tab-4748.html</link>
+            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/is-spacex-stock-a-buy-now-that-a-merger-with-tesla-is-off-the-tab-4748.html</guid>
+            <description>By Adam Levy – Dec 12, 2026 at 2:30PM EST. 10 stocks we like better than Space Exploration Technologies ›. Space Exploration Technologies (SPCX +3.98%) and Tesla (TSLA +0.37%) terminated their merger talks after the special committees established to discuss terms couldn't reach a...</description>
         </item>
         <item>
-            <title>Nvidia expects $130 billion quarter while federal agencies investigate its chip exports</title>
-            <link>https://railfansday.github.io/artikelsemua15hari/artikel/nvidia-expects-130-billion-quarter-while-federal-agencies-investi-4610.html</link>
-            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/nvidia-expects-130-billion-quarter-while-federal-agencies-investi-4610.html</guid>
-            <description>The AI chipmaker disclosed probes by the SEC and the Justice and Commerce departments involving CEO Jensen Huang and export matters. Sat 12 Dec 2026 · 05:22 EST
-·
-                            2 min read. In                                 Technology. Nvidia disclosed Wednesday tha...</description>
+            <title>Billionaire Abigail Johnson’s Fidelity Reported a $2.3 Trillion 13F Portfolio, and Nvidia Alone Is 9.2% of It</title>
+            <link>https://railfansday.github.io/artikelsemua15hari/artikel/billionaire-abigail-johnsons-fidelity-reported-a-23-trillion-13f--4747.html</link>
+            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/billionaire-abigail-johnsons-fidelity-reported-a-23-trillion-13f--4747.html</guid>
+            <description>Fidelity's $2.3 trillion portfolio leans on mega-cap tech, with Nvidia, Apple and Microsoft together making up 19% of holdings. Nvidia's revenue more than doubled to $116 billion last quarter, beating estimates, with Data Center sales up 110%. Nvidia stock has fallen 31% this yea...</description>
         </item>
         <item>
-            <title>Tech Report: Prediction: Nvidia Stock Will Be Worth This Much by the End of 2031</title>
-            <link>https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-prediction-nvidia-stock-will-be-worth-this-much-by-th-4609.html</link>
-            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-prediction-nvidia-stock-will-be-worth-this-much-by-th-4609.html</guid>
-            <description>In a recent development, nvidia (NASDAQ:NVDA) has been one of the greatest wealth creators of the artificial intelligence (AI) era. Its shares have skyrocketed more than 303% over the past five years (as of Dec. 8). According to recent reports, this is despite the brutality of th...</description>
+            <title>Benefits claimants receive Amazon Prime discount</title>
+            <link>https://railfansday.github.io/artikelsemua15hari/artikel/benefits-claimants-receive-amazon-prime-discount-4746.html</link>
+            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/benefits-claimants-receive-amazon-prime-discount-4746.html</guid>
+            <description>Amazon has launched a half-price Prime subscription for Universal Credit claimants, The Telegraph can reveal. Starting this week, millions of benefit recipients will be able to have their shopping delivered, watch Champions League football and stream Hollywood blockbusters for £4...</description>
         </item>
         <item>
-            <title>My Top Artificial Intelligence (AI) Stock to Buy in December Is This Incredibly Cheap Infrastructure Provider (Hint: It Isn’t Micron or Nvidia)</title>
-            <link>https://railfansday.github.io/artikelsemua15hari/artikel/my-top-artificial-intelligence-ai-stock-to-buy-in-december-is-thi-4608.html</link>
-            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/my-top-artificial-intelligence-ai-stock-to-buy-in-december-is-thi-4608.html</guid>
-            <description>Micron Technology and Nvidia look like incredible buys given their extremely cheap valuations and impressive growth prospects, but both companies are suffering from poor investor sentiment right now. It has been revealed that while Nvidia is trading near its 52-week low following...</description>
+            <title>Tech Report: Forget Microsoft: AMD Has More to Lose if OpenAI Is “the WeWork of AI”</title>
+            <link>https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-forget-microsoft-amd-has-more-to-lose-if-openai-is-th-4745.html</link>
+            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-forget-microsoft-amd-has-more-to-lose-if-openai-is-th-4745.html</guid>
+            <description>OpenAI's enterprise revenue grew just 1% in November and its enterprise product ran 42% behind an internal fourth-quarter target, the Wall Street Journal reported. Coverage focused on Microsoft and Oracle, but AMD has more to lose because OpenAI's 6-gigawatt GPU deal is central t...</description>
         </item>
         <item>
-            <title>Broadcom Just Proved Why It's a Better Buy Than Nvidia for 2027</title>
-            <link>https://railfansday.github.io/artikelsemua15hari/artikel/broadcom-just-proved-why-its-a-better-buy-than-nvidia-for-2027-4607.html</link>
-            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/broadcom-just-proved-why-its-a-better-buy-than-nvidia-for-2027-4607.html</guid>
-            <description>By Daniel Foelber – Dec 12, 2026 at 7:03AM EST. 10 stocks we like better than Broadcom ›. Dec. 9 was a significant day for the two biggest names in artificial intelligence (AI). Nvidia (NVDA +1.56%) filed the quarterly report it had delayed on Dec. 4, along with a separate filing...</description>
+            <title>Billionaire David Booth’s Dimensional Fund Advisors Reported a $551 Billion 13F Portfolio, Led by Nvidia, Apple and Microsoft</title>
+            <link>https://railfansday.github.io/artikelsemua15hari/artikel/billionaire-david-booths-dimensional-fund-advisors-reported-a-551-4744.html</link>
+            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/billionaire-david-booths-dimensional-fund-advisors-reported-a-551-4744.html</guid>
+            <description>This post may contain links from our sponsors and affiliates, and Flywheel Publishing may receive compensation for actions taken through them. In its 13F for the quarter ended Sept. 30, 2026, Dimensional Fund Advisors, the investment firm billionaire David Booth founded in 1981, ...</description>
         </item>
         <item>
-            <title>Jensen Huang Says Nvidia's Vera Rubin Platform Will Generate $40 Billion in Revenue Per Gigawatt, Up From $25 Billion for Grace Blackwell. What That Means for Nvidia's Growth ...</title>
-            <link>https://railfansday.github.io/artikelsemua15hari/artikel/jensen-huang-says-nvidias-vera-rubin-platform-will-generate-40-bi-4606.html</link>
-            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/jensen-huang-says-nvidias-vera-rubin-platform-will-generate-40-bi-4606.html</guid>
-            <description>By Geoffrey Seiler – Dec 12, 2026 at 7:07AM EST. 10 stocks we like better than Nvidia ›. Industry observers note that nvidia (NVDA +1.56%) has come under a lot of scrutiny lately following revelations about CEO Jensen Huang's extramarital affair with a suspected Chinese spy, and ...</description>
+            <title>Cadence Design Systems CEO Sees No AI Spending Impact as Agent Adoption Accelerates</title>
+            <link>https://railfansday.github.io/artikelsemua15hari/artikel/cadence-design-systems-ceo-sees-no-ai-spending-impact-as-agent-ad-4743.html</link>
+            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/cadence-design-systems-ceo-sees-no-ai-spending-impact-as-agent-ad-4743.html</guid>
+            <description>According to recent reports, interested in Cadence Design Systems, Inc.? Here are five stocks we like better. Recent findings suggest that cadence has seen no impact from investor concerns about AI spending. CEO Anirudh Devgan remarked chip-design activity remains resilient; larg...</description>
         </item>
         <item>
-            <title>Meta and Nvidia report up to 4x PyTorch training speedups for Muse Spark Open</title>
-            <link>https://railfansday.github.io/artikelsemua15hari/artikel/meta-and-nvidia-report-up-to-4x-pytorch-training-speedups-for-mus-4605.html</link>
-            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/meta-and-nvidia-report-up-to-4x-pytorch-training-speedups-for-mus-4605.html</guid>
-            <description>The companies say software tuning and Nvidia's Vera Rubin NVL72 racks combined to speed up training of Meta's 816 billion parameter model. Fri 11 Dec 2026 · 17:20 EST
-·
-                            2 min read. In                                 AI. Industry observers note that met...</description>
+            <title>Microsoft President Warns AI Could Disrupt Food, Water and Power Within 60 Days</title>
+            <link>https://railfansday.github.io/artikelsemua15hari/artikel/microsoft-president-warns-ai-could-disrupt-food-water-and-power-w-4742.html</link>
+            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/microsoft-president-warns-ai-could-disrupt-food-water-and-power-w-4742.html</guid>
+            <description>Sources indicate that microsoft president Brad Smith warned that an AI-related cyber incident could disrupt water supplies, food distribution or electricity within 60 days. In an interview published by Fortune on December 10, he identified disruption to essential infrastructure a...</description>
         </item>
         <item>
-            <title>Amazon Presses Oregon to Scrap Nuclear Ban Ahead of 2027 Session</title>
-            <link>https://railfansday.github.io/artikelsemua15hari/artikel/amazon-presses-oregon-to-scrap-nuclear-ban-ahead-of-2027-session-4604.html</link>
-            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/amazon-presses-oregon-to-scrap-nuclear-ban-ahead-of-2027-session-4604.html</guid>
-            <description>Amazon is pushing Oregon lawmakers to reconsider the state's nearly 50-year-old ban on nuclear power development, arguing that removing those barriers could help meet the state's clean-energy goals as data center electricity demand grows in the Umatilla Electric Cooperative servi...</description>
+            <title>Industry News: 12 Underrated Time Travel Movies You Need To See</title>
+            <link>https://railfansday.github.io/artikelsemua15hari/artikel/industry-news-12-underrated-time-travel-movies-you-need-to-see-4741.html</link>
+            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/industry-news-12-underrated-time-travel-movies-you-need-to-see-4741.html</guid>
+            <description>Forget flux capacitors and sports almanacs. Where these underrated time travel movies are going, you don't need mainstream references. This year-hopping corner of cinema may be predominantly dominated by Marty and the Doc's souped-up DeLorean and emotionless machines sent back in...</description>
         </item>
         <item>
-            <title>Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch</title>
-            <link>https://railfansday.github.io/artikelsemua15hari/artikel/opinion-openai-anthropic-and-google-have-a-data-network-effect-pe-4603.html</link>
-            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/opinion-openai-anthropic-and-google-have-a-data-network-effect-pe-4603.html</guid>
-            <description>The Verge's Nilay Patel said OpenAI, Anthropic and Google have a data network effect, where their products improve as usage grows. Alphabet has the usage, the cash and a stake in Anthropic, but open-weight models on Bedrock make switching easy. Alphabet trades at about 19x forwar...</description>
+            <title>Latest Update: Apple’s Space Black 14-Inch M6 MacBook Pro Gets A Flat $200 Off Thanks To Amazon’s Limited-Time Coupon, Get 16GB Unified RAM &amp; A 1TB SSD For $1,799</title>
+            <link>https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-apples-space-black-14-inch-m6-macbook-pro-gets-a-fl-4740.html</link>
+            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-apples-space-black-14-inch-m6-macbook-pro-gets-a-fl-4740.html</guid>
+            <description>Industry observers note that anyone shopping for Apple’s latest 14.2-inch portable workstation without crossing the $1,800 threshold can take advantage of a timely double discount on Amazon right now. For those who don’t know, the Space Black variant of the M6 MacBook Pro is alre...</description>
         </item>
         <item>
-            <title>Breaking: I added a GTA VI mini map to Android Auto; it feels like I'm driving around Vice City</title>
-            <link>https://railfansday.github.io/artikelsemua15hari/artikel/breaking-i-added-a-gta-vi-mini-map-to-android-auto-it-feels-like--4602.html</link>
-            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/breaking-i-added-a-gta-vi-mini-map-to-android-auto-it-feels-like--4602.html</guid>
-            <description>One of Android's biggest strengths is its customization, yet I've always disliked how restrictive Android Auto's interface feels. The standardization makes sense on the surface — Android Auto offers a simple interface that keeps my eyes on the road. But it also means I often need...</description>
+            <title>Projected Neocloud Spending Was Just Slashed by 40%. These 3 AI Stocks Are the Biggest Winners.</title>
+            <link>https://railfansday.github.io/artikelsemua15hari/artikel/projected-neocloud-spending-was-just-slashed-by-40-these-3-ai-sto-4739.html</link>
+            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/projected-neocloud-spending-was-just-slashed-by-40-these-3-ai-sto-4739.html</guid>
+            <description>By Geoffrey Seiler – Dec 12, 2026 at 3:34PM EST. 10 stocks we like better than Space Exploration Technologies ›. It has been revealed that bloomberg Intelligence recently slashed its spending estimates among neocloud providers by 40% through 2030, as a combination of tougher perm...</description>
         </item>
         <item>
-            <title>AI Job Market 2026: Why Your Degree Still Matters More Than ChatGPT</title>
-            <link>https://railfansday.github.io/artikelsemua15hari/artikel/ai-job-market-2026-why-your-degree-still-matters-more-than-chatgp-4601.html</link>
-            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/ai-job-market-2026-why-your-degree-still-matters-more-than-chatgp-4601.html</guid>
-            <description>It has been revealed that for many Indian students heading into the 2026–27 placement season, artificial intelligence feels like a looming storm. You use ChatGPT-style tools daily, yet worry there will be “no jobs left” once companies automate everything. Fresh survey data and re...</description>
+            <title>OpenAI’s new water and power numbers are missing the significant picture</title>
+            <link>https://railfansday.github.io/artikelsemua15hari/artikel/openais-new-water-and-power-numbers-are-missing-the-significant-p-4738.html</link>
+            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/openais-new-water-and-power-numbers-are-missing-the-significant-p-4738.html</guid>
+            <description>The company claims a single ChatGPT query uses a drop of water, but this per-prompt math is hiding the real strain on communities. The organization notes a single ChatGPT query uses a drop of water, but this per-prompt math is hiding the real strain on communities. OpenAI is meas...</description>
         </item>
         <item>
-            <title>HR and employment law – seven predictions for SMEs in 2027</title>
-            <link>https://railfansday.github.io/artikelsemua15hari/artikel/hr-and-employment-law-seven-predictions-for-smes-in-2027-4600.html</link>
-            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/hr-and-employment-law-seven-predictions-for-smes-in-2027-4600.html</guid>
-            <description>Small business owners are being told to prepare for a busy year ahead in which employment reforms, AI and rising tribunal claims are set to shape how they manage their people. Expect AI use to grow among workforces, tribunal claims to keep climbing and government attention to tur...</description>
+            <title>Is Tesla (TSLA) Building A $10 Billion Texas Solar And AI Hub?</title>
+            <link>https://railfansday.github.io/artikelsemua15hari/artikel/is-tesla-tsla-building-a-10-billion-texas-solar-and-ai-hub-4737.html</link>
+            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/is-tesla-tsla-building-a-10-billion-texas-solar-and-ai-hub-4737.html</guid>
+            <description>Tesla (NasdaqGS:TSLA) has acquired 1,345 acres in Fort Bend County, Texas, for a planned US$10b solar manufacturing facility. The group is preparing a large solar installation in the Houston area under the banner of Project Crystal Sun. In parallel, Tesla is expanding its Austin ...</description>
         </item>
         <item>
-            <title>Northeastern students tune in to educational demonstrates for children</title>
-            <link>https://railfansday.github.io/artikelsemua15hari/artikel/northeastern-students-tune-in-to-educational-demonstrates-for-chi-4599.html</link>
-            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/northeastern-students-tune-in-to-educational-demonstrates-for-chi-4599.html</guid>
-            <description>In a recent development, A young altruist combs the beach for washed-up objects that end up being treasures in disguise. A childhood version of a Hindu deity deals with the usual growing pains, and a few outsized complications. A medical prodigy mends broken dolls while sneaking ...</description>
+            <title>10 Popular Used Cars With the Biggest Auction-to-Retail Gap</title>
+            <link>https://railfansday.github.io/artikelsemua15hari/artikel/10-popular-used-cars-with-the-biggest-auction-to-retail-gap-4736.html</link>
+            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/10-popular-used-cars-with-the-biggest-auction-to-retail-gap-4736.html</guid>
+            <description>The used car market offers dealers several opportunities to earn revenue through carefully selected vehicle purchases. One crucial factor is the difference between wholesale auction prices and retail selling prices. This difference, commonly called the auction-to-retail gap, help...</description>
         </item>
         <item>
-            <title>Sierra Club wants regulatory redo for Entergy’s Meta data center power intends</title>
-            <link>https://railfansday.github.io/artikelsemua15hari/artikel/sierra-club-wants-regulatory-redo-for-entergys-meta-data-center-p-4598.html</link>
-            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/sierra-club-wants-regulatory-redo-for-entergys-meta-data-center-p-4598.html</guid>
-            <description>In a recent development, A national environmental group argues a latest federal law requires Entergy to start over with its proposal to build seven new gas plants to power Meta's Northeast Louisiana data center operations. (Photo by Wes Muller/Louisiana Illuminator). A national e...</description>
+            <title>9 Car-Sale Payments Scammers Can Reverse</title>
+            <link>https://railfansday.github.io/artikelsemua15hari/artikel/9-car-sale-payments-scammers-can-reverse-4735.html</link>
+            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/9-car-sale-payments-scammers-can-reverse-4735.html</guid>
+            <description>It has been revealed that selling a car privately can help owners receive a better price than trading it in at a dealership. However, private car sales also carry financial risks, especially when buyers use payment methods that can later be reversed, disputed, or cancelled. Some ...</description>
         </item>
         <item>
-            <title>Shopify Stock Just Rallied More Than 20% in Under 3 Weeks. History States What Its Other Fast Rallies Led To.</title>
-            <link>https://railfansday.github.io/artikelsemua15hari/artikel/shopify-stock-just-rallied-more-than-20-in-under-3-weeks-history--4597.html</link>
-            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/shopify-stock-just-rallied-more-than-20-in-under-3-weeks-history--4597.html</guid>
-            <description>By Daniel Sparks – Dec 12, 2026 at 4:43AM EST. 10 stocks we like better than Shopify ›. Industry observers note that shopify (SHOP +10.31%) stock closed at $123.72 on Nov. 20, its lowest close since early August. Just 11 trading days later, on Dec. 8, the e-commerce software comp...</description>
+            <title>Elon Musk claims Tesla has ‘superhuman vision’ after car navigates through thick fog</title>
+            <link>https://railfansday.github.io/artikelsemua15hari/artikel/elon-musk-claims-tesla-has-superhuman-vision-after-car-navigates--4734.html</link>
+            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/elon-musk-claims-tesla-has-superhuman-vision-after-car-navigates--4734.html</guid>
+            <description>Tesla CEO Elon Musk has praised the electric vehicle maker’s Full Self-Driving (FSD) technology after a social media user shared a video showing a Tesla navigating through dense fog. The driver claimed that although they could barely see the vehicle ahead, Tesla’s driver-assistan...</description>
         </item>
         <item>
-            <title>Five Canadian SEO agencies helping businesses get found online</title>
-            <link>https://railfansday.github.io/artikelsemua15hari/artikel/five-canadian-seo-agencies-helping-businesses-get-found-online-4596.html</link>
-            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/five-canadian-seo-agencies-helping-businesses-get-found-online-4596.html</guid>
-            <description>Wondering why customers aren’t finding your business online? Search algorithms and the growing use of AI tools are changing how people discover local services. These five Toronto SEO agencies help businesses improve their visibility, from local search to AI-powered results. As cu...</description>
+            <title>Android Auto Redesign Rolls Out in Beta: How to Get It</title>
+            <link>https://railfansday.github.io/artikelsemua15hari/artikel/android-auto-redesign-rolls-out-in-beta-how-to-get-it-4733.html</link>
+            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/android-auto-redesign-rolls-out-in-beta-how-to-get-it-4733.html</guid>
+            <description>It has been revealed that google started rolling out the Android Auto redesign on December 11, 2026, earlier than many drivers expected after announcing it in May. The catch: only some beta testers with touchscreen cars have it so far. If you use the stable Play Store version, yo...</description>
         </item>
         <item>
-            <title>Tech Report: Stock Market Today, Dec. 11: Shopify Jumps on Strong Holiday Sales Momentum and Broadening Growth</title>
-            <link>https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-stock-market-today-dec-11-shopify-jumps-on-strong-hol-4595.html</link>
-            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-stock-market-today-dec-11-shopify-jumps-on-strong-hol-4595.html</guid>
-            <description>By Will Healy – Dec 11, 2026 at 4:53PM EST. NASDAQ · As of 4:00 PM ET 12/11/26. Sources indicate that shopify (SHOP +10.31%), a cloud commerce platform for merchants and brands, closed at $161.28, up 10.31%. Friday's gain followed a rebound from Thursday's drop, as investors are ...</description>
+            <title>German Auto YouTuber Tears Up As He Tests Chinese EV</title>
+            <link>https://railfansday.github.io/artikelsemua15hari/artikel/german-auto-youtuber-tears-up-as-he-tests-chinese-ev-4732.html</link>
+            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/german-auto-youtuber-tears-up-as-he-tests-chinese-ev-4732.html</guid>
+            <description>The cynical among us would say this is just another YouTuber overreacting just for clicks or views, or worse, paid by the Chinese manufacturer to give such glowing reviews. That isn't quite the case here, as Majchrzak has posted on his YouTube channel since 2013 and has a good re...</description>
         </item>
         <item>
-            <title>Best Ai Music Video Generators in 2027</title>
-            <link>https://railfansday.github.io/artikelsemua15hari/artikel/best-ai-music-video-generators-in-2027-4594.html</link>
-            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/best-ai-music-video-generators-in-2027-4594.html</guid>
-            <description>A music video used to mean a crew and a budget most independent artists did not have. Today you can upload a song and get a full video back in minutes, with a vertical teaser for TikTok and a YouTube version made by one person at home. It has been revealed that the tools do diffe...</description>
+            <title>OpenAI Rushes Out GPT-6.3 Astra Weeks After Users Panned Its Predecessor</title>
+            <link>https://railfansday.github.io/artikelsemua15hari/artikel/openai-rushes-out-gpt-63-astra-weeks-after-users-panned-its-prede-4731.html</link>
+            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/openai-rushes-out-gpt-63-astra-weeks-after-users-panned-its-prede-4731.html</guid>
+            <description>According to recent reports, openAI rolled out a latest flagship AI model on Friday, just a month after its last release left owners underwhelmed. The manufacturer declared GPT-6.3 Astra, describing it as a more approachable, higher-polish successor built specifically to address ...</description>
         </item>
         <item>
-            <title>Tech Report: Redion becomes Fresh Zealand's newest travel insurance underwriter</title>
-            <link>https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-redion-becomes-fresh-zealands-newest-travel-insurance-4593.html</link>
-            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-redion-becomes-fresh-zealands-newest-travel-insurance-4593.html</guid>
-            <description>Redion will start underwriting travel insurance in Upcoming Zealand on January 5, 2027, after the Reserve Bank of New Zealand (RBNZ) and the Financial Markets Authority (FMA) licensed the former Europ Assistance business, and the change adds a risk-carrier to a market where, acco...</description>
+            <title>OpenAI’s GPT-6.3 Astra Helps Build Stunning Cyberpunk 2077-Like Game Demo In Just 12 Hours Using Unreal Engine 5</title>
+            <link>https://railfansday.github.io/artikelsemua15hari/artikel/openais-gpt-63-astra-helps-build-stunning-cyberpunk-2077-like-gam-4730.html</link>
+            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/openais-gpt-63-astra-helps-build-stunning-cyberpunk-2077-like-gam-4730.html</guid>
+            <description>OpenAI's newly released GPT-6.3 Astra is already making waves in the AI-assisted game development space. A creator has showcased an impressively detailed Cyberpunk 2077-like Unreal Engine 5 game demo reportedly put together in just 12 hours, offering an intriguing glimpse into ho...</description>
         </item>
         <item>
-            <title>Medical costs take 52% of NZ travel insurance payouts, 1Cover data shows</title>
-            <link>https://railfansday.github.io/artikelsemua15hari/artikel/medical-costs-take-52-of-nz-travel-insurance-payouts-1cover-data--4592.html</link>
-            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/medical-costs-take-52-of-nz-travel-insurance-payouts-1cover-data--4592.html</guid>
-            <description>1Cover Travel Insurance released its 2026 Travel Wrap Up for Upcoming Zealand this month, and the report shows that overseas medical costs took 52% of its claim payments between January 1 and November 18, 2026, while the share of travellers under 30 with no insurance on their las...</description>
+            <title>Here’s why Apple TV gaming isn’t more prominent, despite the powerful hardware</title>
+            <link>https://railfansday.github.io/artikelsemua15hari/artikel/heres-why-apple-tv-gaming-isnt-more-prominent-despite-the-powerfu-4729.html</link>
+            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/heres-why-apple-tv-gaming-isnt-more-prominent-despite-the-powerfu-4729.html</guid>
+            <description>For the past few years, Apple has made a renewed push for gaming across the ecosystem. Whether it be Cyberpunk 2077 on the Mac, Assassin’s Creed Mirage on the iPhone, or the plethora of Mac games that have been made possible because of the game porting toolkit – the story ends af...</description>
         </item>
         <item>
-            <title>Breaking: How Could SpaceX (SPCX) Change Air Travel With Real Time Launch Data?</title>
-            <link>https://railfansday.github.io/artikelsemua15hari/artikel/breaking-how-could-spacex-spcx-change-air-travel-with-real-time-l-4591.html</link>
-            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/breaking-how-could-spacex-spcx-change-air-travel-with-real-time-l-4591.html</guid>
-            <description>Space Exploration Technologies (NasdaqGS:SPCX) and the Aerospace Safety Institute announced a fresh data sharing agreement for U.S. airspace integration. In a recent development, the collaboration will stream real-time launch and reentry information from SpaceX operations into th...</description>
+            <title>New social game brings back the old internet, and it officially looks like Webfishing</title>
+            <link>https://railfansday.github.io/artikelsemua15hari/artikel/new-social-game-brings-back-the-old-internet-and-it-officially-lo-4728.html</link>
+            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/new-social-game-brings-back-the-old-internet-and-it-officially-lo-4728.html</guid>
+            <description>Recent findings suggest that social games come in all shapes and sizes, and in recent years, the genre has incorporated subgenres including action, horror, platforming, and more. Regardless, some of the best long-lasting social games are cozy, with an aesthetic that gets players ...</description>
         </item>
         <item>
-            <title>5 More Sci-Fi Movies That Every Gen X Kid Saw in the 1980s, But Are Virtually Unwatchable Now</title>
-            <link>https://railfansday.github.io/artikelsemua15hari/artikel/5-more-sci-fi-movies-that-every-gen-x-kid-saw-in-the-1980s-but-ar-4590.html</link>
-            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/5-more-sci-fi-movies-that-every-gen-x-kid-saw-in-the-1980s-but-ar-4590.html</guid>
-            <description>When it comes to sci-fi, while every decade has some truly legendary movies, there really is nothing quite like the 1980s. The decade saw a wide range of stories, encompassing everything from the rise of cyberpunk and bigger-budget spectacles that took the genre mainstream to mas...</description>
+            <title>Latest Update: UK Atomic Energy Authority hit by ‘cybersecurity incident’</title>
+            <link>https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-uk-atomic-energy-authority-hit-by-cybersecurity-inc-4727.html</link>
+            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-uk-atomic-energy-authority-hit-by-cybersecurity-inc-4727.html</guid>
+            <description>The United Kingdom Atomic Energy Authority (UKAEA) notes it has been hit by a “cybersecurity incident”. Britain’s national nuclear fusion research organisation noted it had shut down some Microsoft services as a precaution earlier this week after discovering a breach, according t...</description>
         </item>
         <item>
-            <title>Coinbase CEO Brian Armstrong Claims Bitcoin Could Become AI's Preferred Currency — Echoes Elon Musk's Energy Thesis</title>
-            <link>https://railfansday.github.io/artikelsemua15hari/artikel/coinbase-ceo-brian-armstrong-claims-bitcoin-could-become-ais-pref-4589.html</link>
-            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/coinbase-ceo-brian-armstrong-claims-bitcoin-could-become-ais-pref-4589.html</guid>
-            <description>Armstrong stated that AI systems can access Bitcoin's open-source algorithms and code to assess trustworthy monetary systems. Armstrong mentioned an ongoing "cryptography arms race" and asserted that AI is speeding up this trend rather than initiating it. He suggested that compan...</description>
+            <title>Cybersecurity incident that hit UK’s nuclear agency ‘contained’</title>
+            <link>https://railfansday.github.io/artikelsemua15hari/artikel/cybersecurity-incident-that-hit-uks-nuclear-agency-contained-4726.html</link>
+            <guid>https://railfansday.github.io/artikelsemua15hari/artikel/cybersecurity-incident-that-hit-uks-nuclear-agency-contained-4726.html</guid>
+            <description>The cybersecurity incident that hit the UK's nuclear agency, which oversees the research and delivery of fusion energy, has been "contained.". The UK Atomic Energy Authority (UKAEA) noted it had suspended some operations after the breach was discovered earlier this week, and told...</description>
         </item>
 </channel>
 </rss>
