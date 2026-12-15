@@ -4,97 +4,99 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/artikelsemua15hari/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Mon, 14 Dec 2026 15:56:48 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 17:28:02 -0000</lastBuildDate>
     
             <item>
-                <title>Nvidia: Will the scandal split Trump and the GOP?</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/nvidia-will-the-scandal-split-trump-and-the-gop-5208.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/nvidia-will-the-scandal-split-trump-and-the-gop-5208.html</guid>
-                <description>Spare a thought for poor Jensen Huang, mentioned Helen Lewis in The Atlantic. Not only did the embattled Nvidia CEO have to endure three hours of hostile, bipartisan grilling by the Senate Banking Committee earlier this month, but it was also “apparently his first day on Earth.” ...</description>
+                <title>Data Center Build-Outs Are “Really Slowing Down” After the Midterms, per Dan Niles. Nvidia Feels It First</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/data-center-build-outs-are-really-slowing-down-after-the-midterms-5574.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/data-center-build-outs-are-really-slowing-down-after-the-midterms-5574.html</guid>
+                <description>Dan Niles stated on CNBC on Dec. 11 that data center build-outs are "really slowing down" after the midterms. Hyperscalers such as Microsoft, Alphabet, Meta and Amazon bring in about half of Nvidia's revenue, and analysts still expect that revenue to grow about 72% in the year en...</description>
             </item>
             <item>
-                <title>Breaking: Nvidia's 10-Q Filing Is a Mess, but There's a Bigger Problem for Jensen Huang Beyond the Numbers</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/breaking-nvidias-10-q-filing-is-a-mess-but-theres-a-bigger-proble-5198.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/breaking-nvidias-10-q-filing-is-a-mess-but-theres-a-bigger-proble-5198.html</guid>
-                <description>By Sean Williams – Dec 14, 2026 at 7:01AM EST. 10 stocks we like better than Nvidia ›. It has been revealed that for much of the last four years, no trend has excited Wall Street and investors quite like the evolution of artificial intelligence (AI) and the ongoing AI build-out. ...</description>
+                <title>NVIDIA GeForce RTX 3090 and RTX 5090 gain unofficial vGPU support</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/nvidia-geforce-rtx-3090-and-rtx-5090-gain-unofficial-vgpu-support-5573.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/nvidia-geforce-rtx-3090-and-rtx-5090-gain-unofficial-vgpu-support-5573.html</guid>
+                <description>Sources indicate that an open-source project called Open-IOV-RS allows multiple virtual machines to share a single NVIDIA GeForce graphics card without requiring NVIDIA’s proprietary vGPU software or a license. Developer Luke Hubbard has demonstrated four virtual machines running...</description>
             </item>
             <item>
-                <title>The Data Center Build-Out Is “Poised to Slow Down” Next Year, per Torsten Slok. Bad News for Nvidia</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/the-data-center-build-out-is-poised-to-slow-down-next-year-per-to-5182.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/the-data-center-build-out-is-poised-to-slow-down-next-year-per-to-5182.html</guid>
-                <description>Apollo chief economist Torsten Slok stated the data center build-out is set to slow next year, right after the Fed raised rates on Dec. 9. Analysts expect Nvidia's revenue to grow 72% in the year ending January 2028, on spending by customers like Microsoft, Alphabet, Amazon and M...</description>
+                <title>VRAMShare lets NVIDIA GeForce and AMD Radeon GPUs share VRAM directly</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/vramshare-lets-nvidia-geforce-and-amd-radeon-gpus-share-vram-dire-5572.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/vramshare-lets-nvidia-geforce-and-amd-radeon-gpus-share-vram-dire-5572.html</guid>
+                <description>It has been revealed that an open-source project called VRAMShare allows graphics cards from different vendors and architectures to exchange data directly between their video memory. Developed by Kamil Skowron, the experimental Linux tool enables direct memory transfers between N...</description>
             </item>
             <item>
-                <title>Industry News: Quote of the day by Nvidia CEO Jensen Huang: “I wish upon you ample doses of pain and suffering”</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/industry-news-quote-of-the-day-by-nvidia-ceo-jensen-huang-i-wish--5181.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/industry-news-quote-of-the-day-by-nvidia-ceo-jensen-huang-i-wish--5181.html</guid>
-                <description>Recent findings suggest that “I wish upon you ample doses of pain and suffering.” At first glance, this statement by Nvidia CEO Jensen Huang might sound unusual, particularly when addressed to students preparing to begin their professional journeys. However, the technology leader...</description>
+                <title>Industry News: NVIDIA SHIELD 2 appears in YouTube code with 4GB RAM and Android 16</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/industry-news-nvidia-shield-2-appears-in-youtube-code-with-4gb-ra-5571.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/industry-news-nvidia-shield-2-appears-in-youtube-code-with-4gb-ra-5571.html</guid>
+                <description>Industry observers note that NVIDIA appears to be working on a successor to its SHIELD TV, which last received a hardware refresh in October 2019. Several changes submitted to YouTube’s open-source Cobalt repository reference an unreleased NVIDIA device codenamed “darcy_nova.” As...</description>
             </item>
             <item>
-                <title>“Just Under 80 Percent” of 2027’s Expected 16% Earnings Growth Is Tech, per Liz Ann Sonders. Nvidia Has to Deliver</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/just-under-80-percent-of-2027s-expected-16-earnings-growth-is-tec-5180.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/just-under-80-percent-of-2027s-expected-16-earnings-growth-is-tec-5180.html</guid>
-                <description>Schwab's Liz Ann Sonders remarked analysts expect about 16% S&amp;P 500 earnings growth in 2027, and just under 80% of it comes from the tech sector. She said about 60% of tech's share is Nvidia and Micron, so those two companies make up almost half of the index's expected growth. An...</description>
+                <title>Nvidia shares have fallen more than 50% from their October record high</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/nvidia-shares-have-fallen-more-than-50-from-their-october-record--5569.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/nvidia-shares-have-fallen-more-than-50-from-their-october-record--5569.html</guid>
+                <description>Nvidia has fallen more than 27% since Jensen Huang returned as CEO, while semiconductor and cloud computing stocks remain deep below their record highs. Tue 15 Dec 2026 · 10:40 EST
+·
+                            4 min read. In                                 Stocks, AI. Nvidia (NV...</description>
             </item>
             <item>
-                <title>Breaking: Nvidia (NVDA) Stock Edges Up Again Before a Major Week in Washington</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/breaking-nvidia-nvda-stock-edges-up-again-before-a-major-week-in--5178.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/breaking-nvidia-nvda-stock-edges-up-again-before-a-major-week-in--5178.html</guid>
-                <description>Sources indicate that nvidia (NVDA) stock traded at $128.78 in premarket trading on Monday, up 1%. That adds to a 1.6% gain on Friday. The price is holding just above $125, the level where it stood before CEO Jensen Huang was reinstated. It has been a bumpy ride back to this spot...</description>
+                <title>Tech Report: Tech’s P/E Has Been “Cut in Half From 32 to 16,” per Schwab’s Liz Ann Sonders. Time to Buy Nvidia?</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-techs-pe-has-been-cut-in-half-from-32-to-16-per-schwa-5568.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/tech-report-techs-pe-has-been-cut-in-half-from-32-to-16-per-schwa-5568.html</guid>
+                <description>Schwab's Liz Ann Sonders said tech's forward P/E has been cut in half over the past year, to 16x from 32x, below the S&amp;P 500's 17x. Nvidia (NVDA:NASDAQ) has fallen to 8.6x forward earnings, well below Microsoft (MSFT:NASDAQ) and Palantir (PLTR:NASDAQ), even as analysts expect its...</description>
             </item>
             <item>
-                <title>NVIDIA Faces Calls to Cut 2027 Revenue Forecast as Chip Stocks Struggle</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/nvidia-faces-calls-to-cut-2027-revenue-forecast-as-chip-stocks-st-5171.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/nvidia-faces-calls-to-cut-2027-revenue-forecast-as-chip-stocks-st-5171.html</guid>
-                <description>NVIDIA faces calls to lower its revenue growth forecast amid concerns over tighter U.S. export controls and slowing momentum across semiconductor stocks. Aadil Ebrahim, head of equities at Klay Group, said a revised outlook could help the sector stabilize after months of losses. ...</description>
+                <title>Eight Converted NVIDIA CMP 170HX Mining GPUs Give One Builder 640 GB of HBM Memory for $8K, Delivering 500+ Tokens in DeepSeek V4.1-Flash</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/eight-converted-nvidia-cmp-170hx-mining-gpus-give-one-builder-640-5566.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/eight-converted-nvidia-cmp-170hx-mining-gpus-give-one-builder-640-5566.html</guid>
+                <description>A Redditor has used eight fully unlocked NVIDIA CMP 170HX mining GPUs to build an AI 4U rack that houses 640 GB of memory for just $8000. A few months back, modders found a way to unlock the full memory featured on NVIDIA's CMP cards that were originally made for mining. These GP...</description>
             </item>
             <item>
-                <title>Industry News: Amazon Just Reiterated Its Plan to Deploy 2 Million More Nvidia GPUs. Here's What I Think of Nvidia Stock Now.</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/industry-news-amazon-just-reiterated-its-plan-to-deploy-2-million-5168.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/industry-news-amazon-just-reiterated-its-plan-to-deploy-2-million-5168.html</guid>
-                <description>By Daniel Sparks – Dec 13, 2026 at 11:13PM EST. 10 stocks we like better than Nvidia ›. Industry observers note that amazon (AMZN +1.10%) isn't done buying Nvidia (NVDA -0.03%) chips. At Amazon's re:Invent conference on Tuesday, Dec. 1, Amazon Web Services (AWS) CEO Matt Garman m...</description>
+                <title>Ilitch Gaming Completes Acquisition of Scarlet Pearl Casino Resort</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/ilitch-gaming-completes-acquisition-of-scarlet-pearl-casino-resor-5512.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/ilitch-gaming-completes-acquisition-of-scarlet-pearl-casino-resor-5512.html</guid>
+                <description>Scarlet Pearl Casino Resort, D'Iberville, Mississippi. D’IBERVILLE, Miss.--(BUSINESS WIRE)--Dec 15, 2026--. According to recent reports, ilitch Gaming today declared that an affiliate has completed the acquisition of Scarlet Pearl Casino Resort in D’Iberville, Mississippi. The tr...</description>
             </item>
             <item>
-                <title>Nvidia Is “More Crucial to the Market Now Than Apple.” That’s a Big Problem as Investigations Ramp Up</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/nvidia-is-more-crucial-to-the-market-now-than-apple-thats-a-big-p-5154.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/nvidia-is-more-crucial-to-the-market-now-than-apple-thats-a-big-p-5154.html</guid>
-                <description>Nvidia earned $183.3 billion of GAAP net income in the first three quarters of its current fiscal year, more than Apple earned in all of fiscal 2026. On CNBC's Closing Bell, Solus strategist Dan Greenhaus said Nvidia now matters more to the market than Apple did in the 2010s, and...</description>
+                <title>Oracle Just Delivered Great News for Nvidia</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/oracle-just-delivered-great-news-for-nvidia-5477.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/oracle-just-delivered-great-news-for-nvidia-5477.html</guid>
+                <description>By Jeremy Bowman – Dec 15, 2026 at 9:30AM EST. 10 stocks we like better than Nvidia ›. Nvidia (NVDA -0.76%) tumbled to its lowest point since May 2025 on Monday as the AI chip leader continues to reel from the fallout surrounding the leadership crisis and related chip export inve...</description>
             </item>
             <item>
-                <title>Latest Update: Semiconductor and tech infrastructure jobs boost US tech employment in November</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-semiconductor-and-tech-infrastructure-jobs-boost-us-5147.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-semiconductor-and-tech-infrastructure-jobs-boost-us-5147.html</guid>
-                <description>Employment in the US tech sector grew in November, boosted by semiconductor and tech manufacturing, despite an overall employment slowdown. Tech industry employment grew by 4,900 jobs in November, according to CompTIA, which analyzed information issued by the US Bureau of Labor S...</description>
+                <title>Breaking: I’m 70 Years Old And Buying Nvidia</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/breaking-im-70-years-old-and-buying-nvidia-5463.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/breaking-im-70-years-old-and-buying-nvidia-5463.html</guid>
+                <description>This post may contain links from our sponsors and affiliates, and Flywheel Publishing may receive compensation for actions taken through them. Recent findings suggest that I’m buying Nvidia (NASDAQ: NVDA | NVDA Price Prediction) shares, and I’m 70. My bet is simple. Nvidia is too...</description>
             </item>
             <item>
-                <title>Nvidia CEO Jensen Huang Apologizes for Failing to Protect His Personal Devices — Admits ‘Poor Judgment About Security’ Amid Affair Scandal</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/nvidia-ceo-jensen-huang-apologizes-for-failing-to-protect-his-per-5101.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/nvidia-ceo-jensen-huang-apologizes-for-failing-to-protect-his-per-5101.html</guid>
-                <description>Benzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below. Recent findings suggest that nvidia CEO Jensen Huang apologized to lawmakers for failing to adequately secure his personal electronic devices amid scrutiny of his relationship wit...</description>
+                <title>‘I Think This Stock Would Soar’ if Jensen Huang Steps Aside as CEO, Says Jim Cramer. NVIDIA Has Tumbled 24% in a Month. Here’s What It Means for a 65-Year-Old With ...</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/i-think-this-stock-would-soar-if-jensen-huang-steps-aside-as-ceo--5457.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/i-think-this-stock-would-soar-if-jensen-huang-steps-aside-as-ceo--5457.html</guid>
+                <description>Jim Cramer indicates NVIDIA (NVDA) would soar if Jensen Huang became chief scientist and chips were rented to keep them out of China. NVIDIA paused several China chip shipments and gave Amazon (AMZN) 364 days to pay, while Broadcom (AVGO) gained 2% as AMD (AMD) fell 23%. Commerce...</description>
             </item>
             <item>
-                <title>Did The Market Read Nvidia Stock Right?</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/did-the-market-read-nvidia-stock-right-5056.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/did-the-market-read-nvidia-stock-right-5056.html</guid>
-                <description>Recent findings suggest that nvidia stock lost more than 40% over the 64 trading days since mid-September, while the S&amp;P 500 fell about 7%. In those weeks, Nvidia's board announced on November 12 that its founder and chief executive had resigned, and the tech giant reported its q...</description>
+                <title>NVIDIA’s Earnings Aren’t the Problem—It’s the Growing Cost of Lost Trust</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/nvidias-earnings-arent-the-problemits-the-growing-cost-of-lost-tr-5444.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/nvidias-earnings-arent-the-problemits-the-growing-cost-of-lost-tr-5444.html</guid>
+                <description>Interested in NVIDIA Corporation? Here are five stocks we like better. NVIDIA's delayed 10-Q confirmed its strong third-quarter financial results but detailed material weaknesses in its internal financial reporting controls. Potential export-control penalties and substantial fina...</description>
             </item>
             <item>
-                <title>Industry News: Ranking the "Magnificent Seven" by Upside Into 2027: Here's Where Nvidia Lands</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/industry-news-ranking-the-magnificent-seven-by-upside-into-2027-h-5055.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/industry-news-ranking-the-magnificent-seven-by-upside-into-2027-h-5055.html</guid>
-                <description>By Patrick Sanders – Dec 14, 2026 at 12:05AM EST. 10 stocks we like better than Nvidia ›. I don't think there's a stock in the "Magnificent Seven" that's going to be more fascinating to follow in 2027 than Nvidia (NVDA +1.56%). The semiconductor company is dealing with the fallou...</description>
+                <title>Nvidia Stock's New Risk? Customers Owe $81 Billion and Are Paying Slower Than Any Time Since 2022</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/nvidia-stocks-new-risk-customers-owe-81-billion-and-are-paying-sl-5352.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/nvidia-stocks-new-risk-customers-owe-81-billion-and-are-paying-sl-5352.html</guid>
+                <description>Nvidia's customers owe it $81 billion, and they are paying more slowly than at any time since 2022. They now take 64 days on average to settle their bills, up from 45 in April. According to recent reports, nvidia blames longer payment deals and the timing of shipments of Rubin, i...</description>
             </item>
             <item>
-                <title>Latest Update: Nvidia stock: what Jensen Huang's fresh chip rental model means for revenue?</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-nvidia-stock-what-jensen-huangs-fresh-chip-rental-m-5006.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/latest-update-nvidia-stock-what-jensen-huangs-fresh-chip-rental-m-5006.html</guid>
-                <description>This score is generated through AI-driven analysis of the article's content. Sources indicate that buy NVDA. The rental/ownership shift is a control play that directly reduces diversion risk, which is what regulators care about. That lowers the probability of export enforcement s...</description>
+                <title>Wall Street Is Comparing Nvidia to Cisco, but What Does Its Own History Tells Us?</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/wall-street-is-comparing-nvidia-to-cisco-but-what-does-its-own-hi-5351.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/wall-street-is-comparing-nvidia-to-cisco-but-what-does-its-own-hi-5351.html</guid>
+                <description>This post may contain links from our sponsors and affiliates, and Flywheel Publishing may receive compensation for actions taken through them. Recent findings suggest that although Nvidia (NASDAQ:NVDA | NVDA Price Prediction) spent most of the past decade as Wall Street’s definin...</description>
             </item>
             <item>
-                <title>Is Nvidia Stock a Once-in-a-Decade Buying Opportunity Heading Into 2027?</title>
-                <link>https://railfansday.github.io/artikelsemua15hari/artikel/is-nvidia-stock-a-once-in-a-decade-buying-opportunity-heading-int-5005.html</link>
-                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/is-nvidia-stock-a-once-in-a-decade-buying-opportunity-heading-int-5005.html</guid>
-                <description>By Brett Schafer – Dec 14, 2026 at 5:41AM EST. 10 stocks we like better than Nvidia ›. Nvidia (NVDA +1.56%) is down 45% from all-time highs set in early October. The artificial intelligence (AI) computer chip giant has erased nearly $3 trillion from its market cap in around two m...</description>
+                <title>Nvidia Shares Try To Steady Near 52-Week Low After 8% Weekly Plunge On Delayed Filing, China Probe Worries</title>
+                <link>https://railfansday.github.io/artikelsemua15hari/artikel/nvidia-shares-try-to-steady-near-52-week-low-after-8-weekly-plung-5349.html</link>
+                <guid>https://railfansday.github.io/artikelsemua15hari/artikel/nvidia-shares-try-to-steady-near-52-week-low-after-8-weekly-plung-5349.html</guid>
+                <description>Nvidia shares edged higher in early trading Monday, trying to stabilize after a bruising week that left the world's most valuable chipmaker near its lowest level in a year amid a delayed financial filing, regulatory investigations and questions about its dealings in China. Nvidia...</description>
             </item>
 </channel>
 </rss>
